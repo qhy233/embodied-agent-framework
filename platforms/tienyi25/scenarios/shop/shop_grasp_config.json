@@ -1,0 +1,760 @@
+{
+    "_说明":  {
+                "orientation":  "heng=横抓，shu=竖抓；默认heng，目前仅右手位姿分支使用该字段",
+                "gripper_close_value":  "夹爪闭合值，沿用Task10默认0.7；数值含义以现有夹爪接口为准",
+                "forward_offset_m":  "传给grasp_pipeline的--forward-offset-m，Task10默认0.175m",
+                "hand":  "left或right；应与货架面1/3左手、2/4右手规则一致",
+                "修改方法":  "直接按商品ID编辑products中的一行，name用于人工核对ID，不参与覆盖识别结果"
+            },
+    "products":  {
+                     "1":  {
+                               "name":  "NFC桔汁",
+                               "hand":  "left",
+                               "orientation":  "heng",
+                               "gripper_close_value":  0.7,
+                               "forward_offset_m":  0.175
+                           },
+                     "2":  {
+                               "name":  "蒙牛纯牛奶",
+                               "hand":  "left",
+                               "orientation":  "heng",
+                               "gripper_close_value":  0.7,
+                               "forward_offset_m":  0.175
+                           },
+                     "3":  {
+                               "name":  "纯甄酸奶",
+                               "hand":  "left",
+                               "orientation":  "heng",
+                               "gripper_close_value":  0.7,
+                               "forward_offset_m":  0.175
+                           },
+                     "4":  {
+                               "name":  "百草味海苔肉松蛋卷",
+                               "hand":  "left",
+                               "orientation":  "heng",
+                               "gripper_close_value":  0.7,
+                               "forward_offset_m":  0.175
+                           },
+                     "5":  {
+                               "name":  "三只松鼠每日坚果",
+                               "hand":  "left",
+                               "orientation":  "heng",
+                               "gripper_close_value":  0.9,
+                               "forward_offset_m":  0.175
+                           },
+                     "6":  {
+                               "name":  "费列罗巧克力",
+                               "hand":  "left",
+                               "orientation":  "heng",
+                               "gripper_close_value":  0.9,
+                               "forward_offset_m":  0.175
+                           },
+                     "7":  {
+                               "name":  "双汇王中王火腿肠",
+                               "hand":  "left",
+                               "orientation":  "heng",
+                               "gripper_close_value":  0.9,
+                               "forward_offset_m":  0.175
+                           },
+                     "8":  {
+                               "name":  "妙芙香芋牛奶味",
+                               "hand":  "left",
+                               "orientation":  "heng",
+                               "gripper_close_value":  0.9,
+                               "forward_offset_m":  0.175
+                           },
+                     "9":  {
+                               "name":  "妙芙绵醇奶油味",
+                               "hand":  "left",
+                               "orientation":  "heng",
+                               "gripper_close_value":  0.9,
+                               "forward_offset_m":  0.175
+                           },
+                     "10":  {
+                                "name":  "妙芙巧克力味",
+                                "hand":  "left",
+                                "orientation":  "heng",
+                                "gripper_close_value":  0.9,
+                                "forward_offset_m":  0.175
+                            },
+                     "11":  {
+                                "name":  "薯愿非油炸清新香茄味",
+                                "hand":  "left",
+                                "orientation":  "heng",
+                                "gripper_close_value":  0.7,
+                                "forward_offset_m":  0.175
+                            },
+                     "12":  {
+                                "name":  "薯愿非油炸韩国泡菜味",
+                                "hand":  "left",
+                                "orientation":  "heng",
+                                "gripper_close_value":  0.7,
+                                "forward_offset_m":  0.175
+                            },
+                     "13":  {
+                                "name":  "薯愿非油炸香烤原味",
+                                "hand":  "left",
+                                "orientation":  "heng",
+                                "gripper_close_value":  0.7,
+                                "forward_offset_m":  0.175
+                            },
+                     "14":  {
+                                "name":  "品客薯片烧烤牛排味",
+                                "hand":  "left",
+                                "orientation":  "heng",
+                                "gripper_close_value":  0.7,
+                                "forward_offset_m":  0.175
+                            },
+                     "15":  {
+                                "name":  "品客原味",
+                                "hand":  "left",
+                                "orientation":  "heng",
+                                "gripper_close_value":  0.7,
+                                "forward_offset_m":  0.175
+                            },
+                     "16":  {
+                                "name":  "品客酸乳酪洋葱味",
+                                "hand":  "left",
+                                "orientation":  "heng",
+                                "gripper_close_value":  0.7,
+                                "forward_offset_m":  0.175
+                            },
+                     "17":  {
+                                "name":  "奥利奥香甜不腻",
+                                "hand":  "left",
+                                "orientation":  "heng",
+                                "gripper_close_value":  0.7,
+                                "forward_offset_m":  0.175
+                            },
+                     "18":  {
+                                "name":  "奥利奥冰激凌抹茶味",
+                                "hand":  "left",
+                                "orientation":  "heng",
+                                "gripper_close_value":  0.7,
+                                "forward_offset_m":  0.175
+                            },
+                     "19":  {
+                                "name":  "奥利奥浓醇巧克力味",
+                                "hand":  "left",
+                                "orientation":  "heng",
+                                "gripper_close_value":  0.7,
+                                "forward_offset_m":  0.175
+                            },
+                     "20":  {
+                                "name":  "奥利奥白桃乌龙味",
+                                "hand":  "left",
+                                "orientation":  "heng",
+                                "gripper_close_value":  0.7,
+                                "forward_offset_m":  0.175
+                            },
+                     "21":  {
+                                "name":  "Lay’s乐事薯片墨西哥鸡汁番茄味",
+                                "hand":  "left",
+                                "orientation":  "heng",
+                                "gripper_close_value":  1,
+                                "forward_offset_m":  0.175
+                            },
+                     "22":  {
+                                "name":  "Lay’s乐事薯片经典原味",
+                                "hand":  "left",
+                                "orientation":  "heng",
+                                "gripper_close_value":  1,
+                                "forward_offset_m":  0.175
+                            },
+                     "23":  {
+                                "name":  "Lay’s乐事薯片黄瓜味",
+                                "hand":  "left",
+                                "orientation":  "heng",
+                                "gripper_close_value":  1,
+                                "forward_offset_m":  0.175
+                            },
+                     "24":  {
+                                "name":  "Lay’s乐事薯片意大利香浓红烩味",
+                                "hand":  "left",
+                                "orientation":  "heng",
+                                "gripper_close_value":  1,
+                                "forward_offset_m":  0.175
+                            },
+                     "25":  {
+                                "name":  "Lay’s乐事薯片青柠味",
+                                "hand":  "left",
+                                "orientation":  "heng",
+                                "gripper_close_value":  1,
+                                "forward_offset_m":  0.175
+                            },
+                     "26":  {
+                                "name":  "呀！土豆番茄酱味",
+                                "hand":  "left",
+                                "orientation":  "heng",
+                                "gripper_close_value":  1,
+                                "forward_offset_m":  0.175
+                            },
+                     "27":  {
+                                "name":  "好友趣韩国泡菜味",
+                                "hand":  "left",
+                                "orientation":  "heng",
+                                "gripper_close_value":  1,
+                                "forward_offset_m":  0.175
+                            },
+                     "28":  {
+                                "name":  "卫龙辣条",
+                                "hand":  "left",
+                                "orientation":  "heng",
+                                "gripper_close_value":  1,
+                                "forward_offset_m":  0.175
+                            },
+                     "29":  {
+                                "name":  "百醇草莓香草味",
+                                "hand":  "left",
+                                "orientation":  "heng",
+                                "gripper_close_value":  1,
+                                "forward_offset_m":  0.175
+                            },
+                     "30":  {
+                                "name":  "百醇巧克力味",
+                                "hand":  "left",
+                                "orientation":  "heng",
+                                "gripper_close_value":  1,
+                                "forward_offset_m":  0.175
+                            },
+                     "31":  {
+                                "name":  "上好佳鲜虾条",
+                                "hand":  "left",
+                                "orientation":  "heng",
+                                "gripper_close_value":  1,
+                                "forward_offset_m":  0.175
+                            },
+                     "32":  {
+                                "name":  "浪味仙",
+                                "hand":  "left",
+                                "orientation":  "heng",
+                                "gripper_close_value":  1,
+                                "forward_offset_m":  0.175
+                            },
+                     "33":  {
+                                "name":  "好丽友·派",
+                                "hand":  "left",
+                                "orientation":  "heng",
+                                "gripper_close_value":  0.7,
+                                "forward_offset_m":  0.175
+                            },
+                     "34":  {
+                                "name":  "吐司方方原味",
+                                "hand":  "left",
+                                "orientation":  "heng",
+                                "gripper_close_value":  0.7,
+                                "forward_offset_m":  0.175
+                            },
+                     "35":  {
+                                "name":  "好友趣蜂蜜黄油味",
+                                "hand":  "left",
+                                "orientation":  "heng",
+                                "gripper_close_value":  1,
+                                "forward_offset_m":  0.175
+                            },
+                     "36":  {
+                                "name":  "可孚棉签",
+                                "hand":  "right",
+                                "orientation":  "heng",
+                                "gripper_close_value":  1,
+                                "forward_offset_m":  0.175
+                            },
+                     "37":  {
+                                "name":  "小鹿妈妈牙线",
+                                "hand":  "right",
+                                "orientation":  "heng",
+                                "gripper_close_value":  1,
+                                "forward_offset_m":  0.175
+                            },
+                     "38":  {
+                                "name":  "得宝纸巾",
+                                "hand":  "right",
+                                "orientation":  "heng",
+                                "gripper_close_value":  1,
+                                "forward_offset_m":  0.175
+                            },
+                     "39":  {
+                                "name":  "草原红太阳烧烤料原味",
+                                "hand":  "right",
+                                "orientation":  "heng",
+                                "gripper_close_value":  0.9,
+                                "forward_offset_m":  0.175
+                            },
+                     "40":  {
+                                "name":  "草原红太阳烧烤料香辣味",
+                                "hand":  "right",
+                                "orientation":  "heng",
+                                "gripper_close_value":  0.9,
+                                "forward_offset_m":  0.175
+                            },
+                     "41":  {
+                                "name":  "草原红太阳烧烤酱香辣",
+                                "hand":  "right",
+                                "orientation":  "heng",
+                                "gripper_close_value":  0.9,
+                                "forward_offset_m":  0.175
+                            },
+                     "42":  {
+                                "name":  "草原红太阳烧烤酱原味",
+                                "hand":  "right",
+                                "orientation":  "heng",
+                                "gripper_close_value":  0.9,
+                                "forward_offset_m":  0.175
+                            },
+                     "43":  {
+                                "name":  "海氏海诺创口贴",
+                                "hand":  "right",
+                                "orientation":  "heng",
+                                "gripper_close_value":  0.9,
+                                "forward_offset_m":  0.175
+                            },
+                     "44":  {
+                                "name":  "德佑湿巾",
+                                "hand":  "right",
+                                "orientation":  "heng",
+                                "gripper_close_value":  0.7,
+                                "forward_offset_m":  0.175
+                            },
+                     "45":  {
+                                "name":  "心相印纸巾",
+                                "hand":  "right",
+                                "orientation":  "heng",
+                                "gripper_close_value":  0.8,
+                                "forward_offset_m":  0.175
+                            },
+                     "46":  {
+                                "name":  "合味道海鲜味",
+                                "hand":  "right",
+                                "orientation":  "heng",
+                                "gripper_close_value":  0.9,
+                                "forward_offset_m":  0.175
+                            },
+                     "47":  {
+                                "name":  "合味道五香牛肉味",
+                                "hand":  "right",
+                                "orientation":  "heng",
+                                "gripper_close_value":  0.9,
+                                "forward_offset_m":  0.175
+                            },
+                     "48":  {
+                                "name":  "农心碗面",
+                                "hand":  "right",
+                                "orientation":  "heng",
+                                "gripper_close_value":  0.7,
+                                "forward_offset_m":  0.175
+                            },
+                     "49":  {
+                                "name":  "健食力低脂香肠",
+                                "hand":  "right",
+                                "orientation":  "heng",
+                                "gripper_close_value":  0.9,
+                                "forward_offset_m":  0.175
+                            },
+                     "50":  {
+                                "name":  "妙洁海绵百洁布",
+                                "hand":  "right",
+                                "orientation":  "heng",
+                                "gripper_close_value":  0.7,
+                                "forward_offset_m":  0.175
+                            },
+                     "51":  {
+                                "name":  "康师傅香辣牛肉面",
+                                "hand":  "right",
+                                "orientation":  "heng",
+                                "gripper_close_value":  0.8,
+                                "forward_offset_m":  0.100
+                            },
+                     "52":  {
+                                "name":  "康师傅鲜虾鱼板面",
+                                "hand":  "right",
+                                "orientation":  "heng",
+                                "gripper_close_value":  0.8,
+                                "forward_offset_m":  0.100
+                            },
+                     "53":  {
+                                "name":  "康师傅老坛酸菜牛肉面",
+                                "hand":  "right",
+                                "orientation":  "heng",
+                                "gripper_close_value":  0.8,
+                                "forward_offset_m":  0.100
+                            },
+                     "54":  {
+                                "name":  "好人家火锅底料",
+                                "hand":  "right",
+                                "orientation":  "heng",
+                                "gripper_close_value":  0.8,
+                                "forward_offset_m":  0.100
+                            },
+                     "55":  {
+                                "name":  "纯棉酒店大毛巾",
+                                "hand":  "right",
+                                "orientation":  "heng",
+                                "gripper_close_value":  0.95,
+                                "forward_offset_m":  0.120
+                            },
+                     "56":  {
+                                "name":  "京东京造毛巾",
+                                "hand":  "right",
+                                "orientation":  "heng",
+                                "gripper_close_value":  0.95,
+                                "forward_offset_m":  0.120
+                            },
+                     "57":  {
+                                "name":  "三色藜麦",
+                                "hand":  "right",
+                                "orientation":  "heng",
+                                "gripper_close_value":  0.9,
+                                "forward_offset_m":  0.1
+                            },
+                     "58":  {
+                                "name":  "慢碳十色糙米",
+                                "hand":  "right",
+                                "orientation":  "heng",
+                                "gripper_close_value":  0.9,
+                                "forward_offset_m":  0.100
+                            },
+                     "59":  {
+                                "name":  "高纤七色糙米",
+                                "hand":  "right",
+                                "orientation":  "heng",
+                                "gripper_close_value":  0.9,
+                                "forward_offset_m":  0.1
+                            },
+                     "60":  {
+                                "name":  "山西黄小米",
+                                "hand":  "right",
+                                "orientation":  "heng",
+                                "gripper_close_value":  0.9,
+                                "forward_offset_m":  0.1
+                            },
+                     "61":  {
+                                "name":  "界面医疗医用外科口罩",
+                                "hand":  "right",
+                                "orientation":  "heng",
+                                "gripper_close_value":  0.9,
+                                "forward_offset_m":  0.100
+                            },
+                     "62":  {
+                                "name":  "中盐精制盐",
+                                "hand":  "right",
+                                "orientation":  "heng",
+                                "gripper_close_value":  0.9,
+                                "forward_offset_m":  0.100
+                            },
+                     "63":  {
+                                "name":  "小苏打",
+                                "hand":  "right",
+                                "orientation":  "heng",
+                                "gripper_close_value":  0.9,
+                                "forward_offset_m":  0.100
+                            },
+                     "64":  {
+                                "name":  "镇江香醋",
+                                "hand":  "right",
+                                "orientation":  "heng",
+                                "gripper_close_value":  1,
+                                "forward_offset_m":  0.175
+                            },
+                     "65":  {
+                                "name":  "蒸鱼豉油",
+                                "hand":  "right",
+                                "orientation":  "heng",
+                                "gripper_close_value":  1,
+                                "forward_offset_m":  0.175
+                            },
+                     "66":  {
+                                "name":  "薄盐生抽",
+                                "hand":  "right",
+                                "orientation":  "heng",
+                                "gripper_close_value":  1,
+                                "forward_offset_m":  0.175
+                            },
+                     "67":  {
+                                "name":  "可口可乐罐装",
+                                "hand":  "left",
+                                "orientation":  "heng",
+                                "gripper_close_value":  0.7,
+                                "forward_offset_m":  0.175
+                            },
+                     "68":  {
+                                "name":  "雪碧罐装",
+                                "hand":  "left",
+                                "orientation":  "heng",
+                                "gripper_close_value":  0.7,
+                                "forward_offset_m":  0.175
+                            },
+                     "69":  {
+                                "name":  "芬达罐装",
+                                "hand":  "left",
+                                "orientation":  "heng",
+                                "gripper_close_value":  0.7,
+                                "forward_offset_m":  0.175
+                            },
+                     "70":  {
+                                "name":  "百事可乐瓶装",
+                                "hand":  "left",
+                                "orientation":  "heng",
+                                "gripper_close_value":  0.7,
+                                "forward_offset_m":  0.175
+                            },
+                     "71":  {
+                                "name":  "7喜瓶装",
+                                "hand":  "left",
+                                "orientation":  "heng",
+                                "gripper_close_value":  0.7,
+                                "forward_offset_m":  0.175
+                            },
+                     "72":  {
+                                "name":  "水溶C100瓶装",
+                                "hand":  "left",
+                                "orientation":  "heng",
+                                "gripper_close_value":  0.7,
+                                "forward_offset_m":  0.175
+                            },
+                     "73":  {
+                                "name":  "小青柠汁饮料",
+                                "hand":  "left",
+                                "orientation":  "heng",
+                                "gripper_close_value":  0.7,
+                                "forward_offset_m":  0.175
+                            },
+                     "74":  {
+                                "name":  "美年达瓶装",
+                                "hand":  "left",
+                                "orientation":  "heng",
+                                "gripper_close_value":  0.7,
+                                "forward_offset_m":  0.175
+                            },
+                     "75":  {
+                                "name":  "名仁苏打水饮料",
+                                "hand":  "left",
+                                "orientation":  "heng",
+                                "gripper_close_value":  0.7,
+                                "forward_offset_m":  0.175
+                            },
+                     "76":  {
+                                "name":  "东方树叶茉莉花茶",
+                                "hand":  "left",
+                                "orientation":  "heng",
+                                "gripper_close_value":  0.7,
+                                "forward_offset_m":  0.175
+                            },
+                     "77":  {
+                                "name":  "绿豆冰沙",
+                                "hand":  "left",
+                                "orientation":  "heng",
+                                "gripper_close_value":  0.7,
+                                "forward_offset_m":  0.175
+                            },
+                     "78":  {
+                                "name":  "外星人电解质水椰子口味",
+                                "hand":  "left",
+                                "orientation":  "heng",
+                                "gripper_close_value":  0.7,
+                                "forward_offset_m":  0.175
+                            },
+                     "79":  {
+                                "name":  "外星人电解质水青柠口味",
+                                "hand":  "left",
+                                "orientation":  "heng",
+                                "gripper_close_value":  0.7,
+                                "forward_offset_m":  0.175
+                            },
+                     "80":  {
+                                "name":  "外星人电解质水白桃口味0糖",
+                                "hand":  "left",
+                                "orientation":  "heng",
+                                "gripper_close_value":  0.7,
+                                "forward_offset_m":  0.175
+                            },
+                     "81":  {
+                                "name":  "外星人电解质水西柚口味",
+                                "hand":  "left",
+                                "orientation":  "heng",
+                                "gripper_close_value":  0.7,
+                                "forward_offset_m":  0.175
+                            },
+                     "82":  {
+                                "name":  "尖叫",
+                                "hand":  "left",
+                                "orientation":  "heng",
+                                "gripper_close_value":  0.7,
+                                "forward_offset_m":  0.175
+                            },
+                     "83":  {
+                                "name":  "百岁山矿泉水",
+                                "hand":  "left",
+                                "orientation":  "heng",
+                                "gripper_close_value":  0.7,
+                                "forward_offset_m":  0.175
+                            },
+                     "84":  {
+                                "name":  "脉动观梅止渴饮",
+                                "hand":  "left",
+                                "orientation":  "heng",
+                                "gripper_close_value":  0.7,
+                                "forward_offset_m":  0.175
+                            },
+                     "85":  {
+                                "name":  "脉动芒果口味",
+                                "hand":  "left",
+                                "orientation":  "heng",
+                                "gripper_close_value":  0.7,
+                                "forward_offset_m":  0.175
+                            },
+                     "86":  {
+                                "name":  "脉动菠萝口味",
+                                "hand":  "left",
+                                "orientation":  "heng",
+                                "gripper_close_value":  0.7,
+                                "forward_offset_m":  0.175
+                            },
+                     "87":  {
+                                "name":  "脉动猫薄荷瓶",
+                                "hand":  "left",
+                                "orientation":  "heng",
+                                "gripper_close_value":  0.7,
+                                "forward_offset_m":  0.175
+                            },
+                     "88":  {
+                                "name":  "外星人电解质水青柠口味0糖",
+                                "hand":  "left",
+                                "orientation":  "heng",
+                                "gripper_close_value":  0.7,
+                                "forward_offset_m":  0.175
+                            },
+                     "89":  {
+                                "name":  "宝矿力水特",
+                                "hand":  "left",
+                                "orientation":  "heng",
+                                "gripper_close_value":  0.7,
+                                "forward_offset_m":  0.175
+                            },
+                     "90":  {
+                                "name":  "舒肤佳香皂纯白清香型",
+                                "hand":  "right",
+                                "orientation":  "heng",
+                                "gripper_close_value":  0.8,
+                                "forward_offset_m":  0.175
+                            },
+                     "91":  {
+                                "name":  "舒肤佳香皂芦荟呵护香型",
+                                "hand":  "right",
+                                "orientation":  "heng",
+                                "gripper_close_value":  0.8,
+                                "forward_offset_m":  0.175
+                            },
+                     "92":  {
+                                "name":  "舒肤佳香皂柠檬清新香型",
+                                "hand":  "right",
+                                "orientation":  "heng",
+                                "gripper_close_value":  0.8,
+                                "forward_offset_m":  0.175
+                            },
+                     "93":  {
+                                "name":  "汰渍肥皂",
+                                "hand":  "right",
+                                "orientation":  "heng",
+                                "gripper_close_value":  0.8,
+                                "forward_offset_m":  0.175
+                            },
+                     "94":  {
+                                "name":  "杯子",
+                                "hand":  "right",
+                                "orientation":  "heng",
+                                "gripper_close_value":  0.7,
+                                "forward_offset_m":  0.175
+                            },
+                     "95":  {
+                                "name":  "舒克牙膏竹炭薄荷",
+                                "hand":  "right",
+                                "orientation":  "heng",
+                                "gripper_close_value":  0.7,
+                                "forward_offset_m":  0.175
+                            },
+                     "96":  {
+                                "name":  "舒克牙膏柠檬百香果",
+                                "hand":  "right",
+                                "orientation":  "heng",
+                                "gripper_close_value":  0.7,
+                                "forward_offset_m":  0.175
+                            },
+                     "97":  {
+                                "name":  "舒克牙膏海盐薄荷",
+                                "hand":  "right",
+                                "orientation":  "heng",
+                                "gripper_close_value":  0.7,
+                                "forward_offset_m":  0.175
+                            },
+                     "98":  {
+                                "name":  "冷酸灵云感觉牙刷",
+                                "hand":  "right",
+                                "orientation":  "heng",
+                                "gripper_close_value":  0.7,
+                                "forward_offset_m":  0.175
+                            },
+                     "99":  {
+                                "name":  "Dove沐浴泡泡樱花甜香",
+                                "hand":  "right",
+                                "orientation":  "heng",
+                                "gripper_close_value":  0.85,
+                                "forward_offset_m":  0.1
+                            },
+                     "100":  {
+                                 "name":  "Dove沐浴泡泡白桃果香",
+                                 "hand":  "right",
+                                 "orientation":  "heng",
+                                 "gripper_close_value":  0.85,
+                                 "forward_offset_m":  0.1
+                             },
+                     "101":  {
+                                 "name":  "Dove沐浴泡泡清甜奶香",
+                                 "hand":  "right",
+                                 "orientation":  "heng",
+                                 "gripper_close_value":  0.85,
+                                 "forward_offset_m":  0.1
+                             },
+                     "102":  {
+                                 "name":  "威露士",
+                                 "hand":  "right",
+                                 "orientation":  "heng",
+                                 "gripper_close_value":  0.85,
+                                 "forward_offset_m":  0.1
+                             },
+                     "103":  {
+                                 "name":  "Dove沐浴乳",
+                                 "hand":  "right",
+                                 "orientation":  "heng",
+                                 "gripper_close_value":  0.85,
+                                 "forward_offset_m":  0.1
+                             },
+                     "104":  {
+                                 "name":  "拖鞋",
+                                 "hand":  "right",
+                                 "orientation":  "heng",
+                                 "gripper_close_value":  0.9,
+                                 "forward_offset_m":  0.1
+                             },
+                     "105":  {
+                                 "name":  "Dove沐浴泡泡樱花甜香袋装",
+                                 "hand":  "right",
+                                 "orientation":  "heng",
+                                 "gripper_close_value":  0.85,
+                                 "forward_offset_m":  0.1
+                             },
+                     "106":  {
+                                 "name":  "半亩花田洗发水",
+                                 "hand":  "right",
+                                 "orientation":  "heng",
+                                 "gripper_close_value":  0.9,
+                                 "forward_offset_m":  0.1
+                             },
+                     "107":  {
+                                 "name":  "心相印厨房纸巾",
+                                 "hand":  "right",
+                                 "orientation":  "heng",
+                                 "gripper_close_value":  0.9,
+                                 "forward_offset_m":  0.175
+                             }
+                 }
+}

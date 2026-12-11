@@ -1,0 +1,232 @@
+{
+  "schema_version": 1,
+  "kind": "xrocs.navigation_graph",
+  "created_from": "/home/robot/agent-zyz/navigation/scenes/hotel3/scene.navigation.json",
+  "source_route_sha256": "9c4f995dfca1a2c7b401eaab0040513cde4b432b69bd2f2886522bfbf81ebb7b",
+  "updated_at": "2026-08-15T08:09:00.563+00:00",
+  "map": {
+    "class": "MapSLAM",
+    "name": "/opt/config/custom/bslam/map/scan_map/0814.pcd",
+    "alignment": {
+      "logical_initial_pose": {
+        "x_m": 0.0,
+        "y_m": 0.0,
+        "theta_deg": 0.0
+      },
+      "initial_map_pose": {
+        "x_m": 0.9245655536651611,
+        "y_m": 2.8225936889648438,
+        "yaw_rad": 1.2717311382293701
+      },
+      "anchor_node": "start_point"
+    }
+  },
+  "nodes": [
+    {
+      "name": "start_point",
+      "pose": {
+        "x_m": 0.0,
+        "y_m": 0.0,
+        "theta_deg": 0.0
+      },
+      "source_id": 1
+    },
+    {
+      "name": "point_turnaround",
+      "pose": {
+        "x_m": 3.683863,
+        "y_m": 0.0,
+        "theta_deg": 0.0
+      },
+      "source_id": 2
+    },
+    {
+      "name": "point_pickpillow",
+      "pose": {
+        "x_m": 3.683863,
+        "y_m": -0.617132,
+        "theta_deg": 0.0
+      },
+      "source_id": 3
+    },
+    {
+      "name": "point_putpillow",
+      "pose": {
+        "x_m": 3.683863,
+        "y_m": -1.544794,
+        "theta_deg": 0.0
+      },
+      "source_id": 4
+    },
+    {
+      "name": "point_quilt",
+      "pose": {
+        "x_m": 3.683863,
+        "y_m": -0.826581,
+        "theta_deg": 0.0
+      },
+      "source_id": 5
+    },
+    {
+      "name": "put_quilt",
+      "pose": {
+        "x_m": 3.683863,
+        "y_m": -0.599199,
+        "theta_deg": 0.0
+      },
+      "source_id": 6
+    },
+    {
+      "name": "end_quilt",
+      "pose": {
+        "x_m": 3.683863,
+        "y_m": -0.287261,
+        "theta_deg": 0.0
+      },
+      "source_id": 7
+    }
+  ],
+  "edges": [
+    {
+      "from": "start_point",
+      "to": "point_turnaround",
+      "actions": [
+        {
+          "direction_deg_relative": 0.0,
+          "distance_m": 3.683863,
+          "rotation_deg_ccw": 0.0
+        }
+      ]
+    },
+    {
+      "from": "point_turnaround",
+      "to": "start_point",
+      "actions": [
+        {
+          "direction_deg_relative": 180.0,
+          "distance_m": 3.683863,
+          "rotation_deg_ccw": 0.0
+        }
+      ]
+    },
+    {
+      "from": "point_turnaround",
+      "to": "point_pickpillow",
+      "actions": [
+        {
+          "direction_deg_relative": 270.0,
+          "distance_m": 0.617132,
+          "rotation_deg_ccw": 0.0
+        }
+      ]
+    },
+    {
+      "from": "point_pickpillow",
+      "to": "point_turnaround",
+      "actions": [
+        {
+          "direction_deg_relative": 90.0,
+          "distance_m": 0.617132,
+          "rotation_deg_ccw": 0.0
+        }
+      ]
+    },
+    {
+      "from": "point_pickpillow",
+      "to": "point_putpillow",
+      "actions": [
+        {
+          "direction_deg_relative": 270.0,
+          "distance_m": 0.927662,
+          "rotation_deg_ccw": 0.0
+        }
+      ]
+    },
+    {
+      "from": "point_putpillow",
+      "to": "point_pickpillow",
+      "actions": [
+        {
+          "direction_deg_relative": 90.0,
+          "distance_m": 0.927662,
+          "rotation_deg_ccw": 0.0
+        }
+      ]
+    },
+    {
+      "from": "point_putpillow",
+      "to": "point_quilt",
+      "actions": [
+        {
+          "direction_deg_relative": 90.0,
+          "distance_m": 0.718213,
+          "rotation_deg_ccw": 0.0
+        }
+      ]
+    },
+    {
+      "from": "point_quilt",
+      "to": "point_putpillow",
+      "actions": [
+        {
+          "direction_deg_relative": 270.0,
+          "distance_m": 0.718213,
+          "rotation_deg_ccw": 0.0
+        }
+      ]
+    },
+    {
+      "from": "point_quilt",
+      "to": "put_quilt",
+      "actions": [
+        {
+          "direction_deg_relative": 90.0,
+          "distance_m": 0.22738199999999997,
+          "rotation_deg_ccw": 0.0
+        }
+      ]
+    },
+    {
+      "from": "put_quilt",
+      "to": "point_quilt",
+      "actions": [
+        {
+          "direction_deg_relative": 270.0,
+          "distance_m": 0.22738199999999997,
+          "rotation_deg_ccw": 0.0
+        }
+      ]
+    },
+    {
+      "from": "put_quilt",
+      "to": "end_quilt",
+      "actions": [
+        {
+          "direction_deg_relative": 90.0,
+          "distance_m": 0.31193800000000005,
+          "rotation_deg_ccw": 0.0
+        }
+      ]
+    },
+    {
+      "from": "end_quilt",
+      "to": "put_quilt",
+      "actions": [
+        {
+          "direction_deg_relative": 270.0,
+          "distance_m": 0.31193800000000005,
+          "rotation_deg_ccw": 0.0
+        }
+      ]
+    }
+  ],
+  "scene_editor": {
+    "source_file": "/home/robot/agent-zyz/navigation/scenes/hotel3/scene.json",
+    "scene_width_m": 10,
+    "scene_height_m": 10,
+    "origin_x_offset": null,
+    "obstacles": [],
+    "preserves_connection_actions": false,
+    "coordinate_note": "robots.x/y are imported directly as logical metres; originXOffset is editor display metadata and is not added to coordinates"
+  }
+}

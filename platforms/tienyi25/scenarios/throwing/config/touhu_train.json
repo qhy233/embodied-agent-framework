@@ -1,0 +1,51 @@
+{
+  "sceneW": 10,
+  "sceneH": 10,
+  "originXOffset": 0,
+  "obstacles": [],
+  "robots": [
+    {
+      "id": 1,
+      "name": "start_point",
+      "x": 0.0,
+      "y": 0.0,
+      "angle": 0.0
+    },
+    {
+      "id": 2,
+      "name": "pre1",
+      "x": 0.893864,
+      "y": -0.012596,
+      "angle": 359.230765
+    },
+    {
+      "id": 3,
+      "name": "pre2",
+      "x": 1.492358,
+      "y": -0.017203,
+      "angle": 359.329017
+    },
+    {
+      "id": 4,
+      "name": "tou",
+      "x": 1.353202,
+      "y": -1.368427,
+      "angle": 357.134685
+    }
+  ],
+  "connections": [
+    {
+      "fromId": 1,
+      "toId": 2
+    },
+    {
+      "fromId": 2,
+      "toId": 3
+    },
+    {
+      "fromId": 3,
+      "toId": 4
+    }
+  ],
+  "nextRobotId": 5
+}

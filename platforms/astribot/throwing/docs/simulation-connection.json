@@ -1,0 +1,92 @@
+{
+  "status": "idle",
+  "busy": false,
+  "reason": "",
+  "joints": [],
+  "shoulder_offset": [
+    0,
+    0
+  ],
+  "arrow_present": false,
+  "arrow_source": "none",
+  "release_command_issued": false,
+  "release_command_elapsed_s": null,
+  "release_dispatch_elapsed_s": null,
+  "controller_connected": false,
+  "input_age_s": null,
+  "profile": {
+    "pitch_joint": 0,
+    "yaw_joint": 1,
+    "elbow_joint": 3,
+    "pitch_sign": 1.0,
+    "yaw_sign": -1.0,
+    "aim_speed": 0.2,
+    "aim_range": 0.15,
+    "deadzone": 0.12,
+    "elbow_delta": -0.6,
+    "windup_delta": 0.0,
+    "windup_s": 2.0,
+    "settle_s": 0.5,
+    "swing_s": 0.5,
+    "release_delay_s": 0.215,
+    "release_position": 100.0,
+    "final_hold_s": 0.3,
+    "input_timeout_s": 0.35,
+    "max_tick_gap_s": 0.06,
+    "arrow_ttl_s": 120.0,
+    "rate_hz": 100.0
+  },
+  "hardware_calibrated": false,
+  "error": "",
+  "stop_hold_error": "",
+  "cleanup_error": "",
+  "simulation_check": "passed",
+  "simulation_evidence": {
+    "drivers": {
+      "astribot_arm_right": {
+        "host": "PC260724003",
+        "pid": 66247,
+        "start_tick": "6680979",
+        "instance_id": "PC260724003:66247:4003f2c43140493fa19f4a86b7e14735"
+      },
+      "astribot_gripper_right": {
+        "host": "PC260724003",
+        "pid": 66247,
+        "start_tick": "6680979",
+        "instance_id": "PC260724003:66247:a93ed1baa83d4f1b88ddeb81fc61163e"
+      },
+      "sdk": {
+        "host": "rk3588",
+        "pid": 1736,
+        "instance_id": "58c35fad2271429199b0c433f22240db"
+      }
+    },
+    "sdk_readable": true,
+    "measured_joints": [
+      [
+        -0.653752383406618,
+        -0.3375521363488384,
+        1.4635338696730966,
+        1.4529141977242135,
+        0.40669897585328957,
+        -0.14328791214743122,
+        -0.22378409121569415
+      ],
+      [
+        0.003325775306474372
+      ]
+    ]
+  },
+  "measured_joints": [
+    -0.653752383406618,
+    -0.3375521363488384,
+    1.4635338696730966,
+    1.4529141977242135,
+    0.40669897585328957,
+    -0.14328791214743122,
+    -0.22378409121569415
+  ],
+  "measured_gripper": 0.003325775306474372,
+  "mode": "simulation",
+  "shutting_down": false
+}

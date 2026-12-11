@@ -1,0 +1,50 @@
+[
+  {
+    "image": "retreat-rgb-raw.jpg",
+    "annotated": false,
+    "shape": [
+      360,
+      640,
+      3
+    ],
+    "tail_count": 1,
+    "axis_count": 1,
+    "infer_ms": 290.5,
+    "tail_max_confidence": 0.4031843841075897,
+    "axis_max_confidence": 0.7037677764892578,
+    "tail_threshold": 0.25,
+    "axis_threshold": 0.3,
+    "input_size": [
+      640,
+      640
+    ],
+    "models": [
+      "touhu_box_opening_best.onnx",
+      "touhu_pose_v2_axis_best.onnx"
+    ]
+  },
+  {
+    "image": "tapered-feather-live-preview.jpg",
+    "annotated": true,
+    "shape": [
+      360,
+      640,
+      3
+    ],
+    "tail_count": 1,
+    "axis_count": 0,
+    "infer_ms": 221.0,
+    "tail_max_confidence": 0.627345860004425,
+    "axis_max_confidence": 0.08233191072940826,
+    "tail_threshold": 0.25,
+    "axis_threshold": 0.3,
+    "input_size": [
+      640,
+      640
+    ],
+    "models": [
+      "touhu_box_opening_best.onnx",
+      "touhu_pose_v2_axis_best.onnx"
+    ]
+  }
+]

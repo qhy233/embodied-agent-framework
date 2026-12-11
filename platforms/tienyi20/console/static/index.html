@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TienYi 2.0 Pro Browser Control</title>
+  <link rel="stylesheet" href="/web.css">
+</head>
+<body>
+  <header class="app-header">
+    <div class="brand">
+      <h1>TienYi 2.0 Pro</h1>
+      <span>Browser Control</span>
+    </div>
+    <div class="header-tools" aria-label="系统控制">
+      <button id="connect-button" class="button primary">连接</button>
+      <button id="disconnect-button" class="button">断开</button>
+      <button id="refresh-state-button" class="icon-button" title="刷新状态" aria-label="刷新状态">&#8635;</button>
+      <label class="dry-run-control" for="dry-run-toggle">
+        <input id="dry-run-toggle" type="checkbox" checked>
+        <span>Dry run</span>
+      </label>
+      <div class="connection-summary">
+        <strong id="connection-state">未连接</strong>
+        <span id="state-age">状态: --</span>
+      </div>
+    </div>
+  </header>
+
+  <nav class="tab-bar" aria-label="控制页面">
+    <button class="tab-button active" data-tab="joints">整机关节</button>
+    <button class="tab-button" data-tab="motion">TCP 与底盘</button>
+    <button class="tab-button" data-tab="cameras">三路相机</button>
+    <button class="tab-button" data-tab="poses">JSON 与日志</button>
+  </nav>
+
+  <main class="app-main">
+    <p id="safety-banner" class="safety-banner">正在连接控制台…</p>
+    <section id="tab-joints" class="tab-panel active" aria-label="整机关节">
+      <div class="panel-toolbar">
+        <button id="sync-targets-button" class="button">目标同步为当前值</button>
+        <label class="compact-field">关节步长
+          <input id="joint-step" type="number" min="0.1" step="0.1" value="0.5">
+          <span>°</span>
+        </label>
+      </div>
+      <div class="panel-toolbar" aria-label="关节速度设置">
+        <label class="compact-field">默认速度
+          <input id="joint-default-speed" type="number" step="0.01" inputmode="decimal" aria-label="默认关节速度">
+          <span>rad/s</span>
+        </label>
+        <label class="compact-field">速度上限
+          <input id="joint-max-speed" type="number" step="0.01" inputmode="decimal" aria-label="关节速度上限">
+          <span>rad/s</span>
+        </label>
+        <button id="save-joint-speed-button" class="button">保存速度（后续动作生效）</button>
+        <span id="joint-speed-saved">读取中</span>
+      </div>
+      <p class="hint">手动关节使用上述 rad/s 速度；TCP 和位姿回放使用姿态速度比例。</p>
+      <div class="topology-grid">
+        <div class="limb-column left-side">
+          <section id="left_arm-group" class="control-panel joint-panel"></section>
+          <section id="left-gripper-panel" class="control-panel gripper-panel"></section>
+        </div>
+
+        <div class="body-column">
+          <section id="head-group" class="control-panel joint-panel"></section>
+          <section class="control-panel body-panel">
+            <header><h2>身体高度与俯仰</h2><span class="status-pill blocked">未适配</span></header><p class="inline-warning">2.0 安装包与源码版本的身体协调接口不一致，尚未验收。高度与俯仰暂不开放。</p>
+            <div class="body-current">
+              <span id="body-height-current">height: --</span>
+              <span id="body-pitch-current">pitch: --</span>
+            </div>
+            <div class="form-grid two-columns">
+              <label>目标 height
+                <input id="body-height-target" disabled type="number" min="0.455" max="1" step="0.001" value="1">
+              </label>
+              <label>目标 pitch °
+                <input id="body-pitch-target" disabled type="number" min="-15" max="15" step="0.1" value="0">
+              </label>
+            </div>
+            <button id="body-send-button" disabled class="button primary full-width">发送 height / pitch</button>
+          </section>
+          <section id="waist-group" class="control-panel joint-panel"></section>
+          <section id="leg-group" class="control-panel joint-panel"></section>
+        </div>
+
+        <div class="limb-column right-side">
+          <section id="right_arm-group" class="control-panel joint-panel"></section>
+          <section id="right-gripper-panel" class="control-panel gripper-panel"></section>
+        </div>
+      </div>
+    </section>
+
+    <section id="tab-motion" class="tab-panel" aria-label="TCP 与底盘">
+      <div class="motion-grid">
+        <section id="left-tcp-panel" class="control-panel tcp-panel"></section>
+        <section class="control-panel chassis-panel">
+          <header><h2>底盘移动</h2><span class="status-pill blocked">不可用</span></header>
+          <div class="chassis-pad" aria-label="底盘方向控制">
+            <button disabled title="当前底盘接口不可用">&#8593;</button>
+            <button disabled title="当前底盘接口不可用">&#8634;</button>
+            <button disabled title="当前底盘接口不可用">&#8635;</button>
+            <button disabled title="当前底盘接口不可用">&#8592;</button>
+            <span class="base-center">Base</span>
+            <button disabled title="当前底盘接口不可用">&#8594;</button>
+            <button disabled title="当前底盘接口不可用">&#8595;</button>
+          </div>
+          <div class="form-grid three-columns muted-fields">
+            <label>dx mm<input disabled value="0"></label>
+            <label>dy mm<input disabled value="0"></label>
+            <label>dyaw °<input disabled value="0"></label>
+          </div>
+          <p id="chassis-reason" class="inline-warning">正在读取底盘接口状态。</p>
+        </section>
+        <section id="right-tcp-panel" class="control-panel tcp-panel"></section>
+      </div>
+    </section>
+
+    <section id="tab-cameras" class="tab-panel" aria-label="三路相机">
+      <div class="camera-toolbar">
+        <button id="start-cameras-button" class="button">开始相机订阅</button>
+        <button id="stop-cameras-button" class="button">停止相机订阅</button>
+      </div>
+      <div class="camera-grid">
+        <figure class="camera-card head-camera">
+          <figcaption><strong>头部相机</strong><span id="head-camera-status">等待图像</span></figcaption>
+          <div class="camera-frame"><img id="camera-head" alt="头部相机画面"></div>
+        </figure>
+        <figure class="camera-card">
+          <figcaption><strong>左腕相机</strong><span id="left-camera-status">等待图像</span></figcaption>
+          <div class="camera-frame"><img id="camera-left" alt="左手腕相机画面"></div>
+        </figure>
+        <figure class="camera-card">
+          <figcaption><strong>右腕相机</strong><span id="right-camera-status">等待图像</span></figcaption>
+          <div class="camera-frame"><img id="camera-right" alt="右手腕相机画面"></div>
+        </figure>
+      </div>
+    </section>
+
+    <section id="tab-poses" class="tab-panel" aria-label="JSON 与日志">
+      <div class="pose-log-layout">
+        <section class="control-panel pose-panel">
+          <header><h2>JSON 姿态</h2></header>
+          <label>文件
+            <select id="pose-select"><option value="">加载中...</option></select>
+          </label>
+          <label>保存为
+            <input id="pose-save-name" type="text" placeholder="current_pose.json" autocomplete="off">
+          </label>
+          <fieldset id="pose-capture-groups">
+            <legend>录入范围（只写入选中部分）</legend>
+            <label><input type="checkbox" value="left_arm" checked> 左臂</label>
+            <label><input type="checkbox" value="right_arm" checked> 右臂</label>
+            <label><input type="checkbox" value="head"> 头部</label>
+            <label><input type="checkbox" value="waist"> 腰部</label>
+            <label><input type="checkbox" value="leg"> 腿部 51/52</label>
+          </fieldset>
+          <label><input id="pose-include-grippers" type="checkbox"> 同时录入有实时反馈的夹爪</label>
+          <p>姿态文件保存目标角度；执行采用 xrocs MoveIt 与身体平滑插值。</p>
+          <div class="button-row">
+            <button id="refresh-poses-button" class="button">刷新列表</button>
+            <button id="preview-pose-button" class="button">预览位姿（不发送）</button>
+            <button id="execute-pose-button" class="button primary">执行位姿</button>
+            <button id="hold-position-button" class="button hold-position-button" title="停止最近提交的 JSON 位姿并保持使能，不替代硬件急停" disabled>停止 JSON 并保持</button>
+            <button id="save-current-pose-button" class="button">保存当前位姿</button>
+          </div>
+        </section>
+        <section class="control-panel">
+          <h2>别名姿态 · xrocs</h2>
+          <p>在 postures.json 手动配置别名、描述和必须经过的中间姿态 via。</p>
+          <label>姿态别名 <select id="posture-alias"></select></label>
+          <label>全局速度比例 <input id="posture-scale" type="number" step="0.01"></label>
+          <div class="button-row">
+            <button id="posture-reload" class="button">重载别名</button>
+            <button id="posture-speed" class="button">保存速度比例</button>
+            <button id="posture-connect" class="button">连接共享 MoveIt 执行器</button>
+            <button id="posture-disconnect" class="button">断开 xrocs</button>
+            <button id="posture-preview" class="button">预览目标与阶段</button>
+            <button id="posture-move" class="button primary">切换姿态</button>
+            <button id="posture-cancel" class="button">取消后续阶段</button>
+          </div>
+          <p id="posture-job">尚无姿态任务</p>
+        </section>
+        <section class="control-panel log-panel">
+          <header><h2>运行日志</h2><span id="motion-state" class="status-pill">空闲</span></header>
+          <pre id="log-output" aria-live="polite"></pre><h3>最近命令预览</h3><pre id="command-preview">尚无命令预览</pre>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="/web.js"></script>
+</body>
+</html>

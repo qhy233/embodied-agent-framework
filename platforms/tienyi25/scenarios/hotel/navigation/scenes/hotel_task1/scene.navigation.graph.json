@@ -1,0 +1,1157 @@
+{
+  "schema_version": 1,
+  "kind": "xrocs.navigation_graph",
+  "created_from": "/home/robot/agent-zyz/navigation/scenes/hotel_task1/scene.navigation.json",
+  "source_route_sha256": "38c6f8872b8fea8de163444bd487397835435d1f819a6b17f1fcdb033a64143c",
+  "updated_at": "2026-08-16T18:28:50.344+00:00",
+  "map": {
+    "class": "MapSLAM",
+    "name": "/opt/config/custom/bslam/map/scan_map/4floor.pcd",
+    "alignment": {
+      "logical_initial_pose": {
+        "x_m": 0.0,
+        "y_m": 0.0,
+        "theta_deg": 0.0
+      },
+      "initial_map_pose": {
+        "x_m": 1.2826579809188843,
+        "y_m": -6.438507080078125,
+        "yaw_rad": -0.021257968619465828
+      },
+      "anchor_node": "start_point"
+    }
+  },
+  "nodes": [
+    {
+      "name": "start_point",
+      "pose": {
+        "x_m": 0.0,
+        "y_m": 0.0,
+        "theta_deg": 0.0
+      },
+      "source_id": 1
+    },
+    {
+      "name": "test",
+      "pose": {
+        "x_m": 0.0,
+        "y_m": 1.4,
+        "theta_deg": 0.0
+      },
+      "source_id": 31
+    },
+    {
+      "name": "prepare_1",
+      "pose": {
+        "x_m": 0.0,
+        "y_m": 2.75,
+        "theta_deg": 0.0
+      },
+      "source_id": 2
+    },
+    {
+      "name": "prepare_2",
+      "pose": {
+        "x_m": -0.5,
+        "y_m": 2.75,
+        "theta_deg": 0.0
+      },
+      "source_id": 3
+    },
+    {
+      "name": "catch_bigbox_1",
+      "pose": {
+        "x_m": -0.2,
+        "y_m": 4.97,
+        "theta_deg": 0.0
+      },
+      "source_id": 4
+    },
+    {
+      "name": "catch_bigbox_2",
+      "pose": {
+        "x_m": -1.26,
+        "y_m": 4.97,
+        "theta_deg": 0.0
+      },
+      "source_id": 5
+    },
+    {
+      "name": "catch_bigbox_3",
+      "pose": {
+        "x_m": -1.26,
+        "y_m": 4.14,
+        "theta_deg": 0.0
+      },
+      "source_id": 6
+    },
+    {
+      "name": "catch_bigbox_4",
+      "pose": {
+        "x_m": -0.38,
+        "y_m": 4.14,
+        "theta_deg": 0.0
+      },
+      "source_id": 7
+    },
+    {
+      "name": "catch_smallbox_1",
+      "pose": {
+        "x_m": -0.21,
+        "y_m": 5.27,
+        "theta_deg": 0.0
+      },
+      "source_id": 8
+    },
+    {
+      "name": "catch_smallbox_2",
+      "pose": {
+        "x_m": -1.26,
+        "y_m": 5.27,
+        "theta_deg": 0.0
+      },
+      "source_id": 9
+    },
+    {
+      "name": "catch_smallbox_3",
+      "pose": {
+        "x_m": -1.26,
+        "y_m": 4.37,
+        "theta_deg": 0.0
+      },
+      "source_id": 10
+    },
+    {
+      "name": "catch_smallbox_4",
+      "pose": {
+        "x_m": -0.38,
+        "y_m": 4.37,
+        "theta_deg": 0.0
+      },
+      "source_id": 11
+    },
+    {
+      "name": "catch_oringe_1",
+      "pose": {
+        "x_m": -0.45,
+        "y_m": 5.78,
+        "theta_deg": 0.0
+      },
+      "source_id": 12
+    },
+    {
+      "name": "catch_oringe_2",
+      "pose": {
+        "x_m": -1.26,
+        "y_m": 5.71,
+        "theta_deg": 0.0
+      },
+      "source_id": 13
+    },
+    {
+      "name": "catch_oringe_3",
+      "pose": {
+        "x_m": -1.26,
+        "y_m": 3.9,
+        "theta_deg": 0.0
+      },
+      "source_id": 14
+    },
+    {
+      "name": "catch_oringe_4",
+      "pose": {
+        "x_m": -0.5,
+        "y_m": 3.9,
+        "theta_deg": 0.0
+      },
+      "source_id": 15
+    },
+    {
+      "name": "catch_oringe_5",
+      "pose": {
+        "x_m": -0.49,
+        "y_m": 3.9,
+        "theta_deg": 0.0
+      },
+      "source_id": 16
+    },
+    {
+      "name": "catch_car_1",
+      "pose": {
+        "x_m": -1.26,
+        "y_m": 5.71,
+        "theta_deg": 270.0
+      },
+      "source_id": 17
+    },
+    {
+      "name": "catch_car_2",
+      "pose": {
+        "x_m": 0.3,
+        "y_m": 5.71,
+        "theta_deg": 270.0
+      },
+      "source_id": 33
+    },
+    {
+      "name": "catch_car_3",
+      "pose": {
+        "x_m": 0.3,
+        "y_m": 4.9,
+        "theta_deg": 270.0
+      },
+      "source_id": 18
+    },
+    {
+      "name": "catch_car_4",
+      "pose": {
+        "x_m": 0.3,
+        "y_m": 4.2,
+        "theta_deg": 270.0
+      },
+      "source_id": 23
+    },
+    {
+      "name": "catch_car_5",
+      "pose": {
+        "x_m": 0.3,
+        "y_m": 4.4,
+        "theta_deg": 270.0
+      },
+      "source_id": 34
+    },
+    {
+      "name": "catch_car_6",
+      "pose": {
+        "x_m": -1.26,
+        "y_m": 4.4,
+        "theta_deg": 0.0
+      },
+      "source_id": 35
+    },
+    {
+      "name": "get_oringe_1",
+      "pose": {
+        "x_m": -0.44,
+        "y_m": 3.0,
+        "theta_deg": 0.0
+      },
+      "source_id": 19
+    },
+    {
+      "name": "get_big_1",
+      "pose": {
+        "x_m": -0.44,
+        "y_m": 3.18,
+        "theta_deg": 0.0
+      },
+      "source_id": 20
+    },
+    {
+      "name": "get_small_1",
+      "pose": {
+        "x_m": -0.44,
+        "y_m": 3.4,
+        "theta_deg": 0.0
+      },
+      "source_id": 21
+    },
+    {
+      "name": "get_oringe_2",
+      "pose": {
+        "x_m": -1.26,
+        "y_m": 3.0,
+        "theta_deg": 0.0
+      },
+      "source_id": 22
+    },
+    {
+      "name": "get_together_1",
+      "pose": {
+        "x_m": -1.26,
+        "y_m": 3.8,
+        "theta_deg": 270.0
+      },
+      "source_id": 24
+    },
+    {
+      "name": "get_big_2",
+      "pose": {
+        "x_m": -1.26,
+        "y_m": 3.18,
+        "theta_deg": 0.0
+      },
+      "source_id": 25
+    },
+    {
+      "name": "get_small_2",
+      "pose": {
+        "x_m": -1.26,
+        "y_m": 3.4,
+        "theta_deg": 0.0
+      },
+      "source_id": 26
+    },
+    {
+      "name": "get_together_2",
+      "pose": {
+        "x_m": -0.65,
+        "y_m": 3.8,
+        "theta_deg": 270.0
+      },
+      "source_id": 27
+    },
+    {
+      "name": "get_together_4",
+      "pose": {
+        "x_m": -0.65,
+        "y_m": 2.1,
+        "theta_deg": 270.0
+      },
+      "source_id": 30
+    },
+    {
+      "name": "get_together_3",
+      "pose": {
+        "x_m": -0.65,
+        "y_m": 0.4,
+        "theta_deg": 270.0
+      },
+      "source_id": 28
+    },
+    {
+      "name": "prepare_3",
+      "pose": {
+        "x_m": -0.4,
+        "y_m": 2.4,
+        "theta_deg": 90.0
+      },
+      "source_id": 29
+    }
+  ],
+  "edges": [
+    {
+      "from": "start_point",
+      "to": "test",
+      "actions": [
+        {
+          "direction_deg_relative": 90.0,
+          "distance_m": 1.4,
+          "rotation_deg_ccw": 0.0
+        }
+      ]
+    },
+    {
+      "from": "test",
+      "to": "start_point",
+      "actions": [
+        {
+          "direction_deg_relative": 270.0,
+          "distance_m": 1.4,
+          "rotation_deg_ccw": 0.0
+        }
+      ]
+    },
+    {
+      "from": "test",
+      "to": "prepare_1",
+      "actions": [
+        {
+          "direction_deg_relative": 90.0,
+          "distance_m": 1.35,
+          "rotation_deg_ccw": 0.0
+        }
+      ]
+    },
+    {
+      "from": "prepare_1",
+      "to": "test",
+      "actions": [
+        {
+          "direction_deg_relative": 270.0,
+          "distance_m": 1.35,
+          "rotation_deg_ccw": 0.0
+        }
+      ]
+    },
+    {
+      "from": "prepare_1",
+      "to": "prepare_2",
+      "actions": [
+        {
+          "direction_deg_relative": 180.0,
+          "distance_m": 0.5,
+          "rotation_deg_ccw": 0.0
+        }
+      ]
+    },
+    {
+      "from": "prepare_2",
+      "to": "prepare_1",
+      "actions": [
+        {
+          "direction_deg_relative": 0.0,
+          "distance_m": 0.5,
+          "rotation_deg_ccw": 0.0
+        }
+      ]
+    },
+    {
+      "from": "prepare_2",
+      "to": "catch_oringe_4",
+      "actions": [
+        {
+          "direction_deg_relative": 90.0,
+          "distance_m": 1.15,
+          "rotation_deg_ccw": 0.0
+        }
+      ]
+    },
+    {
+      "from": "catch_oringe_4",
+      "to": "prepare_2",
+      "actions": [
+        {
+          "direction_deg_relative": 270.0,
+          "distance_m": 1.15,
+          "rotation_deg_ccw": 0.0
+        }
+      ]
+    },
+    {
+      "from": "catch_oringe_4",
+      "to": "catch_oringe_5",
+      "actions": [
+        {
+          "direction_deg_relative": 0.0,
+          "distance_m": 0.010000000000000009,
+          "rotation_deg_ccw": 0.0
+        }
+      ]
+    },
+    {
+      "from": "catch_oringe_5",
+      "to": "catch_oringe_4",
+      "actions": [
+        {
+          "direction_deg_relative": 180.0,
+          "distance_m": 0.010000000000000009,
+          "rotation_deg_ccw": 0.0
+        }
+      ]
+    },
+    {
+      "from": "catch_oringe_4",
+      "to": "catch_oringe_3",
+      "actions": [
+        {
+          "direction_deg_relative": 180.0,
+          "distance_m": 0.76,
+          "rotation_deg_ccw": 0.0
+        }
+      ]
+    },
+    {
+      "from": "catch_oringe_3",
+      "to": "catch_oringe_4",
+      "actions": [
+        {
+          "direction_deg_relative": 0.0,
+          "distance_m": 0.76,
+          "rotation_deg_ccw": 0.0
+        }
+      ]
+    },
+    {
+      "from": "catch_oringe_3",
+      "to": "catch_bigbox_3",
+      "actions": [
+        {
+          "direction_deg_relative": 90.0,
+          "distance_m": 0.23999999999999977,
+          "rotation_deg_ccw": 0.0
+        }
+      ]
+    },
+    {
+      "from": "catch_bigbox_3",
+      "to": "catch_oringe_3",
+      "actions": [
+        {
+          "direction_deg_relative": 270.0,
+          "distance_m": 0.23999999999999977,
+          "rotation_deg_ccw": 0.0
+        }
+      ]
+    },
+    {
+      "from": "catch_bigbox_3",
+      "to": "catch_smallbox_3",
+      "actions": [
+        {
+          "direction_deg_relative": 90.0,
+          "distance_m": 0.23000000000000043,
+          "rotation_deg_ccw": 0.0
+        }
+      ]
+    },
+    {
+      "from": "catch_smallbox_3",
+      "to": "catch_bigbox_3",
+      "actions": [
+        {
+          "direction_deg_relative": 270.0,
+          "distance_m": 0.23000000000000043,
+          "rotation_deg_ccw": 0.0
+        }
+      ]
+    },
+    {
+      "from": "catch_smallbox_3",
+      "to": "catch_bigbox_2",
+      "actions": [
+        {
+          "direction_deg_relative": 90.0,
+          "distance_m": 0.5999999999999996,
+          "rotation_deg_ccw": 0.0
+        }
+      ]
+    },
+    {
+      "from": "catch_bigbox_2",
+      "to": "catch_smallbox_3",
+      "actions": [
+        {
+          "direction_deg_relative": 270.0,
+          "distance_m": 0.5999999999999996,
+          "rotation_deg_ccw": 0.0
+        }
+      ]
+    },
+    {
+      "from": "catch_bigbox_2",
+      "to": "catch_smallbox_2",
+      "actions": [
+        {
+          "direction_deg_relative": 90.0,
+          "distance_m": 0.2999999999999998,
+          "rotation_deg_ccw": 0.0
+        }
+      ]
+    },
+    {
+      "from": "catch_smallbox_2",
+      "to": "catch_bigbox_2",
+      "actions": [
+        {
+          "direction_deg_relative": 270.0,
+          "distance_m": 0.2999999999999998,
+          "rotation_deg_ccw": 0.0
+        }
+      ]
+    },
+    {
+      "from": "catch_smallbox_2",
+      "to": "catch_oringe_2",
+      "actions": [
+        {
+          "direction_deg_relative": 90.0,
+          "distance_m": 0.4400000000000004,
+          "rotation_deg_ccw": 0.0
+        }
+      ]
+    },
+    {
+      "from": "catch_oringe_2",
+      "to": "catch_smallbox_2",
+      "actions": [
+        {
+          "direction_deg_relative": 270.0,
+          "distance_m": 0.4400000000000004,
+          "rotation_deg_ccw": 0.0
+        }
+      ]
+    },
+    {
+      "from": "catch_oringe_2",
+      "to": "catch_oringe_1",
+      "actions": [
+        {
+          "direction_deg_relative": 4.9392155421262185,
+          "distance_m": 0.8130190649671138,
+          "rotation_deg_ccw": 0.0
+        }
+      ]
+    },
+    {
+      "from": "catch_oringe_1",
+      "to": "catch_oringe_2",
+      "actions": [
+        {
+          "direction_deg_relative": 184.93921554212622,
+          "distance_m": 0.8130190649671138,
+          "rotation_deg_ccw": 0.0
+        }
+      ]
+    },
+    {
+      "from": "catch_smallbox_2",
+      "to": "catch_smallbox_1",
+      "actions": [
+        {
+          "direction_deg_relative": 0.0,
+          "distance_m": 1.05,
+          "rotation_deg_ccw": 0.0
+        }
+      ]
+    },
+    {
+      "from": "catch_smallbox_1",
+      "to": "catch_smallbox_2",
+      "actions": [
+        {
+          "direction_deg_relative": 180.0,
+          "distance_m": 1.05,
+          "rotation_deg_ccw": 0.0
+        }
+      ]
+    },
+    {
+      "from": "catch_bigbox_2",
+      "to": "catch_bigbox_1",
+      "actions": [
+        {
+          "direction_deg_relative": 0.0,
+          "distance_m": 1.06,
+          "rotation_deg_ccw": 0.0
+        }
+      ]
+    },
+    {
+      "from": "catch_bigbox_1",
+      "to": "catch_bigbox_2",
+      "actions": [
+        {
+          "direction_deg_relative": 180.0,
+          "distance_m": 1.06,
+          "rotation_deg_ccw": 0.0
+        }
+      ]
+    },
+    {
+      "from": "catch_smallbox_3",
+      "to": "catch_smallbox_4",
+      "actions": [
+        {
+          "direction_deg_relative": 0.0,
+          "distance_m": 0.88,
+          "rotation_deg_ccw": 0.0
+        }
+      ]
+    },
+    {
+      "from": "catch_smallbox_4",
+      "to": "catch_smallbox_3",
+      "actions": [
+        {
+          "direction_deg_relative": 180.0,
+          "distance_m": 0.88,
+          "rotation_deg_ccw": 0.0
+        }
+      ]
+    },
+    {
+      "from": "catch_bigbox_3",
+      "to": "catch_bigbox_4",
+      "actions": [
+        {
+          "direction_deg_relative": 0.0,
+          "distance_m": 0.88,
+          "rotation_deg_ccw": 0.0
+        }
+      ]
+    },
+    {
+      "from": "catch_bigbox_4",
+      "to": "catch_bigbox_3",
+      "actions": [
+        {
+          "direction_deg_relative": 180.0,
+          "distance_m": 0.88,
+          "rotation_deg_ccw": 0.0
+        }
+      ]
+    },
+    {
+      "from": "prepare_3",
+      "to": "prepare_2",
+      "actions": [
+        {
+          "direction_deg_relative": 15.945395900922847,
+          "distance_m": 0.36400549446402597,
+          "rotation_deg_ccw": -90.0
+        }
+      ]
+    },
+    {
+      "from": "prepare_2",
+      "to": "prepare_3",
+      "actions": [
+        {
+          "direction_deg_relative": 285.94539590092285,
+          "distance_m": 0.36400549446402597,
+          "rotation_deg_ccw": 90.0
+        }
+      ]
+    },
+    {
+      "from": "catch_car_3",
+      "to": "catch_car_4",
+      "actions": [
+        {
+          "direction_deg_relative": 0.0,
+          "distance_m": 0.7000000000000002,
+          "rotation_deg_ccw": 0.0
+        }
+      ]
+    },
+    {
+      "from": "catch_car_4",
+      "to": "catch_car_3",
+      "actions": [
+        {
+          "direction_deg_relative": 180.0,
+          "distance_m": 0.7000000000000002,
+          "rotation_deg_ccw": 0.0
+        }
+      ]
+    },
+    {
+      "from": "get_small_1",
+      "to": "get_small_2",
+      "actions": [
+        {
+          "direction_deg_relative": 180.0,
+          "distance_m": 0.8200000000000001,
+          "rotation_deg_ccw": 0.0
+        }
+      ]
+    },
+    {
+      "from": "get_small_2",
+      "to": "get_small_1",
+      "actions": [
+        {
+          "direction_deg_relative": 0.0,
+          "distance_m": 0.8200000000000001,
+          "rotation_deg_ccw": 0.0
+        }
+      ]
+    },
+    {
+      "from": "get_small_2",
+      "to": "get_big_2",
+      "actions": [
+        {
+          "direction_deg_relative": 270.0,
+          "distance_m": 0.21999999999999975,
+          "rotation_deg_ccw": 0.0
+        }
+      ]
+    },
+    {
+      "from": "get_big_2",
+      "to": "get_small_2",
+      "actions": [
+        {
+          "direction_deg_relative": 90.0,
+          "distance_m": 0.21999999999999975,
+          "rotation_deg_ccw": 0.0
+        }
+      ]
+    },
+    {
+      "from": "get_big_2",
+      "to": "get_oringe_2",
+      "actions": [
+        {
+          "direction_deg_relative": 270.0,
+          "distance_m": 0.18000000000000016,
+          "rotation_deg_ccw": 0.0
+        }
+      ]
+    },
+    {
+      "from": "get_oringe_2",
+      "to": "get_big_2",
+      "actions": [
+        {
+          "direction_deg_relative": 90.0,
+          "distance_m": 0.18000000000000016,
+          "rotation_deg_ccw": 0.0
+        }
+      ]
+    },
+    {
+      "from": "get_big_2",
+      "to": "get_big_1",
+      "actions": [
+        {
+          "direction_deg_relative": 0.0,
+          "distance_m": 0.8200000000000001,
+          "rotation_deg_ccw": 0.0
+        }
+      ]
+    },
+    {
+      "from": "get_big_1",
+      "to": "get_big_2",
+      "actions": [
+        {
+          "direction_deg_relative": 180.0,
+          "distance_m": 0.8200000000000001,
+          "rotation_deg_ccw": 0.0
+        }
+      ]
+    },
+    {
+      "from": "get_oringe_1",
+      "to": "get_oringe_2",
+      "actions": [
+        {
+          "direction_deg_relative": 180.0,
+          "distance_m": 0.8200000000000001,
+          "rotation_deg_ccw": 0.0
+        }
+      ]
+    },
+    {
+      "from": "get_oringe_2",
+      "to": "get_oringe_1",
+      "actions": [
+        {
+          "direction_deg_relative": 0.0,
+          "distance_m": 0.8200000000000001,
+          "rotation_deg_ccw": 0.0
+        }
+      ]
+    },
+    {
+      "from": "get_oringe_2",
+      "to": "catch_oringe_3",
+      "actions": [
+        {
+          "direction_deg_relative": 90.0,
+          "distance_m": 0.8999999999999999,
+          "rotation_deg_ccw": 0.0
+        }
+      ]
+    },
+    {
+      "from": "catch_oringe_3",
+      "to": "get_oringe_2",
+      "actions": [
+        {
+          "direction_deg_relative": 270.0,
+          "distance_m": 0.8999999999999999,
+          "rotation_deg_ccw": 0.0
+        }
+      ]
+    },
+    {
+      "from": "get_together_1",
+      "to": "catch_oringe_3",
+      "actions": [
+        {
+          "direction_deg_relative": 180.0,
+          "distance_m": 0.10000000000000009,
+          "rotation_deg_ccw": 90.0
+        }
+      ]
+    },
+    {
+      "from": "catch_oringe_3",
+      "to": "get_together_1",
+      "actions": [
+        {
+          "direction_deg_relative": 270.0,
+          "distance_m": 0.10000000000000009,
+          "rotation_deg_ccw": -90.0
+        }
+      ]
+    },
+    {
+      "from": "get_oringe_2",
+      "to": "get_together_1",
+      "actions": [
+        {
+          "direction_deg_relative": 90.0,
+          "distance_m": 0.7999999999999998,
+          "rotation_deg_ccw": -90.0
+        }
+      ]
+    },
+    {
+      "from": "get_together_1",
+      "to": "get_oringe_2",
+      "actions": [
+        {
+          "direction_deg_relative": 0.0,
+          "distance_m": 0.7999999999999998,
+          "rotation_deg_ccw": 90.0
+        }
+      ]
+    },
+    {
+      "from": "get_together_2",
+      "to": "get_together_1",
+      "actions": [
+        {
+          "direction_deg_relative": 270.0,
+          "distance_m": 0.61,
+          "rotation_deg_ccw": 0.0
+        }
+      ]
+    },
+    {
+      "from": "get_together_1",
+      "to": "get_together_2",
+      "actions": [
+        {
+          "direction_deg_relative": 90.0,
+          "distance_m": 0.61,
+          "rotation_deg_ccw": 0.0
+        }
+      ]
+    },
+    {
+      "from": "get_together_2",
+      "to": "get_together_4",
+      "actions": [
+        {
+          "direction_deg_relative": 0.0,
+          "distance_m": 1.6999999999999997,
+          "rotation_deg_ccw": 0.0
+        }
+      ]
+    },
+    {
+      "from": "get_together_4",
+      "to": "get_together_2",
+      "actions": [
+        {
+          "direction_deg_relative": 180.0,
+          "distance_m": 1.6999999999999997,
+          "rotation_deg_ccw": 0.0
+        }
+      ]
+    },
+    {
+      "from": "get_together_4",
+      "to": "get_together_3",
+      "actions": [
+        {
+          "direction_deg_relative": 0.0,
+          "distance_m": 1.7000000000000002,
+          "rotation_deg_ccw": 0.0
+        }
+      ]
+    },
+    {
+      "from": "get_together_3",
+      "to": "get_together_4",
+      "actions": [
+        {
+          "direction_deg_relative": 180.0,
+          "distance_m": 1.7000000000000002,
+          "rotation_deg_ccw": 0.0
+        }
+      ]
+    },
+    {
+      "from": "catch_oringe_3",
+      "to": "catch_car_1",
+      "actions": [
+        {
+          "direction_deg_relative": 90.0,
+          "distance_m": 1.81,
+          "rotation_deg_ccw": -90.0
+        }
+      ]
+    },
+    {
+      "from": "catch_car_1",
+      "to": "catch_oringe_3",
+      "actions": [
+        {
+          "direction_deg_relative": 0.0,
+          "distance_m": 1.81,
+          "rotation_deg_ccw": 90.0
+        }
+      ]
+    },
+    {
+      "from": "catch_car_1",
+      "to": "catch_car_2",
+      "actions": [
+        {
+          "direction_deg_relative": 90.0,
+          "distance_m": 1.56,
+          "rotation_deg_ccw": 0.0
+        }
+      ]
+    },
+    {
+      "from": "catch_car_2",
+      "to": "catch_car_1",
+      "actions": [
+        {
+          "direction_deg_relative": 270.0,
+          "distance_m": 1.56,
+          "rotation_deg_ccw": 0.0
+        }
+      ]
+    },
+    {
+      "from": "catch_car_2",
+      "to": "catch_car_3",
+      "actions": [
+        {
+          "direction_deg_relative": 0.0,
+          "distance_m": 0.8099999999999996,
+          "rotation_deg_ccw": 0.0
+        }
+      ]
+    },
+    {
+      "from": "catch_car_3",
+      "to": "catch_car_2",
+      "actions": [
+        {
+          "direction_deg_relative": 180.0,
+          "distance_m": 0.8099999999999996,
+          "rotation_deg_ccw": 0.0
+        }
+      ]
+    },
+    {
+      "from": "catch_car_4",
+      "to": "catch_car_5",
+      "actions": [
+        {
+          "direction_deg_relative": 180.0,
+          "distance_m": 0.20000000000000018,
+          "rotation_deg_ccw": 0.0
+        }
+      ]
+    },
+    {
+      "from": "catch_car_5",
+      "to": "catch_car_4",
+      "actions": [
+        {
+          "direction_deg_relative": 0.0,
+          "distance_m": 0.20000000000000018,
+          "rotation_deg_ccw": 0.0
+        }
+      ]
+    },
+    {
+      "from": "catch_car_5",
+      "to": "catch_car_6",
+      "actions": [
+        {
+          "direction_deg_relative": 270.0,
+          "distance_m": 1.56,
+          "rotation_deg_ccw": 90.0
+        }
+      ]
+    },
+    {
+      "from": "catch_car_6",
+      "to": "catch_car_5",
+      "actions": [
+        {
+          "direction_deg_relative": 0.0,
+          "distance_m": 1.56,
+          "rotation_deg_ccw": -90.0
+        }
+      ]
+    },
+    {
+      "from": "catch_car_6",
+      "to": "get_oringe_2",
+      "actions": [
+        {
+          "direction_deg_relative": 270.0,
+          "distance_m": 1.4000000000000004,
+          "rotation_deg_ccw": 0.0
+        }
+      ]
+    },
+    {
+      "from": "get_oringe_2",
+      "to": "catch_car_6",
+      "actions": [
+        {
+          "direction_deg_relative": 90.0,
+          "distance_m": 1.4000000000000004,
+          "rotation_deg_ccw": 0.0
+        }
+      ]
+    },
+    {
+      "from": "catch_bigbox_2",
+      "to": "catch_oringe_3",
+      "actions": [
+        {
+          "direction_deg_relative": 270.0,
+          "distance_m": 1.0699999999999998,
+          "rotation_deg_ccw": 0.0
+        }
+      ]
+    },
+    {
+      "from": "catch_oringe_3",
+      "to": "catch_bigbox_2",
+      "actions": [
+        {
+          "direction_deg_relative": 90.0,
+          "distance_m": 1.0699999999999998,
+          "rotation_deg_ccw": 0.0
+        }
+      ]
+    },
+    {
+      "from": "catch_smallbox_2",
+      "to": "catch_oringe_3",
+      "actions": [
+        {
+          "direction_deg_relative": 270.0,
+          "distance_m": 1.3699999999999997,
+          "rotation_deg_ccw": 0.0
+        }
+      ]
+    },
+    {
+      "from": "catch_oringe_3",
+      "to": "catch_smallbox_2",
+      "actions": [
+        {
+          "direction_deg_relative": 90.0,
+          "distance_m": 1.3699999999999997,
+          "rotation_deg_ccw": 0.0
+        }
+      ]
+    }
+  ],
+  "scene_editor": {
+    "source_file": "/home/robot/agent-zyz/navigation/scenes/hotel_task1/scene.json",
+    "scene_width_m": 10,
+    "scene_height_m": 10,
+    "origin_x_offset": null,
+    "obstacles": [],
+    "preserves_connection_actions": false,
+    "coordinate_note": "robots.x/y are imported directly as logical metres; originXOffset is editor display metadata and is not added to coordinates"
+  }
+}

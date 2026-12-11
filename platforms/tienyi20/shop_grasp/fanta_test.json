@@ -1,0 +1,11 @@
+{
+  "motion_config": "config.json",
+  "product_id": 3,
+  "moveit_velocity_scale": 0.05,
+  "moveit_acceleration_scale": 0.0025,
+  "moveit_timeout_s": 240,
+  "right_close_position": 0.43,
+  "gripper_feedback_timeout_s": 5,
+  "gripper_observe_seconds": 1,
+  "results_directory": "test_runs"
+}

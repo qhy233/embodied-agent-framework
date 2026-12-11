@@ -1,0 +1,50 @@
+{
+  "robot_host": "127.0.0.1",
+  "leg_profile": "tianyi2_coupled_v1",
+  "port": 8020,
+  "max_state_age_seconds": 1.0,
+  "default_speed_rad_s": 0.3,
+  "max_speed_rad_s": 1.0,
+  "current_limits_a": {
+    "head": 3.0,
+    "arm": 3.0,
+    "waist": 3.0,
+    "leg": 3.0
+  },
+  "grippers": {
+    "left": {
+      "host": "127.0.0.1",
+      "set_port": 4242,
+      "get_port": 4243,
+      "speed": 64,
+      "force": 64
+    },
+    "right": {
+      "host": "127.0.0.1",
+      "set_port": 4244,
+      "get_port": 4245,
+      "speed": 64,
+      "force": 1
+    }
+  },
+  "cameras": {
+    "head": {
+      "label": "头部 Orbbec Gemini 336",
+      "topic": "/ob_camera_head/color/image_raw/compressed",
+      "type": "compressed"
+    },
+    "left": {
+      "label": "左腕 Orbbec Gemini 336",
+      "topic": "/web_camera_a/color/image_raw/compressed",
+      "type": "compressed",
+      "serial": "CAMERA_SERIAL_CHANGE_ME"
+    },
+    "right": {
+      "label": "右腕 Orbbec Gemini 336",
+      "topic": "/web_camera_b/color/image_raw/compressed",
+      "type": "compressed",
+      "serial": "CAMERA_SERIAL_CHANGE_ME"
+    }
+  },
+  "postures_file": "postures.json"
+}

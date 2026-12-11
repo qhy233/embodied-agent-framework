@@ -1,0 +1,480 @@
+{
+  "schema_version": 1,
+  "kind": "xrocs.navigation_graph",
+  "created_from": "/home/robot/agent-zyz/navigation/scenes/hotel0/map.navigation.json",
+  "source_route_sha256": "286669b31828a9117393111c34ec638933f3909ce50904b402bc764b4fb6acaa",
+  "updated_at": "2026-08-15T08:29:08.731+00:00",
+  "map": {
+    "class": "MapSLAM",
+    "name": "",
+    "alignment": {
+      "logical_initial_pose": {
+        "x_m": 0.0,
+        "y_m": 0.0,
+        "theta_deg": 0.0
+      },
+      "initial_map_pose": {
+        "x_m": 0.0,
+        "y_m": 0.0,
+        "yaw_rad": 0.0
+      },
+      "anchor_node": "start_point"
+    }
+  },
+  "nodes": [
+    {
+      "name": "start_point",
+      "pose": {
+        "x_m": 0.0,
+        "y_m": 0.0,
+        "theta_deg": 0.0
+      },
+      "source_id": 1
+    },
+    {
+      "name": "left_water_1",
+      "pose": {
+        "x_m": -0.581615,
+        "y_m": 2.135255,
+        "theta_deg": 180.0
+      },
+      "source_id": 3
+    },
+    {
+      "name": "center_1",
+      "pose": {
+        "x_m": 0.0,
+        "y_m": 2.135255,
+        "theta_deg": 180.0
+      },
+      "source_id": 4
+    },
+    {
+      "name": "left_tuoxie",
+      "pose": {
+        "x_m": -0.573474,
+        "y_m": 2.029336,
+        "theta_deg": 180.0
+      },
+      "source_id": 5
+    },
+    {
+      "name": "center_3",
+      "pose": {
+        "x_m": 0.0,
+        "y_m": 2.029336,
+        "theta_deg": 180.0
+      },
+      "source_id": 8
+    },
+    {
+      "name": "center_4",
+      "pose": {
+        "x_m": 0.0,
+        "y_m": 2.236786,
+        "theta_deg": 180.0
+      },
+      "source_id": 6
+    },
+    {
+      "name": "left_maojin_1",
+      "pose": {
+        "x_m": -0.633914,
+        "y_m": 2.236786,
+        "theta_deg": 180.0
+      },
+      "source_id": 7
+    },
+    {
+      "name": "put_maojin_1",
+      "pose": {
+        "x_m": 1.737,
+        "y_m": 0.0,
+        "theta_deg": 0.0
+      },
+      "source_id": 9
+    },
+    {
+      "name": "put_maojin_2",
+      "pose": {
+        "x_m": 1.737,
+        "y_m": -1.05,
+        "theta_deg": 270.0
+      },
+      "source_id": 10
+    },
+    {
+      "name": "put_water_1",
+      "pose": {
+        "x_m": 3.555,
+        "y_m": 0.0,
+        "theta_deg": 90.0
+      },
+      "source_id": 11
+    },
+    {
+      "name": "put_water_2",
+      "pose": {
+        "x_m": 3.555,
+        "y_m": 0.1,
+        "theta_deg": 90.0
+      },
+      "source_id": 12
+    },
+    {
+      "name": "put_tuoxie_1",
+      "pose": {
+        "x_m": 5.78,
+        "y_m": 0.0,
+        "theta_deg": 270.0
+      },
+      "source_id": 13
+    },
+    {
+      "name": "put_tuoxie_2",
+      "pose": {
+        "x_m": 5.78,
+        "y_m": -1.0,
+        "theta_deg": 270.0
+      },
+      "source_id": 14
+    },
+    {
+      "name": "dou_maojin",
+      "pose": {
+        "x_m": 7.505,
+        "y_m": 0.0,
+        "theta_deg": 90.0
+      },
+      "source_id": 15
+    },
+    {
+      "name": "prepare_2",
+      "pose": {
+        "x_m": 3.555,
+        "y_m": 0.0,
+        "theta_deg": 0.0
+      },
+      "source_id": 16
+    }
+  ],
+  "edges": [
+    {
+      "from": "start_point",
+      "to": "center_3",
+      "actions": [
+        {
+          "direction_deg_relative": 90.0,
+          "distance_m": 2.029336,
+          "rotation_deg_ccw": -180.0
+        }
+      ]
+    },
+    {
+      "from": "center_3",
+      "to": "start_point",
+      "actions": [
+        {
+          "direction_deg_relative": 90.0,
+          "distance_m": 2.029336,
+          "rotation_deg_ccw": -180.0
+        }
+      ]
+    },
+    {
+      "from": "center_1",
+      "to": "center_3",
+      "actions": [
+        {
+          "direction_deg_relative": 90.0,
+          "distance_m": 0.1059190000000001,
+          "rotation_deg_ccw": 0.0
+        }
+      ]
+    },
+    {
+      "from": "center_3",
+      "to": "center_1",
+      "actions": [
+        {
+          "direction_deg_relative": 270.0,
+          "distance_m": 0.1059190000000001,
+          "rotation_deg_ccw": 0.0
+        }
+      ]
+    },
+    {
+      "from": "center_1",
+      "to": "center_4",
+      "actions": [
+        {
+          "direction_deg_relative": 270.0,
+          "distance_m": 0.10153100000000004,
+          "rotation_deg_ccw": 0.0
+        }
+      ]
+    },
+    {
+      "from": "center_4",
+      "to": "center_1",
+      "actions": [
+        {
+          "direction_deg_relative": 90.0,
+          "distance_m": 0.10153100000000004,
+          "rotation_deg_ccw": 0.0
+        }
+      ]
+    },
+    {
+      "from": "center_1",
+      "to": "left_water_1",
+      "actions": [
+        {
+          "direction_deg_relative": 0.0,
+          "distance_m": 0.581615,
+          "rotation_deg_ccw": 0.0
+        }
+      ]
+    },
+    {
+      "from": "left_water_1",
+      "to": "center_1",
+      "actions": [
+        {
+          "direction_deg_relative": 180.0,
+          "distance_m": 0.581615,
+          "rotation_deg_ccw": 0.0
+        }
+      ]
+    },
+    {
+      "from": "center_4",
+      "to": "left_maojin_1",
+      "actions": [
+        {
+          "direction_deg_relative": 0.0,
+          "distance_m": 0.633914,
+          "rotation_deg_ccw": 0.0
+        }
+      ]
+    },
+    {
+      "from": "left_maojin_1",
+      "to": "center_4",
+      "actions": [
+        {
+          "direction_deg_relative": 180.0,
+          "distance_m": 0.633914,
+          "rotation_deg_ccw": 0.0
+        }
+      ]
+    },
+    {
+      "from": "center_3",
+      "to": "left_tuoxie",
+      "actions": [
+        {
+          "direction_deg_relative": 0.0,
+          "distance_m": 0.573474,
+          "rotation_deg_ccw": 0.0
+        }
+      ]
+    },
+    {
+      "from": "left_tuoxie",
+      "to": "center_3",
+      "actions": [
+        {
+          "direction_deg_relative": 180.0,
+          "distance_m": 0.573474,
+          "rotation_deg_ccw": 0.0
+        }
+      ]
+    },
+    {
+      "from": "start_point",
+      "to": "put_maojin_1",
+      "actions": [
+        {
+          "direction_deg_relative": 0.0,
+          "distance_m": 1.737,
+          "rotation_deg_ccw": 0.0
+        }
+      ]
+    },
+    {
+      "from": "put_maojin_1",
+      "to": "start_point",
+      "actions": [
+        {
+          "direction_deg_relative": 180.0,
+          "distance_m": 1.737,
+          "rotation_deg_ccw": 0.0
+        }
+      ]
+    },
+    {
+      "from": "put_maojin_1",
+      "to": "put_maojin_2",
+      "actions": [
+        {
+          "direction_deg_relative": 270.0,
+          "distance_m": 1.05,
+          "rotation_deg_ccw": -90.0
+        }
+      ]
+    },
+    {
+      "from": "put_maojin_2",
+      "to": "put_maojin_1",
+      "actions": [
+        {
+          "direction_deg_relative": 180.0,
+          "distance_m": 1.05,
+          "rotation_deg_ccw": 90.0
+        }
+      ]
+    },
+    {
+      "from": "put_maojin_1",
+      "to": "put_water_1",
+      "actions": [
+        {
+          "direction_deg_relative": 0.0,
+          "distance_m": 1.818,
+          "rotation_deg_ccw": 90.0
+        }
+      ]
+    },
+    {
+      "from": "put_water_1",
+      "to": "put_maojin_1",
+      "actions": [
+        {
+          "direction_deg_relative": 90.0,
+          "distance_m": 1.818,
+          "rotation_deg_ccw": -90.0
+        }
+      ]
+    },
+    {
+      "from": "put_water_1",
+      "to": "put_water_2",
+      "actions": [
+        {
+          "direction_deg_relative": 0.0,
+          "distance_m": 0.1,
+          "rotation_deg_ccw": 0.0
+        }
+      ]
+    },
+    {
+      "from": "put_water_2",
+      "to": "put_water_1",
+      "actions": [
+        {
+          "direction_deg_relative": 180.0,
+          "distance_m": 0.1,
+          "rotation_deg_ccw": 0.0
+        }
+      ]
+    },
+    {
+      "from": "put_water_1",
+      "to": "put_tuoxie_1",
+      "actions": [
+        {
+          "direction_deg_relative": 270.0,
+          "distance_m": 2.225,
+          "rotation_deg_ccw": -180.0
+        }
+      ]
+    },
+    {
+      "from": "put_tuoxie_1",
+      "to": "put_water_1",
+      "actions": [
+        {
+          "direction_deg_relative": 270.0,
+          "distance_m": 2.225,
+          "rotation_deg_ccw": -180.0
+        }
+      ]
+    },
+    {
+      "from": "put_tuoxie_1",
+      "to": "put_tuoxie_2",
+      "actions": [
+        {
+          "direction_deg_relative": 0.0,
+          "distance_m": 1.0,
+          "rotation_deg_ccw": 0.0
+        }
+      ]
+    },
+    {
+      "from": "put_tuoxie_2",
+      "to": "put_tuoxie_1",
+      "actions": [
+        {
+          "direction_deg_relative": 180.0,
+          "distance_m": 1.0,
+          "rotation_deg_ccw": 0.0
+        }
+      ]
+    },
+    {
+      "from": "put_tuoxie_1",
+      "to": "dou_maojin",
+      "actions": [
+        {
+          "direction_deg_relative": 90.0,
+          "distance_m": 1.7249999999999996,
+          "rotation_deg_ccw": -180.0
+        }
+      ]
+    },
+    {
+      "from": "dou_maojin",
+      "to": "put_tuoxie_1",
+      "actions": [
+        {
+          "direction_deg_relative": 90.0,
+          "distance_m": 1.7249999999999996,
+          "rotation_deg_ccw": -180.0
+        }
+      ]
+    },
+    {
+      "from": "put_water_1",
+      "to": "prepare_2",
+      "actions": [
+        {
+          "direction_deg_relative": 0.0,
+          "distance_m": 0.0,
+          "rotation_deg_ccw": -90.0
+        }
+      ]
+    },
+    {
+      "from": "prepare_2",
+      "to": "put_water_1",
+      "actions": [
+        {
+          "direction_deg_relative": 0.0,
+          "distance_m": 0.0,
+          "rotation_deg_ccw": 90.0
+        }
+      ]
+    }
+  ],
+  "scene_editor": {
+    "source_file": "/home/robot/agent-zyz/navigation/scenes/hotel0/map.json",
+    "scene_width_m": 10,
+    "scene_height_m": 10,
+    "origin_x_offset": null,
+    "obstacles": [],
+    "preserves_connection_actions": false,
+    "coordinate_note": "robots.x/y are imported directly as logical metres; originXOffset is editor display metadata and is not added to coordinates"
+  }
+}

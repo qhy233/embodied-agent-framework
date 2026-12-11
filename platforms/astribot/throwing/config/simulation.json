@@ -1,0 +1,69 @@
+{
+  "hardware_calibrated": false,
+  "calibration_note": "Simulation only: 45 degree internal elbow angle corresponds to joint_4=141.340191746 degrees on installed T1 MJCF. No hardware calibration.",
+  "profile": {
+    "pitch_joint": 0,
+    "yaw_joint": 1,
+    "elbow_joint": 3,
+    "pitch_sign": 1.0,
+    "yaw_sign": -1.0,
+    "aim_speed": 0.2,
+    "aim_range": 0.15,
+    "deadzone": 0.12,
+    "elbow_delta": -1.3089969389957472,
+    "windup_delta": 0.0,
+    "windup_s": 2.0,
+    "settle_s": 0.5,
+    "swing_s": 0.3,
+    "release_delay_s": 0.22,
+    "release_position": 100.0,
+    "final_hold_s": 0.3,
+    "input_timeout_s": 0.35,
+    "max_tick_gap_s": 0.06,
+    "arrow_ttl_s": 120.0,
+    "rate_hz": 100.0,
+    "swing_curve": "trapezoid",
+    "aim_mode": "cartesian"
+  },
+  "start_envelope_rad": [
+    [
+      1.4201391056210009,
+      1.500139105621001
+    ],
+    [
+      -0.04,
+      0.04
+    ],
+    [
+      1.5307963267948965,
+      1.6107963267948966
+    ],
+    [
+      2.4268517113662407,
+      2.5068517113662407
+    ],
+    [
+      -0.04,
+      0.04
+    ],
+    [
+      -0.04,
+      0.04
+    ],
+    [
+      -0.04,
+      0.04
+    ]
+  ],
+  "ready_joints_rad": [
+    1.460139105621001,
+    0.0,
+    1.5707963267948966,
+    2.4668517113662407,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "ready_gripper": 20.0,
+  "prepare_s": 4.0
+}

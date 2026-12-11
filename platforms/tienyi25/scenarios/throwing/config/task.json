@@ -1,0 +1,141 @@
+{
+  "station": {
+    "head_camera_key": "head",
+    "head_color_encoding": "bgr",
+    "head_depth_unit": "mm",
+    "hand_camera_key": "hand",
+    "hand_color_encoding": "bgr",
+    "hand_depth_unit": "mm",
+    "control_rate_hz": 100.0
+  },
+  "motion": {
+    "moveit_timeout_s": 60.0,
+    "moveit_velocity_scale": 0.1,
+    "moveit_acceleration_scale": 0.1
+  },
+  "navigation": {
+    "initial_node": "start_point",
+    "linear_speed_m_s": 0.2,
+    "angular_speed_rad_s": 0.0
+  },
+  "vision": {
+    "pose_model": "models/touhu_pose_v2_axis_best.pt",
+    "tail_model": "models/touhu_box_opening_best.pt",
+    "predict_conf": 0.05,
+    "tail_predict_conf": 0.25,
+    "min_ready_conf": 0.30,
+    "min_usable_conf": 0.25,
+    "imgsz": 960,
+    "alpha": 0.45,
+    "min_axis_len_px": 28.0,
+    "dark_pixel_threshold": 95.0,
+    "shaft_roi_half_width_px": 18,
+    "shaft_roi_half_length_px": 38,
+    "min_shaft_dark_ratio": 0.10,
+    "max_shaft_fit_error_px": 7.5,
+    "depth_frames": 5,
+    "depth_mad_max_m": 0.012
+  },
+  "pot_vision": {
+    "model": "models/pot_full_colored_best.pt",
+    "confidence": 0.15,
+    "imgsz": 1280,
+    "depth_frames": 5,
+    "min_depth_m": 0.20,
+    "max_depth_m": 5.0,
+    "body_depth_band_m": 0.15,
+    "min_depth_samples": 6,
+    "position_mode": "fixed_height_ray",
+    "opening_height_waist_m": -0.6617,
+    "junction_x_ratios": [0.0, 1.0],
+    "junction_y_ratio": 0.50,
+    "junction_roi_radius_px": 8,
+    "junction_min_depth_samples": 10,
+    "junction_depth_band_m": 0.15,
+    "junction_local_depth_tolerance_m": 0.015,
+    "junction_to_opening_offset_waist_m": [0.0, 0.0, 0.0],
+    "max_junction_z_difference_m": 0.015,
+    "max_height_error_m": 0.025,
+    "max_horizontal_error_m": 0.15
+  },
+  "feather_vision": {
+    "selection_mode": "nearest_x_count_then_maximum_y",
+    "min_select_conf": 0.05,
+    "left_edge_margin_ratio": 0.0,
+    "track_max_center_distance_ratio": 0.03,
+    "min_bbox_aspect_ratio": 0.60,
+    "association_max_distance_ratio": 0.012,
+    "stable_track_min_frames": 3,
+    "cluster_lower_fraction": 0.55,
+    "min_corner_gap_bbox_ratio": 0.50,
+    "min_box_cluster_size": 2,
+    "min_waist_z_m":0.30,
+    "max_depth_m": 2.0
+  },
+  "tool": {
+    "left": {
+      "translation_m": [0.03, -0.016, -0.112],
+      "rotation_xyzw": [0.0, 0.0, 0.0, 1.0]
+    },
+    "right": {
+      "translation_m": [0.01, 0.0153, -0.171],
+      "rotation_xyzw": [0.0, 0.0, 0.0, 1.0]
+    }
+  },
+  "grasp": {
+    "tool_rotation_xyzw": [0.10617, -0.67647, -0.03264, 0.72805],
+    "above_height_m": -0.15,
+    "side_offset_m": 0.02,
+    "extract_height_m": 0.3,
+    "extract_step_m": 0.1,
+    "cartesian_velocity_scale": 0.05,
+    "settle_s": 5.0,
+    "body_height_grasp": 0.8,
+    "body_height_extract": 1.0
+  },
+  "left_feather_grasp": {
+    "tool_rotation_xyzw": null,
+    "cartesian_velocity_scale": 0.05,
+    "axis_skip_threshold_m": 0.01,
+    "horizontal_step_m": 0.03,
+    "vertical_step_m": 0.05,
+    "motion_verify_tolerance_m": 0.01,
+    "hand_settle_s": 1.0
+  },
+  "handover": {
+    "hand_settle_s": 1.0
+  },
+  "throw": {
+    "prep_s": 3.0,
+    "prep_hold_s": 1.0,
+    "windup_s": 2.0,
+    "windup_hold_s": 0.5,
+    "swing_s": 0.5,
+    "hand_open_s": 0.22,
+    "final_hold_s": 0.6,
+    "recovery_s": 2.5,
+    "id24_speed_limit_rad_s": 7.0
+  },
+  "aim": {
+    "reference": {
+      "pot_xyz":  [1.898649, -0.117096, -0.661700],
+      "release_time_s": 0.215
+    },
+    "kappa": 0.8705,
+    "release_clamp_s": [0.175, 0.240],
+    "max_waist_correction_rad": 0.35,
+    "pot_height_tolerance_m": 0.03,
+    "recheck": {
+      "enabled": true,
+      "settle_s": 0.5,
+      "range_tolerance_m": 0.015,
+      "azimuth_tolerance_rad": 0.0175,
+      "residual_limit_rad": 0.035,
+      "residual_deadband_rad": 0.0035
+    }
+  },
+  "move":{
+    "total_distance":1.22,
+    "handover_distance":0.25
+  }
+}

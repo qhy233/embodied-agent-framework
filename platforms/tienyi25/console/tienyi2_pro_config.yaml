@@ -1,0 +1,230 @@
+# Shared runtime configuration for the TienYi 2.0 Pro helper scripts.
+
+common:
+  basic:
+    control_rate_hz: 100
+    connect_wait_seconds: 1.0
+  force_sensor: {}
+
+  hand:
+    left:
+      enable: true
+      type: Robotiq2f85Zmq
+      hand_ip: 172.16.16.87
+      hand_set_port: "4244"
+      hand_get_port: "4245"
+      sub_hand_joints: true
+      speed: 255
+      force: 255
+    right:
+      enable: true
+      type: Robotiq2f85Zmq
+      hand_ip: 172.16.16.87
+      hand_set_port: "4242"
+      hand_get_port: "4243"
+      sub_hand_joints: true
+      speed: 255
+      force: 255
+
+  camera: {}
+
+profiles:
+  pose:
+    robot:
+      enable: true
+      controller:
+        sub_robot_state: true
+        sub_head_status: true
+        sub_arm_status: true
+        sub_waist_status: true
+        sub_leg_status: true
+        enable_pin_kine: true
+        enable_head_controller: true
+        enable_arm_controller: true
+        enable_waist_controller: true
+        enable_leg_controller: true
+        enable_body_pitch_controller: true
+        enable_chassis_controller: false
+        enable_direct_motion_controller: false
+        enable_moveit_motion_controller: false
+        # Motor speed limits in rad/s. These apply to direct joint commands
+        # and JSON poses sent by tienyi2_pro_station.py.
+        head:
+          motor:
+            spd: [0.3, 0.3, 0.3]
+        arm:
+          motor:
+            spd: [0.2, 0.2, 0.2, 0.2, 0.2, 0.2, 0.2, 0.2, 0.2, 0.2, 0.2, 0.2, 0.2, 0.25]
+        waist:
+          motor:
+            spd: [0.3, 0.3]
+        leg:
+          motor:
+            spd: [0.3, 0.3]
+      arm:
+        mode: position
+      waist:
+        mode: position
+      leg:
+        mode: position
+
+  micro_adjust:
+    hand:
+      left:
+        enable: false
+      right:
+        enable: false
+    robot:
+      enable: true
+      controller:
+        sub_robot_state: true
+        sub_arm_status: true
+        enable_pin_kine: true
+        enable_arm_controller: true
+      arm:
+        mode: position
+    motion:
+      urdf_path: tianyi25_urdf.urdf  #机器人 URDF 文件路径，用于计算关节、TCP 位姿、雅可比矩阵和关节限位。相对路径会相对于 YAML 所在目录解析。
+      damping: 0.01   #阻尼最小二乘系数，代码使用 J·Jᵀ + damping²·I。增大可提高奇异位形附近的稳定性，但求解会更保守、残差可能增大。
+      gain: 0.7   #每轮 IK 修正比例。0.7 表示使用计算修正量的 70%；越大收敛越快，越小越平稳。范围为 (0, 1]。
+      max_dq: 0.2   #一次 TCP 微调命令中，每个关节目标角相对当前角度的最大变化量。单位为 rad，0.1 rad ≈ 5.73°。它不是关节速度，也不是每轮迭代的增量限制。
+      max_translation_mm: 50.0   #单次 TCP 平移距离上限。按 sqrt(dx²+dy²+dz²) 计算总位移，当前最多允许 50 mm。
+      orientation_weight: 0.2   #姿态误差在 IK 中相对位置误差的权重。越大越强调保持夹爪姿态；越小越优先满足 XYZ 位置。
+      max_iterations: 30    #ions: 30一次指令最多进行 30 轮数值 IK 迭代。不是机器人分 30 步运动。
+      position_tolerance_mm: 5   #TCP 位置允许残差。最终误差超过容差时拒绝发送动作。小位移时，代码还会自动使用更严格的有效容差。
+      orientation_tolerance_deg: 3   #TCP 姿态允许误差，当前要求最终姿态与开始姿态的旋转误差不超过 0.2°。
+      joint_limit_margin_deg: 0.5    #与 URDF 关节上下限预留的安全角度，正常情况下目标不会进入距离限位 0.5° 的区域。
+
+  chassis:
+    hand:
+      left:
+        enable: false
+      right:
+        enable: false
+    robot:
+      enable: true
+      controller:
+        sub_robot_state: true
+        sub_head_status: false
+        sub_arm_status: false
+        sub_waist_status: false
+        sub_leg_status: false
+        enable_pin_kine: false
+        enable_head_controller: false
+        enable_arm_controller: false
+        enable_waist_controller: false
+        enable_leg_controller: false
+        enable_body_pitch_controller: false
+        enable_chassis_controller: true
+        enable_direct_motion_controller: false
+        enable_moveit_motion_controller: false
+    chassis:
+      publish_rate_hz: 20.0
+      max_linear_speed_mps: 0.15
+      max_angular_speed_rps: 0.50
+      max_duration_seconds: 10.0
+      stop_repeat: 3
+      default_linear_speed_mps: 0.03
+      default_angular_speed_rps: 0.15
+
+  gui:
+    robot:
+      enable: true
+      controller:
+        sub_robot_state: true
+        sub_head_status: true
+        sub_arm_status: true
+        sub_waist_status: true
+        sub_leg_status: true
+        enable_pin_kine: true
+        enable_head_controller: true
+        enable_arm_controller: true
+        enable_waist_controller: true
+        enable_leg_controller: true
+        enable_body_pitch_controller: true
+        enable_chassis_controller: true
+        enable_direct_motion_controller: false
+        enable_moveit_motion_controller: false
+        # Motor speed limits in rad/s. The web JSON pose selector and all
+        # ordinary joint controls use this profile.
+        head:
+          motor:
+            spd: [0.3, 0.3, 0.3]
+        arm:
+          motor:
+            spd: [0.2, 0.2, 0.2, 0.2, 0.2, 0.2, 0.2, 0.2, 0.2, 0.2, 0.2, 0.2, 0.2, 0.25]
+        waist:
+          motor:
+            spd: [0.3, 0.3]
+        leg:
+          motor:
+            spd: [0.3, 0.3]
+      arm:
+        mode: position
+      waist:
+        mode: position
+      leg:
+        mode: position
+    camera:
+      head:
+        enable: true
+        type: OrbbecCameraRos2
+        camera_name: ob_camera_head
+        use_compress_rgb: true
+        use_compress_depth: false
+        is_use_time_synchronizer: true
+        sub_rgb_image: true
+        sub_depth_image: false
+      left_wrist:
+        enable: true
+        type: RealSenseCameraRos2
+        camera_name: realcam_left_hand/realcam_left_hand
+        use_compress_rgb: false
+        use_compress_depth: false
+        is_use_time_synchronizer: true
+        sub_rgb_image: true
+        sub_depth_image: false
+      right_wrist:
+        enable: true
+        type: RealSenseCameraRos2
+        camera_name: realcam_right_hand/realcam_right_hand
+        use_compress_rgb: false
+        use_compress_depth: false
+        is_use_time_synchronizer: true
+        sub_rgb_image: true
+        sub_depth_image: false
+    motion:
+      urdf_path: tianyi25_urdf.urdf  #机器人 URDF 文件路径，用于计算关节、TCP 位姿、雅可比矩阵和关节限位。相对路径会相对于 YAML 所在目录解析。
+      damping: 0.01   #阻尼最小二乘系数，代码使用 J·Jᵀ + damping²·I。增大可提高奇异位形附近的稳定性，但求解会更保守、残差可能增大。
+      gain: 0.7   #每轮 IK 修正比例。0.7 表示使用计算修正量的 70%；越大收敛越快，越小越平稳。范围为 (0, 1]。
+      max_dq: 0.2   #一次 TCP 微调命令中，每个关节目标角相对当前角度的最大变化量。单位为 rad，0.1 rad ≈ 5.73°。它不是关节速度，也不是每轮迭代的增量限制。
+      max_translation_mm: 50.0   #单次 TCP 平移距离上限。按 sqrt(dx²+dy²+dz²) 计算总位移，当前最多允许 50 mm。
+      orientation_weight: 0.2   #姿态误差在 IK 中相对位置误差的权重。越大越强调保持夹爪姿态；越小越优先满足 XYZ 位置。
+      max_iterations: 30    #ions: 30一次指令最多进行 30 轮数值 IK 迭代。不是机器人分 30 步运动。
+      position_tolerance_mm: 5   #TCP 位置允许残差。最终误差超过容差时拒绝发送动作。小位移时，代码还会自动使用更严格的有效容差。
+      orientation_tolerance_deg: 3   #TCP 姿态允许误差，当前要求最终姿态与开始姿态的旋转误差不超过 0.2°。
+      joint_limit_margin_deg: 0.5    #与 URDF 关节上下限预留的安全角度，正常情况下目标不会进入距离限位 0.5° 的区域。
+    chassis:
+      publish_rate_hz: 20.0
+      max_linear_speed_mps: 0.15
+      max_angular_speed_rps: 0.50
+      max_duration_seconds: 10.0
+      stop_repeat: 3
+      default_linear_speed_mps: 0.03
+      default_angular_speed_rps: 0.15
+    gui:
+      camera_views:
+        head:
+          label: 头部
+          station_name: head
+          fps: 10
+        left:
+          label: 左腕
+          station_name: left_wrist
+          serial: "260522275213"
+          fps: 10
+        right:
+          label: 右腕
+          station_name: right_wrist
+          serial: "260522271607"
+          fps: 10

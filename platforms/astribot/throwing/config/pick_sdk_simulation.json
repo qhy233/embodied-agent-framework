@@ -1,0 +1,92 @@
+{
+  "camera_name": "right_D405",
+  "image_size": [
+    640,
+    360
+  ],
+  "K": [
+    [
+      311.7691453623979,
+      0,
+      320.0
+    ],
+    [
+      0,
+      311.7691453623979,
+      180.0
+    ],
+    [
+      0,
+      0,
+      1
+    ]
+  ],
+  "distortion": [
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "depth_aligned_to_color": true,
+  "depth_scale_m": 1.0,
+  "T_ee_camera": [
+    [
+      -0.9988469575866398,
+      0.04723338187821326,
+      -0.008588536328176962,
+      0.007720000000000002
+    ],
+    [
+      0.009413698677535911,
+      0.017275286977935615,
+      -0.9998064546386158,
+      0.05591999999999997
+    ],
+    [
+      -0.04707587064645856,
+      -0.9987344852843406,
+      -0.01770000866386953,
+      0.04318999999999999
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "calibration_id": "OFFICIAL-SIM-510511551aee",
+  "grasp_offset_m": 0.06,
+  "confidence": 0.35,
+  "stable_frames": 4,
+  "max_frame_age_s": 0.75,
+  "target_expiry_s": 1.0,
+  "shaft_dark_threshold": 100,
+  "shaft_depth_tolerance_m": 0.012,
+  "position_tolerance_m": 0.008,
+  "max_target_jump_m": 0.015,
+  "motion_enabled": false,
+  "robot_type": "T1",
+  "command_frame_verified": true,
+  "grasp_quaternion_xyzw": null,
+  "ee_to_grasp_point_m": null,
+  "approach_offset_m": null,
+  "prepare_pose": null,
+  "workspace_min_m": null,
+  "workspace_max_m": null,
+  "max_speed_m_s": 0.03,
+  "max_segment_m": 0.4,
+  "test_lift_m": 0.015,
+  "gripper_open_q": null,
+  "gripper_closed_q": null,
+  "gripper_contact_q_min": null,
+  "gripper_contact_q_max": null,
+  "gripper_min_abs_torque": null,
+  "gripper_max_force_n": 10,
+  "gripper_calibration_id": "",
+  "model_parameter_source": "sim/official/parameters.json",
+  "depth_alignment_evidence": "official snapshot renderer uses identical RGB/depth camera and mount roll; docs/official-rgbd-probe.json stationary reference error 3.08mm",
+  "yolo_threads": 4,
+  "latch_stationary_target": true
+}

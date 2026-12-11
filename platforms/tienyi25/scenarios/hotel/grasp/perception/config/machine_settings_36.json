@@ -1,0 +1,25 @@
+{
+  "machine_id": 36,
+  "grippers": {
+    "left": {
+      "serial_device": "/dev/serial/by-id/usb-FTDI_USB_TO_RS-485_DAASNAJ7-if00-port0",
+      "server_ip": "127.0.0.1",
+      "set_port": 4242,
+      "get_port": 4243,
+      "slave_id": 9,
+      "state_read_freq": 30,
+      "speed": 255,
+      "force": 255
+    },
+    "right": {
+      "serial_device": "/dev/serial/by-id/usb-FTDI_USB_TO_RS-485_DAATR86U-if00-port0",
+      "server_ip": "127.0.0.1",
+      "set_port": 4244,
+      "get_port": 4245,
+      "slave_id": 9,
+      "state_read_freq": 30,
+      "speed": 255,
+      "force": 255
+    }
+  }
+}

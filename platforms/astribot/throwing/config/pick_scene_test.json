@@ -1,0 +1,38 @@
+{
+  "backend": "pickup_scene_local_mujoco_only",
+  "hardware_calibrated": false,
+  "note": "Local MuJoCo only. Air approximation replaces inherited viscosity 0.1 Pa s. Free arrow; original mass, inertia, contacts, friction and force limits retained. No calibrated aerodynamics or hardware calibration.",
+  "scene": "../app_touhu_pick/sim/generated/scene.xml",
+  "prepare_pose": "config/prepare_pose_45deg.json",
+  "closed_position": 100,
+  "profile": {
+    "pitch_sign": 1,
+    "yaw_sign": -1,
+    "aim_range": 0.15,
+    "elbow_delta": -1.3089969389957472,
+    "swing_s": 0.3,
+    "release_delay_s": 0.22,
+    "release_position": 0,
+    "swing_curve": "trapezoid"
+  },
+  "physics": {
+    "robot_bias_compensation": true,
+    "timestep_s": 0.001,
+    "cone": "elliptic",
+    "pad_condim": 4,
+    "initial_gripper_rad": 0.897,
+    "arrow_fixture_frame": "tool",
+    "viscosity_pa_s": 1.81e-05,
+    "fluid_density_kg_m3": 1.225
+  },
+  "joint_velocity_limits_rad_s": [
+    3,
+    3,
+    3,
+    5,
+    10,
+    5,
+    5
+  ],
+  "velocity_limit_source": "Installed astribot_sdk/robot_config/astribot_t1_v3/model/urdf/astribot_arm_right.urdf; elbow limit 5 rad/s; SDK runtime still queries actual limits."
+}

@@ -1,0 +1,353 @@
+[
+  {
+    "i": 0,
+    "vision": {
+      "source": "yolo_rgbd",
+      "ready": false,
+      "message": "YOLO识别画面已过期，禁止使用旧抓点；等待右腕停稳后定位",
+      "frame_id": 360853,
+      "frame_stamp": 1789884159.9431186,
+      "infer_ms": 553.3,
+      "tail_count": 1,
+      "axis_count": 1,
+      "target": null,
+      "tail_max_confidence": 0.7121585011482239,
+      "axis_max_confidence": 0.5010770559310913,
+      "tail_threshold": 0.25,
+      "axis_threshold": 0.3,
+      "input_size": [
+        640,
+        640
+      ],
+      "models": [
+        "touhu_box_opening_best.onnx",
+        "touhu_pose_v2_axis_best.onnx"
+      ],
+      "input_error": "等待右腕停稳后定位",
+      "frame_age_s": 1.848886489868164
+    },
+    "runtime": {
+      "host": "rk3588",
+      "pid": 1250126,
+      "embedded": true,
+      "pc_app_required": false,
+      "sdk_connection": null,
+      "scene_error": null,
+      "joint_feedback_count": 273,
+      "phase": "idle"
+    },
+    "frame_age_s": 0.01677680015563965
+  },
+  {
+    "i": 2,
+    "vision": {
+      "source": "yolo_rgbd",
+      "ready": false,
+      "message": "YOLO识别画面已过期，禁止使用旧抓点；官方RGB-D或工具位姿过期",
+      "frame_id": 360918,
+      "frame_stamp": 1789884162.1010711,
+      "infer_ms": 572.6,
+      "tail_count": 1,
+      "axis_count": 1,
+      "target": null,
+      "tail_max_confidence": 0.7124283909797668,
+      "axis_max_confidence": 0.5026445984840393,
+      "tail_threshold": 0.25,
+      "axis_threshold": 0.3,
+      "input_size": [
+        640,
+        640
+      ],
+      "models": [
+        "touhu_box_opening_best.onnx",
+        "touhu_pose_v2_axis_best.onnx"
+      ],
+      "input_error": "官方RGB-D或工具位姿过期",
+      "frame_age_s": 4.6126768589019775
+    },
+    "runtime": {
+      "host": "rk3588",
+      "pid": 1250126,
+      "embedded": true,
+      "pc_app_required": false,
+      "sdk_connection": null,
+      "scene_error": null,
+      "joint_feedback_count": 371,
+      "phase": "idle"
+    },
+    "frame_age_s": 4.2939372062683105
+  },
+  {
+    "i": 3,
+    "vision": {
+      "source": "yolo_rgbd",
+      "ready": false,
+      "message": "YOLO识别画面已过期，禁止使用旧抓点；官方RGB-D或工具位姿过期",
+      "frame_id": 360918,
+      "frame_stamp": 1789884162.1010711,
+      "infer_ms": 572.6,
+      "tail_count": 1,
+      "axis_count": 1,
+      "target": null,
+      "tail_max_confidence": 0.7124283909797668,
+      "axis_max_confidence": 0.5026445984840393,
+      "tail_threshold": 0.25,
+      "axis_threshold": 0.3,
+      "input_size": [
+        640,
+        640
+      ],
+      "models": [
+        "touhu_box_opening_best.onnx",
+        "touhu_pose_v2_axis_best.onnx"
+      ],
+      "input_error": "官方RGB-D或工具位姿过期",
+      "frame_age_s": 7.958375453948975
+    },
+    "runtime": {
+      "host": "rk3588",
+      "pid": 1250126,
+      "embedded": true,
+      "pc_app_required": false,
+      "sdk_connection": null,
+      "scene_error": null,
+      "joint_feedback_count": 461,
+      "phase": "idle"
+    },
+    "frame_age_s": 7.6397271156311035
+  },
+  {
+    "i": 4,
+    "vision": {
+      "source": "yolo_rgbd",
+      "ready": false,
+      "message": "YOLO识别画面已过期，禁止使用旧抓点；官方RGB-D或工具位姿过期",
+      "frame_id": 360918,
+      "frame_stamp": 1789884162.1010711,
+      "infer_ms": 572.6,
+      "tail_count": 1,
+      "axis_count": 1,
+      "target": null,
+      "tail_max_confidence": 0.7124283909797668,
+      "axis_max_confidence": 0.5026445984840393,
+      "tail_threshold": 0.25,
+      "axis_threshold": 0.3,
+      "input_size": [
+        640,
+        640
+      ],
+      "models": [
+        "touhu_box_opening_best.onnx",
+        "touhu_pose_v2_axis_best.onnx"
+      ],
+      "input_error": "官方RGB-D或工具位姿过期",
+      "frame_age_s": 8.8176109790802
+    },
+    "runtime": {
+      "host": "rk3588",
+      "pid": 1250126,
+      "embedded": true,
+      "pc_app_required": false,
+      "sdk_connection": null,
+      "scene_error": null,
+      "joint_feedback_count": 483,
+      "phase": "idle"
+    },
+    "frame_age_s": 8.498865604400635
+  },
+  {
+    "i": 5,
+    "vision": {
+      "source": "yolo_rgbd",
+      "ready": false,
+      "message": "YOLO识别画面已过期，禁止使用旧抓点；官方RGB-D或工具位姿过期",
+      "frame_id": 360918,
+      "frame_stamp": 1789884162.1010711,
+      "infer_ms": 572.6,
+      "tail_count": 1,
+      "axis_count": 1,
+      "target": null,
+      "tail_max_confidence": 0.7124283909797668,
+      "axis_max_confidence": 0.5026445984840393,
+      "tail_threshold": 0.25,
+      "axis_threshold": 0.3,
+      "input_size": [
+        640,
+        640
+      ],
+      "models": [
+        "touhu_box_opening_best.onnx",
+        "touhu_pose_v2_axis_best.onnx"
+      ],
+      "input_error": "官方RGB-D或工具位姿过期",
+      "frame_age_s": 9.845402240753174
+    },
+    "runtime": {
+      "host": "rk3588",
+      "pid": 1250126,
+      "embedded": true,
+      "pc_app_required": false,
+      "sdk_connection": null,
+      "scene_error": null,
+      "joint_feedback_count": 511,
+      "phase": "idle"
+    },
+    "frame_age_s": 9.526663064956665
+  },
+  {
+    "i": 6,
+    "vision": {
+      "source": "yolo_rgbd",
+      "ready": false,
+      "message": "YOLO识别画面已过期，禁止使用旧抓点；官方底盘位姿未更新，禁止发布抓点",
+      "frame_id": 360918,
+      "frame_stamp": 1789884162.1010711,
+      "infer_ms": 572.6,
+      "tail_count": 1,
+      "axis_count": 1,
+      "target": null,
+      "tail_max_confidence": 0.7124283909797668,
+      "axis_max_confidence": 0.5026445984840393,
+      "tail_threshold": 0.25,
+      "axis_threshold": 0.3,
+      "input_size": [
+        640,
+        640
+      ],
+      "models": [
+        "touhu_box_opening_best.onnx",
+        "touhu_pose_v2_axis_best.onnx"
+      ],
+      "input_error": "官方底盘位姿未更新，禁止发布抓点",
+      "frame_age_s": 10.900812864303589
+    },
+    "runtime": {
+      "host": "rk3588",
+      "pid": 1250126,
+      "embedded": true,
+      "pc_app_required": false,
+      "sdk_connection": null,
+      "scene_error": null,
+      "joint_feedback_count": 529,
+      "phase": "idle"
+    },
+    "frame_age_s": 0.027087688446044922
+  },
+  {
+    "i": 7,
+    "vision": {
+      "source": "yolo_rgbd",
+      "ready": false,
+      "message": "YOLO识别画面已过期，禁止使用旧抓点；等待右腕停稳后定位",
+      "frame_id": 361259,
+      "frame_stamp": 1789884173.4697309,
+      "infer_ms": 535.3,
+      "tail_count": 1,
+      "axis_count": 1,
+      "target": null,
+      "tail_max_confidence": 0.715662956237793,
+      "axis_max_confidence": 0.5014278888702393,
+      "tail_threshold": 0.25,
+      "axis_threshold": 0.3,
+      "input_size": [
+        640,
+        640
+      ],
+      "models": [
+        "touhu_box_opening_best.onnx",
+        "touhu_pose_v2_axis_best.onnx"
+      ],
+      "input_error": "等待右腕停稳后定位",
+      "frame_age_s": 1.785456657409668
+    },
+    "runtime": {
+      "host": "rk3588",
+      "pid": 1250126,
+      "embedded": true,
+      "pc_app_required": false,
+      "sdk_connection": null,
+      "scene_error": null,
+      "joint_feedback_count": 565,
+      "phase": "idle"
+    },
+    "frame_age_s": 0.018558979034423828
+  },
+  {
+    "i": 9,
+    "vision": {
+      "source": "yolo_rgbd",
+      "ready": false,
+      "message": "YOLO识别画面已过期，禁止使用旧抓点；官方RGB-D或工具位姿过期",
+      "frame_id": 361318,
+      "frame_stamp": 1789884175.429925,
+      "infer_ms": 575.9,
+      "tail_count": 1,
+      "axis_count": 1,
+      "target": null,
+      "tail_max_confidence": 0.7153008580207825,
+      "axis_max_confidence": 0.5012964010238647,
+      "tail_threshold": 0.25,
+      "axis_threshold": 0.3,
+      "input_size": [
+        640,
+        640
+      ],
+      "models": [
+        "touhu_box_opening_best.onnx",
+        "touhu_pose_v2_axis_best.onnx"
+      ],
+      "input_error": "官方RGB-D或工具位姿过期",
+      "frame_age_s": 5.826891899108887
+    },
+    "runtime": {
+      "host": "rk3588",
+      "pid": 1250126,
+      "embedded": true,
+      "pc_app_required": false,
+      "sdk_connection": null,
+      "scene_error": null,
+      "joint_feedback_count": 682,
+      "phase": "idle"
+    },
+    "frame_age_s": 5.449144601821899
+  },
+  {
+    "i": 11,
+    "vision": {
+      "source": "yolo_rgbd",
+      "ready": false,
+      "message": "YOLO识别画面已过期，禁止使用旧抓点；官方RGB-D或工具位姿过期",
+      "frame_id": 361318,
+      "frame_stamp": 1789884175.429925,
+      "infer_ms": 575.9,
+      "tail_count": 1,
+      "axis_count": 1,
+      "target": null,
+      "tail_max_confidence": 0.7153008580207825,
+      "axis_max_confidence": 0.5012964010238647,
+      "tail_threshold": 0.25,
+      "axis_threshold": 0.3,
+      "input_size": [
+        640,
+        640
+      ],
+      "models": [
+        "touhu_box_opening_best.onnx",
+        "touhu_pose_v2_axis_best.onnx"
+      ],
+      "input_error": "官方RGB-D或工具位姿过期",
+      "frame_age_s": 10.756134271621704
+    },
+    "runtime": {
+      "host": "rk3588",
+      "pid": 1250126,
+      "embedded": true,
+      "pc_app_required": false,
+      "sdk_connection": null,
+      "scene_error": null,
+      "joint_feedback_count": 788,
+      "phase": "idle"
+    },
+    "frame_age_s": 10.378368377685547
+  }
+]

@@ -1,0 +1,96 @@
+{
+  "checks": [
+    {
+      "name": "Manifest File",
+      "passed": true,
+      "details": "manifest.yaml found and parsed successfully"
+    },
+    {
+      "name": "Manifest and Runtime Contract",
+      "passed": true,
+      "issues": [],
+      "details": "manifest schema, entrypoint, routes and REQUIRED_METAS are aligned"
+    },
+    {
+      "name": "Standard API Endpoints",
+      "passed": true,
+      "issues": [],
+      "details": "All required endpoints are implemented"
+    },
+    {
+      "name": "Code Standards",
+      "passed": true,
+      "issues": [],
+      "details": "Code follows Astribot standards"
+    },
+    {
+      "name": "Required Metas Declaration",
+      "passed": true,
+      "issues": [],
+      "details": "No meta dependencies found"
+    },
+    {
+      "name": "Entrypoint Configuration",
+      "passed": true,
+      "issues": [],
+      "details": "Entrypoint: python -m src.main"
+    },
+    {
+      "name": "UI Build",
+      "passed": true,
+      "issues": [],
+      "details": "UI build artifacts found in ui/dist"
+    },
+    {
+      "name": "UI Import Map Alignment",
+      "passed": true,
+      "issues": [],
+      "details": "4 个外部依赖都能被宿主解析：@astribot/ui, @astribot/ui/stores, react, react/jsx-runtime"
+    },
+    {
+      "name": "i18n Translations",
+      "passed": true,
+      "issues": [
+        "Warning: hardcoded Chinese text (wrap with the template's t('...') from use-translation.ts): ui/src/App.tsx:137: 遥控投壶 · 投箭模块",
+        "Warning: hardcoded Chinese text (wrap with the template's t('...') from use-translation.ts): ui/src/App.tsx:137: 瞄准，然后投出",
+        "Warning: hardcoded Chinese text (wrap with the template's t('...') from use-translation.ts): ui/src/App.tsx:152: 仿真连接与起投准备",
+        "Warning: hardcoded Chinese text (wrap with the template's t('...') from use-translation.ts): ui/src/App.tsx:152: 先检查连接，再让模拟右臂缓慢移到起投位。此模式保留真机标定锁。",
+        "Warning: hardcoded Chinese text (wrap with the template's t('...') from use-translation.ts): ui/src/App.tsx:153: 检查仿真连接",
+        "Warning: hardcoded Chinese text (wrap with the template's t('...') from use-translation.ts): ui/src/App.tsx:153: 模拟右臂移到起投位（4秒）",
+        "Warning: hardcoded Chinese text (wrap with the template's t('...') from use-translation.ts): ui/src/App.tsx:160: 01 · 接收持箭状态",
+        "Warning: hardcoded Chinese text (wrap with the template's t('...') from use-translation.ts): ui/src/App.tsx:160: 取箭由另一模块完成。每轮重新确认；夹爪闭合本身不能证明夹住了箭。",
+        "Warning: hardcoded Chinese text (wrap with the template's t('...') from use-translation.ts): ui/src/App.tsx:162: 我确认右手已夹住箭",
+        "Warning: hardcoded Chinese text (wrap with the template's t('...') from use-translation.ts): ui/src/App.tsx:163: 底盘已停止，投掷区域与姿态已确认",
+        "Warning: hardcoded Chinese text (wrap with the template's t('...') from use-translation.ts): ui/src/App.tsx:165: 当前T1轨迹尚未标定，真实运动入口锁定。",
+        "Warning: hardcoded Chinese text (wrap with the template's t('...') from use-translation.ts): ui/src/App.tsx:166: 没有夹住箭 / 掉箭",
+        "Warning: hardcoded Chinese text (wrap with the template's t('...') from use-translation.ts): ui/src/App.tsx:166: 停止本轮",
+        "Warning: hardcoded Chinese text (wrap with the template's t('...') from use-translation.ts): ui/src/App.tsx:170: 上下偏移",
+        "Warning: hardcoded Chinese text (wrap with the template's t('...') from use-translation.ts): ui/src/App.tsx:170: 左右偏移",
+        "Warning: hardcoded Chinese text (wrap with the template's t('...') from use-translation.ts): ui/src/App.tsx:172: 目标距原点",
+        "Warning: hardcoded Chinese text (wrap with the template's t('...') from use-translation.ts): ui/src/App.tsx:176: 使用屏幕模拟手柄",
+        "Warning: hardcoded Chinese text (wrap with the template's t('...') from use-translation.ts): ui/src/App.tsx:177: 模拟按住LB",
+        "Warning: hardcoded Chinese text (wrap with the template's t('...') from use-translation.ts): ui/src/App.tsx:179: 模拟X：投掷一次",
+        "Warning: hardcoded Chinese text (wrap with the template's t('...') from use-translation.ts): ui/src/App.tsx:183: 03 · 固定肘部轨迹与延时释放",
+        "Warning: hardcoded Chinese text (wrap with the template's t('...') from use-translation.ts): ui/src/App.tsx:185: 前摆时间",
+        "Warning: hardcoded Chinese text (wrap with the template's t('...') from use-translation.ts): ui/src/App.tsx:186: 释放延时",
+        "Warning: hardcoded Chinese text (wrap with the template's t('...') from use-translation.ts): ui/src/App.tsx:187: 肘部增量",
+        "Warning: hardcoded Chinese text (wrap with the template's t('...') from use-translation.ts): ui/src/App.tsx:188: 释放指令发送",
+        "Warning: hardcoded Chinese text (wrap with the template's t('...') from use-translation.ts): ui/src/App.tsx:190: 本轮指令发送完成，请由取箭模块准备下一支箭。此状态不代表已经命中。",
+        "Warning: hardcoded Chinese text (wrap with the template's t('...') from use-translation.ts): ui/src/App.tsx:191: 画面失焦、手柄断开、输入超时或报告无箭会中断本轮。软件停止不能替代物理急停；释放指令时间不等于箭矢实际脱离时间。",
+        "Warning: hardcoded Chinese text (wrap with the template's t('...') from use-translation.ts): ui/src/App.tsx:194: 暂无投掷记录。先确认持箭，再进入投掷模式。"
+      ]
+    },
+    {
+      "name": "Dependency Graph",
+      "passed": true,
+      "details": "23 个节点全部可复用共享池（离线快照 system_snapshot_sub.json（role=sub，2026-08-05 18:16:53 @ rk3588））",
+      "issues": []
+    },
+    {
+      "name": "Undeclared Imports",
+      "passed": true,
+      "details": "src/ 的 import 均已在 requirements.txt 声明（8 个包）",
+      "issues": []
+    }
+  ]
+}

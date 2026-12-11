@@ -1,0 +1,6 @@
+# 纯 Python 依赖；机器人镜像通常已经提供其中多数包。
+requests==2.32.4
+numpy>=1.24
+PyYAML>=6.0
+# 实机相机/YOLO 还需要环境匹配的 cv2、torch、ultralytics。
+# rclpy、sensor_msgs、xrocs、XARM/MoveIt 来自机器人系统环境，不应通过本文件安装。

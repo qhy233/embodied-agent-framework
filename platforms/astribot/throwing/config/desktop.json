@@ -1,0 +1,4 @@
+{
+  "target": "sdk_simulation",
+  "runtime": "embedded"
+}

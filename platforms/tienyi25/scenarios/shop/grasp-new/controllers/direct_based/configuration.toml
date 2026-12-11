@@ -1,0 +1,118 @@
+[basic]
+station_type = "TienYi2Pro_ROS2"
+control_rate_hz = 200
+tele_agent_type = "TianSuo_Pro"
+xmigcs_version = "26.5.3"
+
+[robot]
+enable = true
+
+[robot.arm.home]
+robot = [0.0, 0.08, 0.0, -0.16, 0.01, 0.0, 0.0, 0.0, -0.08, 0.0, -0.16, -0.01, 0.0, 0.0]
+
+[robot.height]
+home = [1.0]
+
+[robot.head]
+home = [0.0, 0.4, 0.0]
+
+[robot.arm]
+mode = "position"
+
+[robot.waist]
+mode = "position"
+
+[robot.controller]
+mc_left_arm_vel_limits = [1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0]
+mc_left_arm_acc_limits = [10.0, 10.0, 10.0, 10.0, 10.0, 10.0, 10.0]
+mc_left_arm_jerk_limits = [100.0, 100.0, 100.0, 100.0, 100.0, 100.0, 100.0]
+mc_right_arm_vel_limits = [1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0]
+mc_right_arm_acc_limits = [10.0, 10.0, 10.0, 10.0, 10.0, 10.0, 10.0]
+mc_right_arm_jerk_limits = [100.0, 100.0, 100.0, 100.0, 100.0, 100.0, 100.0]
+sub_robot_state = true
+enable_pin_kine = true
+enable_head_controller = true
+sub_head_status = true
+enable_arm_controller = true
+sub_arm_status = true
+enable_waist_controller = true
+sub_waist_status = true
+enable_leg_controller = true
+sub_leg_status = true
+enable_body_pitch_controller = true
+enable_chassis_controller = true
+enable_direct_motion_controller = true
+enable_moveit_motion_controller = false
+
+[robot.controller.waist.motor]
+spd = [0.5, 0.3]
+cur = [20.0, 20.0]
+
+[robot.controller.arm.motor]
+spd = [1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0]
+spd_force_position = [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+cur = [30.0, 30.0, 30.0, 30.0, 15.0, 15.0, 15.0, 30.0, 30.0, 30.0, 30.0, 15.0, 15.0, 15.0]
+kp = [100.0, 100.0, 50.0, 50.0, 50.0, 20.0, 20.0, 100.0, 100.0, 50.0, 50.0, 50.0, 20.0, 20.0]
+kd = [7.4, 7.4, 5.0, 5.0, 5.0, 1.4, 1.4, 7.4, 7.4, 5.0, 5.0, 5.0, 1.4, 1.4]
+tor = [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+
+[hand]
+
+[hand.left]
+enable = true
+type = "Robotiq2f85Zmq"
+hand_ip = "127.0.0.1"
+hand_set_port = "4242"
+hand_get_port = "4243"
+sub_hand_joints = true
+speed = 255
+force = 255
+
+[hand.right]
+enable = true
+type = "Robotiq2f85Zmq"
+hand_ip = "127.0.0.1"
+hand_set_port = "4244"
+hand_get_port = "4245"
+sub_hand_joints = true
+speed = 255
+force = 255
+
+[camera]
+
+[camera.head]
+enable = true
+type = "OrbbecCameraRos2"
+camera_model = "Orbbec_Gemini336L"
+camera_color_channel = "bgr"
+camera_color_resolution = [640, 480]
+camera_depth_resolution = [640, 480]
+camera_name = "ob_camera_head"
+use_compress_rgb = false
+use_compress_depth = true
+is_use_time_synchronizer = false
+sub_rgb_image = true
+sub_depth_image = true
+
+[camera.left]
+enable = false
+type = "RealSenseCameraRos2"
+camera_name = "realcam_left_hand/realcam_left_hand"
+use_compress_rgb = false
+use_compress_depth = false
+is_use_time_synchronizer = true
+sub_rgb_image = true
+sub_depth_image = true
+
+[camera.right]
+enable = false
+type = "RealSenseCameraRos2"
+camera_name = "realcam_right_hand/realcam_right_hand"
+use_compress_rgb = false
+use_compress_depth = false
+is_use_time_synchronizer = true
+sub_rgb_image = true
+sub_depth_image = true
+
+[input_listener]
+enable_keyboard = true

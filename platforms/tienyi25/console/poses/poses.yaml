@@ -1,0 +1,73 @@
+      
+poses:
+  zero_left_arm:
+    name: 左臂零位
+    arm: left
+    description: 左臂 11-17 全部回 0。
+    joints:
+      11: 0.0
+      12: 0.0
+      13: 0.0
+      14: 0.0
+      15: 0.0
+      16: 0.0
+      17: 0.0
+
+  zero_right_arm:
+    name: 右臂零位
+    arm: right
+    description: 右臂 21-27 全部回 0。
+    joints:
+      21: 0.0
+      22: 0.0
+      23: 0.0
+      24: 0.0
+      25: 0.0
+      26: 0.0
+      27: 0.0
+
+  zero_both_arms:
+    name: 双臂零位
+    arm: both
+    description: 左臂 11-17 和右臂 21-27 全部回 0；一次 /arm/cmd 同时发送。
+    joints:
+      11: 0.0
+      12: 0.0
+      13: 0.0
+      14: 0.0
+      15: 0.0
+      16: 0.0
+      17: 0.0
+      21: 0.0
+      22: 0.0
+      23: 0.0
+      24: 0.0
+      25: 0.0
+      26: 0.0
+      27: 0.0
+
+  dongfang_shuye:
+    name: 东方树叶
+    arm: right
+    description: 右臂预抓取位姿，关节为 21-27。
+    joints:
+      21: -0.45590439438819885
+      22: -0.2797118127346039
+      23: 0.7351842522621155
+      24: -1.084356665611267
+      25: 0.9542798399925232
+      26: 0.3057655096054077
+      27: -0.26513898372650146
+
+aliases:
+  东方树叶: dongfang_shuye
+  dongfang_shuye: dongfang_shuye
+  左臂零位: zero_left_arm
+  右臂零位: zero_right_arm
+  双臂零位: zero_both_arms
+  零位: zero_both_arms
+  zero_left_arm: zero_left_arm
+  zero_right_arm: zero_right_arm
+  zero_both_arms: zero_both_arms
+
+    

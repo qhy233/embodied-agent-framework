@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "model": "/home/astribot/astribot_ws/astribot_simulation/astribot_scenes/t1/floor/scene_kinematic.xml",
+  "config": "config/simulation.json",
+  "samples": 1152,
+  "axes": "robot forward +X, left +Y, up +Z",
+  "ready_joints_rad": [
+    1.460139105621001,
+    0.0,
+    1.5707963267948966,
+    2.4668517113662407,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "checks": "shoulder up -> elbow/wrist-link +Z; shoulder right -> elbow/wrist-link -Y; elbow swing -> wrist-link +X; tool tip direction can differ with folded forearm",
+  "scope": "FK direction only; not dynamics, collision clearance, SDK or physical calibration"
+}

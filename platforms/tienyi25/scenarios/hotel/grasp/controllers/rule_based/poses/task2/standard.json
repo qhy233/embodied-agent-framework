@@ -1,0 +1,44 @@
+{
+  "schema": "task2_fixed_object_relative_reference_v1",
+  "frame": "WAIST_YAW_LINK",
+  "description": "Reference TCP pose for the first water-bottle grasp during calibration. Runtime grasp offsets can be computed as actual_first_water_left_tcp_xyz_m - standard_first_water_left_tcp_xyz_m, then applied to fixed towel/slipper target TCP xyz values.",
+  "standard_first_water": {
+    "hand": "left",
+    "tcp_xyz_m": [
+      0.5357896089553833,
+      0.11591886729001999,
+      0.05499335378408432
+    ],
+    "tcp_xyzw_m_quat": [
+      0.5357896089553833,
+      0.11591886729001999,
+      0.05499335378408432,
+      -0.49972403049468994,
+      0.522343635559082,
+      0.5028850436210632,
+      -0.4738561809062958
+    ]
+  },
+  "runtime_first_water": {
+    "hand": "left",
+    "tcp_xyz_m": [
+      0.5840792655944824,
+      0.09017834812402725,
+      0.0548010990023613
+    ],
+    "delta_from_standard_m": [
+      -0.0016232728958129883,
+      -0.010862156748771667,
+      4.7419220209121704e-05
+    ]
+  },
+  "application": {
+    "delta_formula": "delta_from_standard_m = runtime_first_water.tcp_xyz_m - standard_first_water.tcp_xyz_m",
+    "fixed_object_formula": "corrected_target_xyz_m = calibrated_target_xyz_m + delta_from_standard_m",
+    "targets": {
+      "towel": null,
+      "slipper_left": null,
+      "slipper_right": null
+    }
+  }
+}

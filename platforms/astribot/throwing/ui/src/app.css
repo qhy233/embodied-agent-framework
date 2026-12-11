@@ -1,0 +1,6 @@
+@import "@astribot/ui/theme.css";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.throw-page { min-height: 100%; }

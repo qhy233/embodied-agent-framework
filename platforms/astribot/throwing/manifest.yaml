@@ -1,0 +1,17 @@
+id: com.astribot.app.touhu_throw
+name: 遥控投壶
+version: 1.1.0
+description: 取箭、准备、遥控移动与投掷，连接官方仿真
+icon: app
+port: 45121
+uiType: tsx
+publishToStore: false
+stopTimeoutSec: 5.0
+entrypoint: python -m src.desktop_main
+dependencies:
+  python: '>= 3.10'
+  apt:
+  - ros-humble-tf2-msgs
+  - ros-humble-sensor-msgs
+  - ros-humble-std-srvs
+requiredMetas: []

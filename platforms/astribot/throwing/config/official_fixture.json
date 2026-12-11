@@ -1,0 +1,110 @@
+{
+  "validated": false,
+  "hardware_calibrated": false,
+  "grasp_outward_shift_m": 0.010,
+  "grasp_outward_shift_note": "Simulation candidate: move shaft 10mm toward fingertips, tool local Y=-50mm instead of -40mm; YOLO grasp point unchanged. Static geometry checked; live pick/throw pending. Existing pick validation describes the prior zero-shift placement.",
+  "localization": "official_yolo_rgbd",
+  "scene_sha256": "8286afac49a2bdba8470139cd857e84c9cf19dff60eabb8258c9e66eaffd3fcb",
+  "recognition_right_joints_rad": [
+    -0.2495,
+    -0.4247,
+    1.8456,
+    2.2105,
+    0.5214,
+    -0.3,
+    -0.0511
+  ],
+  "ready_pose": [
+    0.271664899,
+    -0.179999974,
+    1.62569958,
+    -0.5,
+    -0.5,
+    0.5,
+    0.5
+  ],
+  "throw": {
+    "hardware_calibrated": false,
+    "simulation_calibrated": true,
+    "calibration_id": "OFFICIAL-SIM-LOW-SPEED-20260920",
+    "frame": "chassis",
+    "ready_orientation_xyzw": [
+      -0.5,
+      -0.5,
+      0.5,
+      0.5
+    ],
+    "radius_m": 0.395,
+    "start_angle_deg": -45.0,
+    "arc_deg": 75.0,
+    "windup_s": 5.0,
+    "settle_s": 1.0,
+    "swing_s": 6,
+    "release_delay_s": 4.4,
+    "final_hold_s": 0.3,
+    "rate_hz": 250,
+    "max_tracking_error_m": 0.015,
+    "max_plane_error_m": 0.008,
+    "start_min_m": [
+      0.25,
+      -0.2,
+      1.6
+    ],
+    "start_max_m": [
+      0.29,
+      -0.16,
+      1.65
+    ],
+    "purpose": "Measured official WBC low-speed path; hardware remains locked.",
+    "gripper_open_q": 0,
+    "gripper_closed_q": 100,
+    "feedback_paced": true
+  },
+  "ready_right_joints_rad": [
+    1.563568349,
+    -0.14065883,
+    1.434913336,
+    1.569920392,
+    0.138224498,
+    0.027130111,
+    -0.134291805
+  ],
+  "max_payload_drift_m": 0.01,
+  "payload_tolerance_note": "用户确认6毫米滑移可接受；仿真上限10毫米，试提、静止保持及离手验证独立保留。",
+  "workflow_pending": [
+    "准备位持续夹持滑移超过6毫米",
+    "15厘米末端微调",
+    "肘部前摆后0.2秒释放"
+  ],
+  "pick_validated": true,
+  "pick_validation_id": "OFFICIAL-TAPERED85-YOLO-WBC-PICK2X-20260920",
+  "pick_speed_scale": 2.0,
+  "ready_validated": true,
+  "ready_validation_id": "OFFICIAL-TAPERED85-YOLO-WBC-READY45-20260920",
+  "ready45_right_joints_rad": [
+    1.460139105621001,
+    0.0,
+    1.5707963267948966,
+    2.4668517113662403,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "ready45_pose": [
+    -0.0009908072176825211,
+    -0.18000957879598384,
+    1.4935755707425222,
+    0.6528403225040271,
+    0.6537402836054897,
+    -0.27076215463479236,
+    -0.2703904778681682
+  ],
+  "observation_pose_note": "2026-09-20 tapered85mm tail live original YOLO RGB-D: joint6=-0.30rad, baseX=-0.1615m, resetlean10deg/axial60deg. Recognition passed12frames; new scene pick/ready not yet revalidated.",
+  "recognition_pose_note": "2026-09-20 tapered85mm tail live original YOLO RGB-D: joint6=-0.30rad, baseX=-0.1615m, resetlean10deg/axial60deg. Recognition passed12frames; new scene pick/ready not yet revalidated.",
+  "validation_evidence": "docs/tapered-official-pick-ready-passed.json",
+  "ready_hold_validated": false,
+  "ready_hold_acceptance_m": 0.006,
+  "ready_hold_max_drift_m": 0.009817269783443636,
+  "ready_hold_evidence": "docs/tapered-official-ready-hold.json",
+  "ready_hold_late_drift_m": 0.018075019721935207
+}

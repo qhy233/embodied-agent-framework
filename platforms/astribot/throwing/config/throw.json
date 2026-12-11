@@ -1,0 +1,29 @@
+{
+  "hardware_calibrated": false,
+  "calibration_note": "Mock profile only. Confirm T1 joint mapping, direction, allowable throwing envelope, gripper opening and physical release delay before enabling real mode.",
+  "profile": {
+    "pitch_joint": 0,
+    "yaw_joint": 1,
+    "elbow_joint": 3,
+    "pitch_sign": 1.0,
+    "yaw_sign": 1.0,
+    "aim_speed": 0.2,
+    "aim_range": 0.25,
+    "deadzone": 0.12,
+    "elbow_delta": -1.3089969389957472,
+    "windup_delta": 0.0,
+    "windup_s": 2.0,
+    "settle_s": 0.5,
+    "swing_s": 0.3,
+    "release_delay_s": 0.22,
+    "release_position": 100.0,
+    "final_hold_s": 0.3,
+    "input_timeout_s": 0.35,
+    "max_tick_gap_s": 0.06,
+    "arrow_ttl_s": 120.0,
+    "rate_hz": 100.0,
+    "swing_curve": "trapezoid",
+    "aim_mode": "cartesian"
+  },
+  "start_envelope_rad": null
+}

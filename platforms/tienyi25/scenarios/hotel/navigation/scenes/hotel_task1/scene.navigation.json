@@ -1,0 +1,426 @@
+{
+  "schema_version": 4,
+  "kind": "xrocs.move_by_route",
+  "created_at": "2026-08-16T18:28:50.342+00:00",
+  "updated_at": "2026-08-16T18:28:50.342+00:00",
+  "coordinate_systems": {
+    "logical": {
+      "frame": "gui_scene",
+      "x_axis": "forward",
+      "y_axis": "left",
+      "theta": "degrees_counterclockwise_0_to_359",
+      "initial_pose": {
+        "x_m": 0.0,
+        "y_m": 0.0,
+        "theta_deg": 0.0
+      }
+    },
+    "observed": {
+      "frame": "chassis_map",
+      "source": "GET /api/core/navigation/v1/pose",
+      "yaw": "radians_counterclockwise"
+    }
+  },
+  "motion_order": "translate_then_rotate",
+  "points": [
+    {
+      "sequence": 0,
+      "name": "start_point",
+      "logical_pose": {
+        "x_m": 0.0,
+        "y_m": 0.0,
+        "theta_deg": 0.0
+      },
+      "before_action": 0,
+      "source_id": 1
+    },
+    {
+      "sequence": 1,
+      "name": "test",
+      "logical_pose": {
+        "x_m": 0.0,
+        "y_m": 1.4,
+        "theta_deg": 0.0
+      },
+      "before_action": 0,
+      "source_id": 31
+    },
+    {
+      "sequence": 2,
+      "name": "prepare_1",
+      "logical_pose": {
+        "x_m": 0.0,
+        "y_m": 2.75,
+        "theta_deg": 0.0
+      },
+      "before_action": 0,
+      "source_id": 2
+    },
+    {
+      "sequence": 3,
+      "name": "prepare_2",
+      "logical_pose": {
+        "x_m": -0.5,
+        "y_m": 2.75,
+        "theta_deg": 0.0
+      },
+      "before_action": 0,
+      "source_id": 3
+    },
+    {
+      "sequence": 4,
+      "name": "catch_bigbox_1",
+      "logical_pose": {
+        "x_m": -0.2,
+        "y_m": 4.97,
+        "theta_deg": 0.0
+      },
+      "before_action": 0,
+      "source_id": 4
+    },
+    {
+      "sequence": 5,
+      "name": "catch_bigbox_2",
+      "logical_pose": {
+        "x_m": -1.26,
+        "y_m": 4.97,
+        "theta_deg": 0.0
+      },
+      "before_action": 0,
+      "source_id": 5
+    },
+    {
+      "sequence": 6,
+      "name": "catch_bigbox_3",
+      "logical_pose": {
+        "x_m": -1.26,
+        "y_m": 4.14,
+        "theta_deg": 0.0
+      },
+      "before_action": 0,
+      "source_id": 6
+    },
+    {
+      "sequence": 7,
+      "name": "catch_bigbox_4",
+      "logical_pose": {
+        "x_m": -0.38,
+        "y_m": 4.14,
+        "theta_deg": 0.0
+      },
+      "before_action": 0,
+      "source_id": 7
+    },
+    {
+      "sequence": 8,
+      "name": "catch_smallbox_1",
+      "logical_pose": {
+        "x_m": -0.21,
+        "y_m": 5.27,
+        "theta_deg": 0.0
+      },
+      "before_action": 0,
+      "source_id": 8
+    },
+    {
+      "sequence": 9,
+      "name": "catch_smallbox_2",
+      "logical_pose": {
+        "x_m": -1.26,
+        "y_m": 5.27,
+        "theta_deg": 0.0
+      },
+      "before_action": 0,
+      "source_id": 9
+    },
+    {
+      "sequence": 10,
+      "name": "catch_smallbox_3",
+      "logical_pose": {
+        "x_m": -1.26,
+        "y_m": 4.37,
+        "theta_deg": 0.0
+      },
+      "before_action": 0,
+      "source_id": 10
+    },
+    {
+      "sequence": 11,
+      "name": "catch_smallbox_4",
+      "logical_pose": {
+        "x_m": -0.38,
+        "y_m": 4.37,
+        "theta_deg": 0.0
+      },
+      "before_action": 0,
+      "source_id": 11
+    },
+    {
+      "sequence": 12,
+      "name": "catch_oringe_1",
+      "logical_pose": {
+        "x_m": -0.45,
+        "y_m": 5.78,
+        "theta_deg": 0.0
+      },
+      "before_action": 0,
+      "source_id": 12
+    },
+    {
+      "sequence": 13,
+      "name": "catch_oringe_2",
+      "logical_pose": {
+        "x_m": -1.26,
+        "y_m": 5.71,
+        "theta_deg": 0.0
+      },
+      "before_action": 0,
+      "source_id": 13
+    },
+    {
+      "sequence": 14,
+      "name": "catch_oringe_3",
+      "logical_pose": {
+        "x_m": -1.26,
+        "y_m": 3.9,
+        "theta_deg": 0.0
+      },
+      "before_action": 0,
+      "source_id": 14
+    },
+    {
+      "sequence": 15,
+      "name": "catch_oringe_4",
+      "logical_pose": {
+        "x_m": -0.5,
+        "y_m": 3.9,
+        "theta_deg": 0.0
+      },
+      "before_action": 0,
+      "source_id": 15
+    },
+    {
+      "sequence": 16,
+      "name": "catch_oringe_5",
+      "logical_pose": {
+        "x_m": -0.49,
+        "y_m": 3.9,
+        "theta_deg": 0.0
+      },
+      "before_action": 0,
+      "source_id": 16
+    },
+    {
+      "sequence": 17,
+      "name": "catch_car_1",
+      "logical_pose": {
+        "x_m": -1.26,
+        "y_m": 5.71,
+        "theta_deg": 270.0
+      },
+      "before_action": 0,
+      "source_id": 17
+    },
+    {
+      "sequence": 18,
+      "name": "catch_car_2",
+      "logical_pose": {
+        "x_m": 0.3,
+        "y_m": 5.71,
+        "theta_deg": 270.0
+      },
+      "before_action": 0,
+      "source_id": 33
+    },
+    {
+      "sequence": 19,
+      "name": "catch_car_3",
+      "logical_pose": {
+        "x_m": 0.3,
+        "y_m": 4.9,
+        "theta_deg": 270.0
+      },
+      "before_action": 0,
+      "source_id": 18
+    },
+    {
+      "sequence": 20,
+      "name": "catch_car_4",
+      "logical_pose": {
+        "x_m": 0.3,
+        "y_m": 4.2,
+        "theta_deg": 270.0
+      },
+      "before_action": 0,
+      "source_id": 23
+    },
+    {
+      "sequence": 21,
+      "name": "catch_car_5",
+      "logical_pose": {
+        "x_m": 0.3,
+        "y_m": 4.4,
+        "theta_deg": 270.0
+      },
+      "before_action": 0,
+      "source_id": 34
+    },
+    {
+      "sequence": 22,
+      "name": "catch_car_6",
+      "logical_pose": {
+        "x_m": -1.26,
+        "y_m": 4.4,
+        "theta_deg": 0.0
+      },
+      "before_action": 0,
+      "source_id": 35
+    },
+    {
+      "sequence": 23,
+      "name": "get_oringe_1",
+      "logical_pose": {
+        "x_m": -0.44,
+        "y_m": 3.0,
+        "theta_deg": 0.0
+      },
+      "before_action": 0,
+      "source_id": 19
+    },
+    {
+      "sequence": 24,
+      "name": "get_big_1",
+      "logical_pose": {
+        "x_m": -0.44,
+        "y_m": 3.18,
+        "theta_deg": 0.0
+      },
+      "before_action": 0,
+      "source_id": 20
+    },
+    {
+      "sequence": 25,
+      "name": "get_small_1",
+      "logical_pose": {
+        "x_m": -0.44,
+        "y_m": 3.4,
+        "theta_deg": 0.0
+      },
+      "before_action": 0,
+      "source_id": 21
+    },
+    {
+      "sequence": 26,
+      "name": "get_oringe_2",
+      "logical_pose": {
+        "x_m": -1.26,
+        "y_m": 3.0,
+        "theta_deg": 0.0
+      },
+      "before_action": 0,
+      "source_id": 22
+    },
+    {
+      "sequence": 27,
+      "name": "get_together_1",
+      "logical_pose": {
+        "x_m": -1.26,
+        "y_m": 3.8,
+        "theta_deg": 270.0
+      },
+      "before_action": 0,
+      "source_id": 24
+    },
+    {
+      "sequence": 28,
+      "name": "get_big_2",
+      "logical_pose": {
+        "x_m": -1.26,
+        "y_m": 3.18,
+        "theta_deg": 0.0
+      },
+      "before_action": 0,
+      "source_id": 25
+    },
+    {
+      "sequence": 29,
+      "name": "get_small_2",
+      "logical_pose": {
+        "x_m": -1.26,
+        "y_m": 3.4,
+        "theta_deg": 0.0
+      },
+      "before_action": 0,
+      "source_id": 26
+    },
+    {
+      "sequence": 30,
+      "name": "get_together_2",
+      "logical_pose": {
+        "x_m": -0.65,
+        "y_m": 3.8,
+        "theta_deg": 270.0
+      },
+      "before_action": 0,
+      "source_id": 27
+    },
+    {
+      "sequence": 31,
+      "name": "get_together_4",
+      "logical_pose": {
+        "x_m": -0.65,
+        "y_m": 2.1,
+        "theta_deg": 270.0
+      },
+      "before_action": 0,
+      "source_id": 30
+    },
+    {
+      "sequence": 32,
+      "name": "get_together_3",
+      "logical_pose": {
+        "x_m": -0.65,
+        "y_m": 0.4,
+        "theta_deg": 270.0
+      },
+      "before_action": 0,
+      "source_id": 28
+    },
+    {
+      "sequence": 33,
+      "name": "prepare_3",
+      "logical_pose": {
+        "x_m": -0.4,
+        "y_m": 2.4,
+        "theta_deg": 90.0
+      },
+      "before_action": 0,
+      "source_id": 29
+    }
+  ],
+  "actions": [],
+  "scene_editor": {
+    "source_file": "/home/robot/agent-zyz/navigation/scenes/hotel_task1/scene.json",
+    "scene_width_m": 10,
+    "scene_height_m": 10,
+    "origin_x_offset": null,
+    "obstacles": [],
+    "preserves_connection_actions": false,
+    "coordinate_note": "robots.x/y are imported directly as logical metres; originXOffset is editor display metadata and is not added to coordinates"
+  },
+  "map_context": {
+    "current_map_response": {
+      "request_id": "req-1786904932210-336",
+      "success": true,
+      "error_code": 0,
+      "map_name": "/opt/config/custom/bslam/map/scan_map/4floor.pcd"
+    },
+    "initial_map_pose": {
+      "x_m": 1.2826579809188843,
+      "y_m": -6.438507080078125,
+      "yaw_rad": -0.021257968619465828
+    },
+    "anchor_node": "start_point",
+    "captured_at": "2026-08-16T18:28:50.342+00:00"
+  }
+}

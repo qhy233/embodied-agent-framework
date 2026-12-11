@@ -1,0 +1,60 @@
+{
+  "request_id": "dry_run_two_products",
+  "status": "success",
+  "model": "mock",
+  "recognized": [
+    {
+      "name": "名仁苏打水饮料",
+      "spec": "瓶装",
+      "num": 1
+    },
+    {
+      "name": "东方树叶茉莉花茶",
+      "spec": "瓶装",
+      "num": 1
+    }
+  ],
+  "matched": [
+    {
+      "recognized": {
+        "name": "名仁苏打水饮料",
+        "spec": "瓶装",
+        "num": 1
+      },
+      "matched": {
+        "type": 75,
+        "name": "名仁苏打水饮料",
+        "spec": "瓶装",
+        "num": 1
+      },
+      "score": 100.0,
+      "method": "exact"
+    },
+    {
+      "recognized": {
+        "name": "东方树叶茉莉花茶",
+        "spec": "瓶装",
+        "num": 1
+      },
+      "matched": {
+        "type": 76,
+        "name": "东方树叶茉莉花茶",
+        "spec": "瓶装",
+        "num": 1
+      },
+      "score": 100.0,
+      "method": "exact"
+    }
+  ],
+  "result": [
+    {
+      "type": 75,
+      "num": 1
+    },
+    {
+      "type": 76,
+      "num": 1
+    }
+  ],
+  "error": null
+}

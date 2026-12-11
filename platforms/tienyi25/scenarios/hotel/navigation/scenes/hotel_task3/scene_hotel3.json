@@ -1,0 +1,84 @@
+{
+  "sceneW": 10,
+  "sceneH": 10,
+  "obstacles": [],
+  "robots": [
+    {
+      "id": 1,
+      "name": "start_point",
+      "x": 0,
+      "y": 0,
+      "angle": 0
+    },
+    {
+      "id": 2,
+      "name": "point_turnaround",
+      "x": 3.683863,
+      "y": 0,
+      "angle": 0
+    },
+    {
+      "id": 3,
+      "name": "point_pickpillow",
+      "x": 3.683863,
+      "y": -0.617132,
+      "angle": 0
+    },
+    {
+      "id": 4,
+      "name": "point_putpillow",
+      "x": 3.683863,
+      "y": -1.544794,
+      "angle": 0
+    },
+    {
+      "id": 5,
+      "name": "point_quilt",
+      "x": 3.683863,
+      "y": -0.826581,
+      "angle": 0
+    },
+    {
+      "id": 6,
+      "name": "put_quilt",
+      "x": 3.683863,
+      "y": -0.599199,
+      "angle": 0
+    },
+    {
+      "id": 7,
+      "name": "end_quilt",
+      "x": 3.683863,
+      
+      "y": -0.287261,
+      "angle": 0
+    }
+  ],
+  "connections": [
+    {
+      "fromId": 1,
+      "toId": 2
+    },
+    {
+      "fromId": 2,
+      "toId": 3
+    },
+    {
+      "fromId": 3,
+      "toId": 4
+    },
+    {
+      "fromId": 4,
+      "toId": 5
+    },
+    {
+      "fromId": 5,
+      "toId": 6
+    },
+    {
+      "fromId": 6,
+      "toId": 7
+    }
+  ],
+  "nextRobotId": 8
+}

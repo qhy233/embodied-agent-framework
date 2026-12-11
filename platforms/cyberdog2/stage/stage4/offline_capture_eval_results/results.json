@@ -1,0 +1,344 @@
+[
+  {
+    "group": "orange_ball",
+    "file": "橙球1.jpg",
+    "width": 640,
+    "height": 480,
+    "detected": true,
+    "roi": [
+      120,
+      0,
+      520,
+      220
+    ],
+    "candidate_count": 5,
+    "best": {
+      "x": 132,
+      "y": 9,
+      "width": 57,
+      "height": 64,
+      "orange_pixels": 2628,
+      "fill_ratio": 0.7203947368421053,
+      "touches_top": false
+    }
+  },
+  {
+    "group": "orange_ball",
+    "file": "橙球2.jpg",
+    "width": 640,
+    "height": 480,
+    "detected": true,
+    "roi": [
+      120,
+      0,
+      520,
+      220
+    ],
+    "candidate_count": 6,
+    "best": {
+      "x": 132,
+      "y": 8,
+      "width": 58,
+      "height": 64,
+      "orange_pixels": 2608,
+      "fill_ratio": 0.7025862068965517,
+      "touches_top": false
+    }
+  },
+  {
+    "group": "orange_ball",
+    "file": "橙球3.jpg",
+    "width": 640,
+    "height": 480,
+    "detected": true,
+    "roi": [
+      120,
+      0,
+      520,
+      220
+    ],
+    "candidate_count": 5,
+    "best": {
+      "x": 144,
+      "y": 15,
+      "width": 56,
+      "height": 63,
+      "orange_pixels": 2540,
+      "fill_ratio": 0.719954648526077,
+      "touches_top": false
+    }
+  },
+  {
+    "group": "orange_ball",
+    "file": "橙球4.jpg",
+    "width": 640,
+    "height": 480,
+    "detected": true,
+    "roi": [
+      120,
+      0,
+      520,
+      220
+    ],
+    "candidate_count": 5,
+    "best": {
+      "x": 132,
+      "y": 9,
+      "width": 59,
+      "height": 64,
+      "orange_pixels": 2629,
+      "fill_ratio": 0.696239406779661,
+      "touches_top": false
+    }
+  },
+  {
+    "group": "orange_ball",
+    "file": "橙球5.jpg",
+    "width": 640,
+    "height": 480,
+    "detected": true,
+    "roi": [
+      120,
+      0,
+      520,
+      220
+    ],
+    "candidate_count": 5,
+    "best": {
+      "x": 133,
+      "y": 9,
+      "width": 57,
+      "height": 63,
+      "orange_pixels": 2588,
+      "fill_ratio": 0.7206906154274575,
+      "touches_top": false
+    }
+  },
+  {
+    "group": "blue_obstacle",
+    "file": "障碍物1.jpg",
+    "width": 640,
+    "height": 480,
+    "detected": true,
+    "roi": [
+      120,
+      420,
+      520,
+      480
+    ],
+    "candidate_count": 2,
+    "pair": {
+      "left": {
+        "x": 0,
+        "y": 0,
+        "width": 73,
+        "height": 60,
+        "blue_pixels": 4068,
+        "fill_ratio": 0.9287671232876712
+      },
+      "right": {
+        "x": 225,
+        "y": 0,
+        "width": 175,
+        "height": 60,
+        "blue_pixels": 10195,
+        "fill_ratio": 0.9709523809523809
+      },
+      "gap": 152
+    },
+    "approach_geometry_detected": true,
+    "approach_geometry": {
+      "image_size": [
+        640,
+        480
+      ],
+      "left": {
+        "x": 0,
+        "y": 261,
+        "width": 224,
+        "height": 219,
+        "area": 33619,
+        "top_y": 261
+      },
+      "right": {
+        "x": 342,
+        "y": 306,
+        "width": 298,
+        "height": 174,
+        "area": 48056,
+        "top_y": 306
+      },
+      "top_y": 261,
+      "top_ratio": 0.54375,
+      "bottom_gap_ratio": 0.20703125
+    }
+  },
+  {
+    "group": "blue_obstacle",
+    "file": "障碍物2.jpg",
+    "width": 640,
+    "height": 480,
+    "detected": true,
+    "roi": [
+      120,
+      420,
+      520,
+      480
+    ],
+    "candidate_count": 2,
+    "pair": {
+      "left": {
+        "x": 0,
+        "y": 0,
+        "width": 71,
+        "height": 60,
+        "blue_pixels": 4064,
+        "fill_ratio": 0.9539906103286385
+      },
+      "right": {
+        "x": 222,
+        "y": 0,
+        "width": 178,
+        "height": 60,
+        "blue_pixels": 10171,
+        "fill_ratio": 0.9523408239700375
+      },
+      "gap": 151
+    },
+    "approach_geometry_detected": true,
+    "approach_geometry": {
+      "image_size": [
+        640,
+        480
+      ],
+      "left": {
+        "x": 0,
+        "y": 263,
+        "width": 216,
+        "height": 217,
+        "area": 33287,
+        "top_y": 263
+      },
+      "right": {
+        "x": 340,
+        "y": 266,
+        "width": 300,
+        "height": 214,
+        "area": 48872,
+        "top_y": 266
+      },
+      "top_y": 263,
+      "top_ratio": 0.5479166666666667,
+      "bottom_gap_ratio": 0.23046875
+    }
+  },
+  {
+    "group": "blue_obstacle",
+    "file": "障碍物3.jpg",
+    "width": 640,
+    "height": 480,
+    "detected": false,
+    "roi": [
+      120,
+      420,
+      520,
+      480
+    ],
+    "candidate_count": 0,
+    "pair": null,
+    "approach_geometry_detected": true,
+    "approach_geometry": {
+      "image_size": [
+        640,
+        480
+      ],
+      "left": {
+        "x": 0,
+        "y": 221,
+        "width": 247,
+        "height": 259,
+        "area": 41165,
+        "top_y": 221
+      },
+      "right": {
+        "x": 330,
+        "y": 224,
+        "width": 310,
+        "height": 256,
+        "area": 34918,
+        "top_y": 224
+      },
+      "top_y": 221,
+      "top_ratio": 0.46041666666666664,
+      "bottom_gap_ratio": 0.26640624999999996
+    }
+  },
+  {
+    "group": "blue_obstacle",
+    "file": "障碍物4.jpg",
+    "width": 640,
+    "height": 480,
+    "detected": false,
+    "roi": [
+      120,
+      420,
+      520,
+      480
+    ],
+    "candidate_count": 0,
+    "pair": null,
+    "approach_geometry_detected": false,
+    "approach_geometry": {
+      "image_size": [
+        640,
+        480
+      ],
+      "left": null,
+      "right": {
+        "x": 0,
+        "y": 225,
+        "width": 640,
+        "height": 255,
+        "area": 87753,
+        "top_y": 225
+      },
+      "top_y": null,
+      "top_ratio": null,
+      "bottom_gap_ratio": null
+    }
+  },
+  {
+    "group": "blue_obstacle",
+    "file": "障碍物5.jpg",
+    "width": 640,
+    "height": 480,
+    "detected": false,
+    "roi": [
+      120,
+      420,
+      520,
+      480
+    ],
+    "candidate_count": 0,
+    "pair": null,
+    "approach_geometry_detected": false,
+    "approach_geometry": {
+      "image_size": [
+        640,
+        480
+      ],
+      "left": null,
+      "right": {
+        "x": 0,
+        "y": 223,
+        "width": 640,
+        "height": 257,
+        "area": 87620,
+        "top_y": 223
+      },
+      "top_y": null,
+      "top_ratio": null,
+      "bottom_gap_ratio": null
+    }
+  }
+]

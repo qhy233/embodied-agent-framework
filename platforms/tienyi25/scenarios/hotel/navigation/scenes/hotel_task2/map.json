@@ -1,0 +1,171 @@
+{
+  "sceneW": 10,
+  "sceneH": 10,
+  "obstacles": [],
+  "robots": [
+    {
+      "id": 1,
+      "name": "start_point",
+      "x": 0,
+      "y": 0,
+      "angle": 0
+    },
+    {
+      "id": 3,
+      "name": "left_water_1",
+      "x": -0.581615,
+      "y": 2.135255,
+      "angle": 180
+    },
+    {
+      "id": 4,
+      "name": "center_1",
+      "x": 0,
+      "y": 2.135255,
+      "angle": 180
+    },
+    {
+      "id": 5,
+      "name": "left_tuoxie",
+      "x": -0.573474,
+      "y": 2.029336,
+      "angle": 180
+    },
+    {
+      "id": 8,
+      "name": "center_3",
+      "x": 0,
+      "y": 2.029336,
+      "angle": 180
+    },
+    {
+      "id": 6,
+      "name": "center_4",
+      "x": 0,
+      "y": 2.236786,
+      "angle": 180
+    },
+    {
+      "id": 7,
+      "name": "left_maojin_1",
+      "x": -0.633914,
+      "y": 2.236786,
+      "angle": 180
+    },
+    {
+      "id": 9,
+      "name": "put_maojin_1",
+      "x": 1.737,
+      "y": 0,
+      "angle": 0
+    },
+    {
+      "id": 10,
+      "name": "put_maojin_2",
+      "x": 1.737,
+      "y": -1.05,
+      "angle": 270
+    },
+    {
+      "id": 11,
+      "name": "put_water_1",
+      "x": 3.555,
+      "y": 0,
+      "angle": 90
+    },
+    {
+      "id": 12,
+      "name": "put_water_2",
+      "x": 3.555,
+      "y": 0.10,
+      "angle": 90
+    },
+    {
+      "id": 13,
+      "name": "put_tuoxie_1",
+      "x": 5.78,
+      "y": 0,
+      "angle": 270
+    },
+    {
+      "id": 14,
+      "name": "put_tuoxie_2",
+      "x": 5.78,
+      "y": -1,
+      "angle": 270
+    },
+    {
+      "id": 15,
+      "name": "dou_maojin",
+      "x": 7.505,
+      "y": 0,   
+      "angle": 90
+    },
+    {
+      "id": 16,
+      "name": "prepare_2",
+      "x": 3.555,
+      "y": 0,
+      "angle": 0
+    }
+  ],
+  "connections": [
+    {
+      "fromId": 1,
+      "toId": 8
+    },
+    {
+      "fromId": 4,
+      "toId": 8
+    },
+    {
+      "fromId": 4,
+      "toId": 6
+    },
+    {
+      "fromId": 4,
+      "toId": 3
+    },
+    {
+      "fromId": 6,
+      "toId": 7
+    },
+    {
+      "fromId": 8,
+      "toId": 5
+    },
+    {
+      "fromId": 1,
+      "toId": 9
+    },
+    {
+      "fromId": 9,
+      "toId": 10
+    },
+    {
+      "fromId": 9,
+      "toId": 11
+    },
+    {
+      "fromId": 11,
+      "toId": 12
+    },
+    {
+      "fromId": 11,
+      "toId": 13
+    },
+    {
+      "fromId": 13,
+      "toId": 14
+    },
+    {
+      "fromId": 13,
+      "toId": 15
+    },
+    {
+      "fromId": 11,
+      "toId": 16
+    }
+  ],
+  "nextRobotId": 17
+}

@@ -1,0 +1,98 @@
+{
+  "robot_type": "tienyi2_pro",
+  "machine_id": 18,
+  "length_unit": "m",
+  "distortion_model": "Brown-Conrady",
+  "cameras": {
+    "head": {
+      "camera_name": "ob_camera_head",
+      "serial_number": "CAMERA_SERIAL_CHANGE_ME",
+      "arm_name": "left",
+      "calibration_type": "head_camera",
+      "image_size": [1280, 720],
+      "camera_matrix": [
+        [690.2113037109375, 0.0, 641.4384765625],
+        [0.0, 690.48046875, 359.41119384765625],
+        [0.0, 0.0, 1.0]
+      ],
+      "dist_coeffs": [
+        0.007450269069522619,
+        -0.04273116588592529,
+        -0.00011897174408659339,
+        -0.00046132755232974887,
+        0.029539000242948532
+      ],
+      "intrinsics_source": "/ob_camera_head/color/camera_info (machine 18, 1280x720)",
+      "mount_frame": "head_roll_link",
+      "extrinsic_direction": "head_roll_link <- camera",
+      "T_mount_camera": [
+        [-0.004220366464892489, -0.2220039825929601, 0.9750366250658313, 0.06452800699490692],
+        [-0.9999562007096962, 0.009082272856253374, -0.002260305730160027, 0.012895055785368639],
+        [-0.008353751799715004, -0.9750034584721374, -0.22203258949586593, 0.07234664708870679],
+        [0.0, 0.0, 0.0, 1.0]
+      ],
+      "calibration_date": "2026-07-02",
+      "num_samples": 300,
+      "calibration_accurate": true,
+      "extrinsic_aggregation": "translation_mean_rotation_svd_mean",
+      "extrinsics_source": "extrinsics (3).json",
+      "source_groups": [
+        "tienyi2_pro_l_[0.0, 0.0, 0.0]",
+        "tienyi2_pro_l_[0.0, 0.2, 0.0]",
+        "tienyi2_pro_l_[0.0, 0.4, 0.0]"
+      ]
+    },
+    "left": {
+      "camera_name": "camera",
+      "serial_number": "260522274363",
+      "arm_name": "left",
+      "calibration_type": "hand_camera",
+      "image_size": [1280, 720],
+      "camera_matrix": [
+        [656.6934204101562, 0.0, 636.0274047851562],
+        [0.0, 656.1773681640625, 350.7270202636719],
+        [0.0, 0.0, 1.0]
+      ],
+      "dist_coeffs": [-0.05222124606370926, 0.05761529505252838, 0.0014707350637763739, -7.256931712618098e-05, -0.01917053386569023],
+      "intrinsics_source": "/home/robot/Documents/camera_calibration/2026-08-11/camera_intrinsics_left.json",
+      "mount_frame": "left_tcp_link",
+      "extrinsic_direction": "left_tcp_link <- camera",
+      "T_mount_camera": [
+        [0.99990842440375, -0.006446454553065826, 0.011898992818955682, -0.010219306719384154],
+        [-0.00313974464711522, -0.9657707118254469, -0.2593782453940973, 0.07750666787698952],
+        [0.013163768835755714, 0.25931713287761166, -0.9657025110178464, -0.07995505082877055],
+        [0.0, 0.0, 0.0, 1.0]
+      ],
+      "calibration_date": "2026-08-11",
+      "num_samples": 100,
+      "calibration_accurate": true,
+      "extrinsics_source": "/home/robot/Documents/camera_calibration/2026-08-11/extrinsics_left.json"
+    },
+    "right": {
+      "camera_name": "camera",
+      "serial_number": "260522277194",
+      "arm_name": "right",
+      "calibration_type": "hand_camera",
+      "image_size": [1280, 720],
+      "camera_matrix": [
+        [652.6990356445312, 0.0, 640.4522705078125],
+        [0.0, 652.2182006835938, 349.4479064941406],
+        [0.0, 0.0, 1.0]
+      ],
+      "dist_coeffs": [-0.04945816099643707, 0.05175555497407913, 0.0012392448261380196, -0.0007636835216544569, -0.01614985801279545],
+      "intrinsics_source": "/home/robot/Documents/camera_calibration/2026-08-11/camera_intrinsics_right.json",
+      "mount_frame": "right_tcp_link",
+      "extrinsic_direction": "right_tcp_link <- camera",
+      "T_mount_camera": [
+        [-0.998236884648837, 0.04833324891348326, -0.03445314464677882, -0.00010336987978325655],
+        [0.037599641251290616, 0.9640527814753386, 0.26303707249632613, -0.07688558475276219],
+        [0.045928086225738164, 0.26127788191718515, -0.9641703580366441, -0.059792637926574084],
+        [0.0, 0.0, 0.0, 1.0]
+      ],
+      "calibration_date": "2026-08-11",
+      "num_samples": 100,
+      "calibration_accurate": true,
+      "extrinsics_source": "/home/robot/Documents/camera_calibration/2026-08-11/extrinsics_right.json"
+    }
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "speed_scale": 0.05,
+  "control_hz": 30,
+  "aliases": {
+    "deliver_left_arm": {
+      "file": "deliver_left_arm.json",
+      "description": "deliver_left_arm"
+    },
+    "prepare": {
+      "file": "prepare.json",
+      "description": "prepare"
+    },
+    "test_2159": {
+      "file": "test_2159.json",
+      "description": "test_2159"
+    },
+    "verification_arms_20261028_212215": {
+      "file": "verification_arms_20261028_212215.json",
+      "description": "verification_arms_20261028_212215"
+    },
+    "water_right_arm": {
+      "file": "water_right_arm.json",
+      "description": "water_right_arm"
+    },
+    "web_supported_pose_20261024": {
+      "file": "web_supported_pose_20261024.json",
+      "description": "web_supported_pose_20261024"
+    },
+    "zero": {
+      "file": "zero.json",
+      "description": "zero"
+    }
+  },
+  "moveit_timeout_s": 120,
+  "stage_order": [
+    "arms",
+    "body"
+  ],
+  "connect_timeout_s": 3,
+  "body_controllers": {
+    "head": {
+      "name": "moveit_head_controller",
+      "joints": [
+        "head_yaw_joint",
+        "head_pitch_joint",
+        "head_roll_joint"
+      ]
+    },
+    "trunk": {
+      "name": "moveit_trunk_controller",
+      "joints": [
+        "first_leg_pitch_joint",
+        "second_leg_pitch_joint",
+        "waist_pitch_joint",
+        "waist_yaw_joint"
+      ]
+    }
+  },
+  "body_start_delay_s": 0.5,
+  "arm_controllers": {
+    "left": {
+      "name": "moveit_left_arm_controller",
+      "joints": [
+        "shoulder_pitch_l_joint",
+        "shoulder_roll_l_joint",
+        "shoulder_yaw_l_joint",
+        "elbow_pitch_l_joint",
+        "elbow_yaw_l_joint",
+        "wrist_pitch_l_joint",
+        "wrist_roll_l_joint"
+      ]
+    },
+    "right": {
+      "name": "moveit_right_arm_controller",
+      "joints": [
+        "shoulder_pitch_r_joint",
+        "shoulder_roll_r_joint",
+        "shoulder_yaw_r_joint",
+        "elbow_pitch_r_joint",
+        "elbow_yaw_r_joint",
+        "wrist_pitch_r_joint",
+        "wrist_roll_r_joint"
+      ]
+    }
+  },
+  "hardware_node": "/EAIHardware"
+}

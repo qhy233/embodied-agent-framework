@@ -1,0 +1,72 @@
+[
+  {
+    "file": "限高杆1.jpg",
+    "width": 640,
+    "height": 480,
+    "detected": true,
+    "best_band_x0": 230,
+    "best_band_x1": 410,
+    "best_band_y0": 101,
+    "best_band_y1": 131,
+    "red_pixels": 3233,
+    "total_pixels": 5400,
+    "red_ratio": 0.598704,
+    "threshold": 0.45
+  },
+  {
+    "file": "限高杆2.jpg",
+    "width": 640,
+    "height": 480,
+    "detected": true,
+    "best_band_x0": 230,
+    "best_band_x1": 410,
+    "best_band_y0": 101,
+    "best_band_y1": 131,
+    "red_pixels": 3253,
+    "total_pixels": 5400,
+    "red_ratio": 0.602407,
+    "threshold": 0.45
+  },
+  {
+    "file": "限高杆3.jpg",
+    "width": 640,
+    "height": 480,
+    "detected": true,
+    "best_band_x0": 230,
+    "best_band_x1": 410,
+    "best_band_y0": 101,
+    "best_band_y1": 131,
+    "red_pixels": 3266,
+    "total_pixels": 5400,
+    "red_ratio": 0.604815,
+    "threshold": 0.45
+  },
+  {
+    "file": "限高杆4.jpg",
+    "width": 640,
+    "height": 480,
+    "detected": true,
+    "best_band_x0": 230,
+    "best_band_x1": 410,
+    "best_band_y0": 101,
+    "best_band_y1": 131,
+    "red_pixels": 3249,
+    "total_pixels": 5400,
+    "red_ratio": 0.601667,
+    "threshold": 0.45
+  },
+  {
+    "file": "限高杆5.jpg",
+    "width": 640,
+    "height": 480,
+    "detected": true,
+    "best_band_x0": 230,
+    "best_band_x1": 410,
+    "best_band_y0": 101,
+    "best_band_y1": 131,
+    "red_pixels": 3242,
+    "total_pixels": 5400,
+    "red_ratio": 0.60037,
+    "threshold": 0.45
+  }
+]

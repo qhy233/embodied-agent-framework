@@ -1,0 +1,47 @@
+{
+  "purpose": "Read-only posture measurement from official T1 model; no IK or motion commands",
+  "source": "/home/astribot/astribot_ws/astribot_simulation/astribot_descriptions/astribot_t1/model/mjcf/robot/kinematic.xml",
+  "sha256": "e48bd54dc5b7cd066d96a9086113f92cd110d86835eae7ebbb7220682d6df587",
+  "upper_vector": [
+    0.03,
+    0,
+    0.27
+  ],
+  "forearm_vector": [
+    0,
+    0,
+    0.245
+  ],
+  "mount_quaternions_wxyz": [
+    [
+      0.49999816339744835,
+      0.4999999999966269,
+      -0.4999999999966269,
+      0.5000018366025517
+    ],
+    [
+      0.7071054825112363,
+      0.7071080798594735,
+      0.0,
+      0.0
+    ],
+    [
+      -0.49999816339744824,
+      -0.4999999999966268,
+      0.5000018366025517,
+      0.4999999999966268
+    ],
+    [
+      0.7071054825112363,
+      -0.7071080798594735,
+      0.0,
+      0.0
+    ],
+    [
+      0.7071054825112363,
+      0.7071080798594735,
+      0.0,
+      0.0
+    ]
+  ]
+}

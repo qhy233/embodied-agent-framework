@@ -1,0 +1,5219 @@
+{
+  "kind": "scene_shop_game_812_internal_gap75",
+  "coordinate_baseline": "scene_shop_game_812.json; latest positions retained",
+  "source_files": {
+    "initial_segmentation_reference": "C:\\Users\\Dami\\Downloads\\810打点\\scene_shop_training_segmented_12col.json",
+    "latest_coordinate_baseline": "C:\\Users\\Dami\\Downloads\\scene_shop_game_812.json",
+    "layout_mapping": "C:\\Users\\Dami\\Documents\\83\\remote_review\\172.16.18.53_20260808_work\\shop-new9=88\\navigation\\scenes\\shop\\scene_shop_game_geometry_v3.metadata.json",
+    "raw_ab_prepare_diagnostics": "C:\\Users\\Dami\\Documents\\83\\coordinate_alignment\\bag_20260811_150522\\game_shop\\points.json"
+  },
+  "rules": {
+    "gap": "每个货架两段商品区之间新增0.075m空隙",
+    "fixed_total_length": "间隔从原总跨度内部扣除，两端不外扩",
+    "latest_scene_priority": "只给现有p/g成对增加沿货架位移，不重算其他坐标",
+    "preserved": "每对p→g向量、垂直货架偏移、角度、prepare和全部连边",
+    "shelf4": "继续保留两段1:0.5物理宽度权重"
+  },
+  "tangent": {
+    "source": "最新812全部商品节点朝向的稳健轴向均值",
+    "angle_deg": -1.494001,
+    "unit": [
+      0.99966006,
+      -0.026072282
+    ]
+  },
+  "shelves": {
+    "1": {
+      "latest_fitted_endpoint_projection_m": [
+        2.275289,
+        0.682651
+      ],
+      "latest_total_span_preserved_m": 1.592639,
+      "internal_gap_m": 0.075,
+      "remaining_merchandise_span_m": 1.517639,
+      "side_weights": [
+        1.0,
+        1.0
+      ],
+      "new_side_lengths_m": [
+        0.758819,
+        0.758819
+      ],
+      "endpoint_extension_m": 0.0
+    },
+    "2": {
+      "latest_fitted_endpoint_projection_m": [
+        0.727427,
+        2.299049
+      ],
+      "latest_total_span_preserved_m": 1.571622,
+      "internal_gap_m": 0.075,
+      "remaining_merchandise_span_m": 1.496622,
+      "side_weights": [
+        1.0,
+        1.0
+      ],
+      "new_side_lengths_m": [
+        0.748311,
+        0.748311
+      ],
+      "endpoint_extension_m": 0.0
+    },
+    "3": {
+      "latest_fitted_endpoint_projection_m": [
+        2.335339,
+        0.715608
+      ],
+      "latest_total_span_preserved_m": 1.619731,
+      "internal_gap_m": 0.075,
+      "remaining_merchandise_span_m": 1.544731,
+      "side_weights": [
+        1.0,
+        1.0
+      ],
+      "new_side_lengths_m": [
+        0.772366,
+        0.772366
+      ],
+      "endpoint_extension_m": 0.0
+    },
+    "4": {
+      "latest_fitted_endpoint_projection_m": [
+        0.733846,
+        1.838075
+      ],
+      "latest_total_span_preserved_m": 1.104229,
+      "internal_gap_m": 0.075,
+      "remaining_merchandise_span_m": 1.029229,
+      "side_weights": [
+        1.0,
+        0.5
+      ],
+      "new_side_lengths_m": [
+        0.686153,
+        0.343076
+      ],
+      "endpoint_extension_m": 0.0
+    }
+  },
+  "raw_geometry_diagnostics": {
+    "available": true,
+    "path": "C:\\Users\\Dami\\Documents\\83\\coordinate_alignment\\bag_20260811_150522\\game_shop\\points.json",
+    "explicit_correction": {
+      "name": "g1_1a",
+      "field": "x",
+      "source": 207.0,
+      "used": 2.07
+    },
+    "shelves": {
+      "1": {
+        "core_layers_for_outlier_test": [
+          2,
+          3,
+          4
+        ],
+        "core_span_median_m": 1.603775,
+        "span_tolerance_m": 0.08,
+        "ab_layers": [
+          {
+            "layer": 1,
+            "length_m": 1.544667,
+            "angle_relative_deg": -3.544435,
+            "angle_error_deg": 2.050434,
+            "midpoint": [
+              1.3,
+              1.75
+            ],
+            "accepted": true,
+            "reason": "通过角度和跨度过滤"
+          },
+          {
+            "layer": 2,
+            "length_m": 1.603775,
+            "angle_relative_deg": -4.067078,
+            "angle_error_deg": 2.573077,
+            "midpoint": [
+              1.33,
+              1.625
+            ],
+            "accepted": true,
+            "reason": "通过角度和跨度过滤"
+          },
+          {
+            "layer": 3,
+            "length_m": 1.579906,
+            "angle_relative_deg": 1.104525,
+            "angle_error_deg": 2.598526,
+            "midpoint": [
+              1.23,
+              1.675
+            ],
+            "accepted": true,
+            "reason": "通过角度和跨度过滤"
+          },
+          {
+            "layer": 4,
+            "length_m": 1.646847,
+            "angle_relative_deg": -2.774156,
+            "angle_error_deg": 1.280155,
+            "midpoint": [
+              1.249999,
+              1.684999
+            ],
+            "accepted": true,
+            "reason": "通过角度和跨度过滤"
+          },
+          {
+            "layer": 5,
+            "accepted": false,
+            "reason": "端点数量=1，不能形成a/b对"
+          }
+        ],
+        "prepare_to_prepare2": {
+          "length_m": 1.783171,
+          "angle_relative_deg": 4.633344,
+          "angle_error_deg": 6.127345,
+          "accepted": false
+        }
+      },
+      "2": {
+        "core_layers_for_outlier_test": [
+          2,
+          3,
+          4
+        ],
+        "core_span_median_m": 1.621511,
+        "span_tolerance_m": 0.08,
+        "ab_layers": [
+          {
+            "layer": 1,
+            "length_m": 1.526434,
+            "angle_relative_deg": -2.737629,
+            "angle_error_deg": 1.243628,
+            "midpoint": [
+              1.530001,
+              -0.32
+            ],
+            "accepted": false,
+            "reason": "跨度偏离2-4层稳健中心"
+          },
+          {
+            "layer": 2,
+            "length_m": 1.632485,
+            "angle_relative_deg": 1.520023,
+            "angle_error_deg": 3.014024,
+            "midpoint": [
+              1.595,
+              -0.184999
+            ],
+            "accepted": true,
+            "reason": "通过角度和跨度过滤"
+          },
+          {
+            "layer": 3,
+            "length_m": 1.555443,
+            "angle_relative_deg": -3.205732,
+            "angle_error_deg": 1.711731,
+            "midpoint": [
+              1.565,
+              -0.135
+            ],
+            "accepted": true,
+            "reason": "通过角度和跨度过滤"
+          },
+          {
+            "layer": 4,
+            "length_m": 1.621511,
+            "angle_relative_deg": -5.525737,
+            "angle_error_deg": 4.031736,
+            "midpoint": [
+              1.51,
+              -0.255
+            ],
+            "accepted": true,
+            "reason": "通过角度和跨度过滤"
+          },
+          {
+            "layer": 5,
+            "length_m": 1.57035,
+            "angle_relative_deg": -14.581958,
+            "angle_error_deg": 13.087957,
+            "midpoint": [
+              1.47,
+              -0.42
+            ],
+            "accepted": false,
+            "reason": "与最新货架平行方向相差超过6度"
+          }
+        ],
+        "prepare_to_prepare2": {
+          "length_m": 1.85607,
+          "angle_relative_deg": -3.364486,
+          "angle_error_deg": 1.870485,
+          "accepted": true
+        }
+      },
+      "3": {
+        "core_layers_for_outlier_test": [
+          2,
+          3,
+          4
+        ],
+        "core_span_median_m": 1.646146,
+        "span_tolerance_m": 0.097722,
+        "ab_layers": [
+          {
+            "layer": 1,
+            "length_m": 1.589121,
+            "angle_relative_deg": -1.858894,
+            "angle_error_deg": 0.364893,
+            "midpoint": [
+              1.58,
+              -0.224999
+            ],
+            "accepted": true,
+            "reason": "通过角度和跨度过滤"
+          },
+          {
+            "layer": 2,
+            "length_m": 1.565536,
+            "angle_relative_deg": 0.078383,
+            "angle_error_deg": 1.572384,
+            "midpoint": [
+              1.645,
+              -0.42
+            ],
+            "accepted": true,
+            "reason": "通过角度和跨度过滤"
+          },
+          {
+            "layer": 3,
+            "length_m": 1.67872,
+            "angle_relative_deg": 0.564519,
+            "angle_error_deg": 2.05852,
+            "midpoint": [
+              1.49,
+              -0.395
+            ],
+            "accepted": true,
+            "reason": "通过角度和跨度过滤"
+          },
+          {
+            "layer": 4,
+            "length_m": 1.646146,
+            "angle_relative_deg": 0.031644,
+            "angle_error_deg": 1.525645,
+            "midpoint": [
+              1.515,
+              -0.465
+            ],
+            "accepted": true,
+            "reason": "通过角度和跨度过滤"
+          },
+          {
+            "layer": 5,
+            "length_m": 1.624315,
+            "angle_relative_deg": 1.926201,
+            "angle_error_deg": 3.420202,
+            "midpoint": [
+              1.570001,
+              -0.41
+            ],
+            "accepted": true,
+            "reason": "通过角度和跨度过滤"
+          }
+        ],
+        "prepare_to_prepare2": {
+          "length_m": 1.851299,
+          "angle_relative_deg": 0.699115,
+          "angle_error_deg": 2.193116,
+          "accepted": true
+        }
+      },
+      "4": {
+        "core_layers_for_outlier_test": [
+          2,
+          3,
+          4
+        ],
+        "core_span_median_m": 1.117586,
+        "span_tolerance_m": 0.08,
+        "ab_layers": [
+          {
+            "layer": 1,
+            "length_m": 1.067051,
+            "angle_relative_deg": 2.256855,
+            "angle_error_deg": 3.750856,
+            "midpoint": [
+              1.555,
+              -2.375001
+            ],
+            "accepted": true,
+            "reason": "通过角度和跨度过滤"
+          },
+          {
+            "layer": 2,
+            "length_m": 1.042352,
+            "angle_relative_deg": 0.82985,
+            "angle_error_deg": 2.323851,
+            "midpoint": [
+              1.594999,
+              -2.320001
+            ],
+            "accepted": true,
+            "reason": "通过角度和跨度过滤"
+          },
+          {
+            "layer": 3,
+            "length_m": 1.122941,
+            "angle_relative_deg": 0.707288,
+            "angle_error_deg": 2.201289,
+            "midpoint": [
+              1.595,
+              -2.305
+            ],
+            "accepted": true,
+            "reason": "通过角度和跨度过滤"
+          },
+          {
+            "layer": 4,
+            "length_m": 1.117586,
+            "angle_relative_deg": -1.319955,
+            "angle_error_deg": 0.174046,
+            "midpoint": [
+              1.505,
+              -2.335
+            ],
+            "accepted": true,
+            "reason": "通过角度和跨度过滤"
+          },
+          {
+            "layer": 5,
+            "length_m": 1.177115,
+            "angle_relative_deg": 1.782445,
+            "angle_error_deg": 3.276446,
+            "midpoint": [
+              1.459999,
+              -2.360001
+            ],
+            "accepted": true,
+            "reason": "通过角度和跨度过滤"
+          }
+        ],
+        "prepare_to_prepare2": {
+          "length_m": 1.263012,
+          "angle_relative_deg": 2.954054,
+          "angle_error_deg": 4.448055,
+          "accepted": true
+        }
+      }
+    },
+    "accepted_ab_direction_count": 17
+  },
+  "counts": {
+    "scene_nodes": 260,
+    "scene_connections": 261,
+    "product_locations": 123,
+    "changed_p_g_nodes": 246,
+    "non_product_nodes_changed": 0
+  },
+  "changes": [
+    {
+      "product_id": "1",
+      "product_name": "NFC桔汁",
+      "shelf_face": 1,
+      "side_half": "left",
+      "layer_from_bottom": 5,
+      "prepare_node": "p_1",
+      "grasp_node": "g_1",
+      "old_face_fraction": 0.083333334,
+      "within_side_fraction": 0.166666668,
+      "new_face_fraction": 0.079409029,
+      "tangent_delta_m": 0.00625,
+      "translation_m": [
+        0.006248,
+        -0.000163
+      ],
+      "nodes": {
+        "p_1": {
+          "before": [
+            2.200309,
+            2.185924
+          ],
+          "after": [
+            2.206557,
+            2.185761
+          ]
+        },
+        "g_1": {
+          "before": [
+            2.197702,
+            2.085958
+          ],
+          "after": [
+            2.20395,
+            2.085795
+          ]
+        }
+      }
+    },
+    {
+      "product_id": "2",
+      "product_name": "蒙牛纯牛奶",
+      "shelf_face": 1,
+      "side_half": "left",
+      "layer_from_bottom": 5,
+      "prepare_node": "p_2",
+      "grasp_node": "g_2",
+      "old_face_fraction": 0.250000001,
+      "within_side_fraction": 0.500000002,
+      "new_face_fraction": 0.238227085,
+      "tangent_delta_m": 0.01875,
+      "translation_m": [
+        0.018744,
+        -0.000489
+      ],
+      "nodes": {
+        "p_2": {
+          "before": [
+            1.934961,
+            2.192845
+          ],
+          "after": [
+            1.953705,
+            2.192356
+          ]
+        },
+        "g_2": {
+          "before": [
+            1.932353,
+            2.092879
+          ],
+          "after": [
+            1.951097,
+            2.09239
+          ]
+        }
+      }
+    },
+    {
+      "product_id": "3",
+      "product_name": "纯甄酸奶",
+      "shelf_face": 1,
+      "side_half": "left",
+      "layer_from_bottom": 5,
+      "prepare_node": "p_3",
+      "grasp_node": "g_3",
+      "old_face_fraction": 0.416666667,
+      "within_side_fraction": 0.833333334,
+      "new_face_fraction": 0.39704514,
+      "tangent_delta_m": 0.03125,
+      "translation_m": [
+        0.031239,
+        -0.000815
+      ],
+      "nodes": {
+        "p_3": {
+          "before": [
+            1.66961,
+            2.199765
+          ],
+          "after": [
+            1.700849,
+            2.19895
+          ]
+        },
+        "g_3": {
+          "before": [
+            1.667003,
+            2.099799
+          ],
+          "after": [
+            1.698242,
+            2.098984
+          ]
+        }
+      }
+    },
+    {
+      "product_id": "4",
+      "product_name": "百草味海苔肉松蛋卷",
+      "shelf_face": 1,
+      "side_half": "right",
+      "layer_from_bottom": 5,
+      "prepare_node": "p_4",
+      "grasp_node": "g_4",
+      "old_face_fraction": 0.5625,
+      "within_side_fraction": 0.125,
+      "new_face_fraction": 0.583102603,
+      "tangent_delta_m": -0.032813,
+      "translation_m": [
+        -0.032801,
+        0.000855
+      ],
+      "nodes": {
+        "p_4": {
+          "before": [
+            1.437429,
+            2.205821
+          ],
+          "after": [
+            1.404628,
+            2.206676
+          ]
+        },
+        "g_4": {
+          "before": [
+            1.434822,
+            2.105855
+          ],
+          "after": [
+            1.402021,
+            2.10671
+          ]
+        }
+      }
+    },
+    {
+      "product_id": "5",
+      "product_name": "三只松鼠每日坚果",
+      "shelf_face": 1,
+      "side_half": "right",
+      "layer_from_bottom": 5,
+      "prepare_node": "p_5",
+      "grasp_node": "g_5",
+      "old_face_fraction": 0.6875,
+      "within_side_fraction": 0.375,
+      "new_face_fraction": 0.702216145,
+      "tangent_delta_m": -0.023437,
+      "translation_m": [
+        -0.02343,
+        0.000611
+      ],
+      "nodes": {
+        "p_5": {
+          "before": [
+            1.238417,
+            2.211011
+          ],
+          "after": [
+            1.214987,
+            2.211622
+          ]
+        },
+        "g_5": {
+          "before": [
+            1.23581,
+            2.111045
+          ],
+          "after": [
+            1.21238,
+            2.111656
+          ]
+        }
+      }
+    },
+    {
+      "product_id": "6",
+      "product_name": "费列罗巧克力",
+      "shelf_face": 1,
+      "side_half": "right",
+      "layer_from_bottom": 5,
+      "prepare_node": "p_6",
+      "grasp_node": "g_6",
+      "old_face_fraction": 0.812500001,
+      "within_side_fraction": 0.625000002,
+      "new_face_fraction": 0.821329688,
+      "tangent_delta_m": -0.014062,
+      "translation_m": [
+        -0.014058,
+        0.000367
+      ],
+      "nodes": {
+        "p_6": {
+          "before": [
+            1.039405,
+            2.216202
+          ],
+          "after": [
+            1.025347,
+            2.216569
+          ]
+        },
+        "g_6": {
+          "before": [
+            1.036798,
+            2.116236
+          ],
+          "after": [
+            1.02274,
+            2.116603
+          ]
+        }
+      }
+    },
+    {
+      "product_id": "7",
+      "product_name": "双汇王中王火腿肠",
+      "shelf_face": 1,
+      "side_half": "right",
+      "layer_from_bottom": 5,
+      "prepare_node": "p_7",
+      "grasp_node": "g_7",
+      "old_face_fraction": 0.9375,
+      "within_side_fraction": 0.875,
+      "new_face_fraction": 0.940443229,
+      "tangent_delta_m": -0.004688,
+      "translation_m": [
+        -0.004686,
+        0.000122
+      ],
+      "nodes": {
+        "p_7": {
+          "before": [
+            0.840393,
+            2.221392
+          ],
+          "after": [
+            0.835707,
+            2.221514
+          ]
+        },
+        "g_7": {
+          "before": [
+            0.837786,
+            2.121426
+          ],
+          "after": [
+            0.8331,
+            2.121548
+          ]
+        }
+      }
+    },
+    {
+      "product_id": "8",
+      "product_name": "妙芙香芋牛奶味",
+      "shelf_face": 1,
+      "side_half": "left",
+      "layer_from_bottom": 4,
+      "prepare_node": "p_8",
+      "grasp_node": "g_8",
+      "old_face_fraction": 0.041666667,
+      "within_side_fraction": 0.083333334,
+      "new_face_fraction": 0.039704514,
+      "tangent_delta_m": 0.003125,
+      "translation_m": [
+        0.003124,
+        -8.1e-05
+      ],
+      "nodes": {
+        "p_8": {
+          "before": [
+            2.264041,
+            2.084228
+          ],
+          "after": [
+            2.267165,
+            2.084147
+          ]
+        },
+        "g_8": {
+          "before": [
+            2.261433,
+            1.984262
+          ],
+          "after": [
+            2.264557,
+            1.984181
+          ]
+        }
+      }
+    },
+    {
+      "product_id": "9",
+      "product_name": "妙芙绵醇奶油味",
+      "shelf_face": 1,
+      "side_half": "left",
+      "layer_from_bottom": 4,
+      "prepare_node": "p_9",
+      "grasp_node": "g_9",
+      "old_face_fraction": 0.125,
+      "within_side_fraction": 0.25,
+      "new_face_fraction": 0.119113542,
+      "tangent_delta_m": 0.009375,
+      "translation_m": [
+        0.009372,
+        -0.000244
+      ],
+      "nodes": {
+        "p_9": {
+          "before": [
+            2.131365,
+            2.087688
+          ],
+          "after": [
+            2.140737,
+            2.087444
+          ]
+        },
+        "g_9": {
+          "before": [
+            2.228758,
+            1.987722
+          ],
+          "after": [
+            2.23813,
+            1.987478
+          ]
+        }
+      }
+    },
+    {
+      "product_id": "10",
+      "product_name": "妙芙巧克力味",
+      "shelf_face": 1,
+      "side_half": "left",
+      "layer_from_bottom": 4,
+      "prepare_node": "p_10",
+      "grasp_node": "g_10",
+      "old_face_fraction": 0.208333334,
+      "within_side_fraction": 0.416666668,
+      "new_face_fraction": 0.198522571,
+      "tangent_delta_m": 0.015625,
+      "translation_m": [
+        0.01562,
+        -0.000407
+      ],
+      "nodes": {
+        "p_10": {
+          "before": [
+            1.99869,
+            2.091149
+          ],
+          "after": [
+            2.01431,
+            2.090742
+          ]
+        },
+        "g_10": {
+          "before": [
+            2.096083,
+            1.991183
+          ],
+          "after": [
+            2.111703,
+            1.990776
+          ]
+        }
+      }
+    },
+    {
+      "product_id": "11",
+      "product_name": "薯愿非油炸清新香茄味",
+      "shelf_face": 1,
+      "side_half": "left",
+      "layer_from_bottom": 4,
+      "prepare_node": "p_11",
+      "grasp_node": "g_11",
+      "old_face_fraction": 0.291666667,
+      "within_side_fraction": 0.583333334,
+      "new_face_fraction": 0.277931598,
+      "tangent_delta_m": 0.021875,
+      "translation_m": [
+        0.021868,
+        -0.00057
+      ],
+      "nodes": {
+        "p_11": {
+          "before": [
+            1.866015,
+            2.094609
+          ],
+          "after": [
+            1.887883,
+            2.094039
+          ]
+        },
+        "g_11": {
+          "before": [
+            1.863408,
+            1.994643
+          ],
+          "after": [
+            1.885276,
+            1.994073
+          ]
+        }
+      }
+    },
+    {
+      "product_id": "12",
+      "product_name": "薯愿非油炸韩国泡菜味",
+      "shelf_face": 1,
+      "side_half": "left",
+      "layer_from_bottom": 4,
+      "prepare_node": "p_12",
+      "grasp_node": "g_12",
+      "old_face_fraction": 0.375000001,
+      "within_side_fraction": 0.750000002,
+      "new_face_fraction": 0.357340627,
+      "tangent_delta_m": 0.028125,
+      "translation_m": [
+        0.028115,
+        -0.000733
+      ],
+      "nodes": {
+        "p_12": {
+          "before": [
+            1.73334,
+            2.098069
+          ],
+          "after": [
+            1.761455,
+            2.097336
+          ]
+        },
+        "g_12": {
+          "before": [
+            1.730733,
+            1.998103
+          ],
+          "after": [
+            1.758848,
+            1.99737
+          ]
+        }
+      }
+    },
+    {
+      "product_id": "13",
+      "product_name": "薯愿非油炸香烤原味",
+      "shelf_face": 1,
+      "side_half": "left",
+      "layer_from_bottom": 4,
+      "prepare_node": "p_13",
+      "grasp_node": "g_13",
+      "old_face_fraction": 0.458333334,
+      "within_side_fraction": 0.916666668,
+      "new_face_fraction": 0.436749655,
+      "tangent_delta_m": 0.034375,
+      "translation_m": [
+        0.034363,
+        -0.000896
+      ],
+      "nodes": {
+        "p_13": {
+          "before": [
+            1.600666,
+            2.10153
+          ],
+          "after": [
+            1.635029,
+            2.100634
+          ]
+        },
+        "g_13": {
+          "before": [
+            1.598059,
+            2.001564
+          ],
+          "after": [
+            1.632422,
+            2.000668
+          ]
+        }
+      }
+    },
+    {
+      "product_id": "14",
+      "product_name": "品客薯片烧烤牛排味",
+      "shelf_face": 1,
+      "side_half": "right",
+      "layer_from_bottom": 4,
+      "prepare_node": "p_14",
+      "grasp_node": "g_14",
+      "old_face_fraction": 0.535714285,
+      "within_side_fraction": 0.07142857,
+      "new_face_fraction": 0.557578272,
+      "tangent_delta_m": -0.034821,
+      "translation_m": [
+        -0.03481,
+        0.000908
+      ],
+      "nodes": {
+        "p_14": {
+          "before": [
+            1.477468,
+            2.104743
+          ],
+          "after": [
+            1.442658,
+            2.105651
+          ]
+        },
+        "g_14": {
+          "before": [
+            1.474861,
+            2.004777
+          ],
+          "after": [
+            1.440051,
+            2.005685
+          ]
+        }
+      }
+    },
+    {
+      "product_id": "15",
+      "product_name": "品客原味",
+      "shelf_face": 1,
+      "side_half": "right",
+      "layer_from_bottom": 4,
+      "prepare_node": "p_15",
+      "grasp_node": "g_15",
+      "old_face_fraction": 0.607142857,
+      "within_side_fraction": 0.214285714,
+      "new_face_fraction": 0.625643154,
+      "tangent_delta_m": -0.029464,
+      "translation_m": [
+        -0.029454,
+        0.000768
+      ],
+      "nodes": {
+        "p_15": {
+          "before": [
+            1.363748,
+            2.107709
+          ],
+          "after": [
+            1.334294,
+            2.108477
+          ]
+        },
+        "g_15": {
+          "before": [
+            1.36114,
+            2.007743
+          ],
+          "after": [
+            1.331686,
+            2.008511
+          ]
+        }
+      }
+    },
+    {
+      "product_id": "16",
+      "product_name": "品客酸乳酪洋葱味",
+      "shelf_face": 1,
+      "side_half": "right",
+      "layer_from_bottom": 4,
+      "prepare_node": "p_16",
+      "grasp_node": "g_16",
+      "old_face_fraction": 0.678571429,
+      "within_side_fraction": 0.357142858,
+      "new_face_fraction": 0.693708035,
+      "tangent_delta_m": -0.024107,
+      "translation_m": [
+        -0.024099,
+        0.000629
+      ],
+      "nodes": {
+        "p_16": {
+          "before": [
+            1.250025,
+            2.110675
+          ],
+          "after": [
+            1.225926,
+            2.111304
+          ]
+        },
+        "g_16": {
+          "before": [
+            1.247418,
+            2.010709
+          ],
+          "after": [
+            1.223319,
+            2.011338
+          ]
+        }
+      }
+    },
+    {
+      "product_id": "17",
+      "product_name": "奥利奥香甜不腻",
+      "shelf_face": 1,
+      "side_half": "right",
+      "layer_from_bottom": 4,
+      "prepare_node": "p_17",
+      "grasp_node": "g_17",
+      "old_face_fraction": 0.750000001,
+      "within_side_fraction": 0.500000002,
+      "new_face_fraction": 0.761772917,
+      "tangent_delta_m": -0.01875,
+      "translation_m": [
+        -0.018744,
+        0.000489
+      ],
+      "nodes": {
+        "p_17": {
+          "before": [
+            1.136304,
+            2.113641
+          ],
+          "after": [
+            1.11756,
+            2.11413
+          ]
+        },
+        "g_17": {
+          "before": [
+            1.133697,
+            2.013675
+          ],
+          "after": [
+            1.114953,
+            2.014164
+          ]
+        }
+      }
+    },
+    {
+      "product_id": "18",
+      "product_name": "奥利奥冰激凌抹茶味",
+      "shelf_face": 1,
+      "side_half": "right",
+      "layer_from_bottom": 4,
+      "prepare_node": "p_18",
+      "grasp_node": "g_18",
+      "old_face_fraction": 0.821428572,
+      "within_side_fraction": 0.642857144,
+      "new_face_fraction": 0.829837798,
+      "tangent_delta_m": -0.013393,
+      "translation_m": [
+        -0.013388,
+        0.000349
+      ],
+      "nodes": {
+        "p_18": {
+          "before": [
+            1.022583,
+            2.116607
+          ],
+          "after": [
+            1.009195,
+            2.116956
+          ]
+        },
+        "g_18": {
+          "before": [
+            1.019976,
+            2.016641
+          ],
+          "after": [
+            1.006588,
+            2.01699
+          ]
+        }
+      }
+    },
+    {
+      "product_id": "19",
+      "product_name": "奥利奥浓醇巧克力味",
+      "shelf_face": 1,
+      "side_half": "right",
+      "layer_from_bottom": 4,
+      "prepare_node": "p_19",
+      "grasp_node": "g_19",
+      "old_face_fraction": 0.892857143,
+      "within_side_fraction": 0.785714286,
+      "new_face_fraction": 0.897902678,
+      "tangent_delta_m": -0.008036,
+      "translation_m": [
+        -0.008033,
+        0.00021
+      ],
+      "nodes": {
+        "p_19": {
+          "before": [
+            0.908863,
+            2.119573
+          ],
+          "after": [
+            0.90083,
+            2.119783
+          ]
+        },
+        "g_19": {
+          "before": [
+            0.906255,
+            2.019607
+          ],
+          "after": [
+            0.898222,
+            2.019817
+          ]
+        }
+      }
+    },
+    {
+      "product_id": "20",
+      "product_name": "奥利奥白桃乌龙味",
+      "shelf_face": 1,
+      "side_half": "right",
+      "layer_from_bottom": 4,
+      "prepare_node": "p_20",
+      "grasp_node": "g_20",
+      "old_face_fraction": 0.964285715,
+      "within_side_fraction": 0.92857143,
+      "new_face_fraction": 0.96596756,
+      "tangent_delta_m": -0.002679,
+      "translation_m": [
+        -0.002678,
+        7e-05
+      ],
+      "nodes": {
+        "p_20": {
+          "before": [
+            0.79514,
+            2.122539
+          ],
+          "after": [
+            0.792462,
+            2.122609
+          ]
+        },
+        "g_20": {
+          "before": [
+            0.792533,
+            2.022573
+          ],
+          "after": [
+            0.789855,
+            2.022643
+          ]
+        }
+      }
+    },
+    {
+      "product_id": "21",
+      "product_name": "Lay’s乐事薯片墨西哥鸡汁番茄味",
+      "shelf_face": 1,
+      "side_half": "left",
+      "layer_from_bottom": 3,
+      "prepare_node": "p_21",
+      "grasp_node": "g_21",
+      "old_face_fraction": 0.05,
+      "within_side_fraction": 0.1,
+      "new_face_fraction": 0.047645417,
+      "tangent_delta_m": 0.00375,
+      "translation_m": [
+        0.003749,
+        -9.8e-05
+      ],
+      "nodes": {
+        "p_21": {
+          "before": [
+            2.250772,
+            2.084574
+          ],
+          "after": [
+            2.254521,
+            2.084476
+          ]
+        },
+        "g_21": {
+          "before": [
+            2.248165,
+            1.984608
+          ],
+          "after": [
+            2.251914,
+            1.98451
+          ]
+        }
+      }
+    },
+    {
+      "product_id": "22",
+      "product_name": "Lay’s乐事薯片经典原味",
+      "shelf_face": 1,
+      "side_half": "left",
+      "layer_from_bottom": 3,
+      "prepare_node": "p_22",
+      "grasp_node": "g_22",
+      "old_face_fraction": 0.15,
+      "within_side_fraction": 0.3,
+      "new_face_fraction": 0.14293625,
+      "tangent_delta_m": 0.01125,
+      "translation_m": [
+        0.011246,
+        -0.000293
+      ],
+      "nodes": {
+        "p_22": {
+          "before": [
+            2.091562,
+            2.088726
+          ],
+          "after": [
+            2.102808,
+            2.088433
+          ]
+        },
+        "g_22": {
+          "before": [
+            2.088955,
+            1.98876
+          ],
+          "after": [
+            2.100201,
+            1.988467
+          ]
+        }
+      }
+    },
+    {
+      "product_id": "23",
+      "product_name": "Lay’s乐事薯片黄瓜味",
+      "shelf_face": 1,
+      "side_half": "left",
+      "layer_from_bottom": 3,
+      "prepare_node": "p_23",
+      "grasp_node": "g_23",
+      "old_face_fraction": 0.250000001,
+      "within_side_fraction": 0.500000002,
+      "new_face_fraction": 0.238227085,
+      "tangent_delta_m": 0.01875,
+      "translation_m": [
+        0.018744,
+        -0.000489
+      ],
+      "nodes": {
+        "p_23": {
+          "before": [
+            1.932354,
+            2.092879
+          ],
+          "after": [
+            1.951098,
+            2.09239
+          ]
+        },
+        "g_23": {
+          "before": [
+            1.929746,
+            1.992913
+          ],
+          "after": [
+            1.94849,
+            1.992424
+          ]
+        }
+      }
+    },
+    {
+      "product_id": "24",
+      "product_name": "Lay’s乐事薯片意大利香浓红烩味",
+      "shelf_face": 1,
+      "side_half": "left",
+      "layer_from_bottom": 3,
+      "prepare_node": "p_24",
+      "grasp_node": "g_24",
+      "old_face_fraction": 0.350000001,
+      "within_side_fraction": 0.700000002,
+      "new_face_fraction": 0.333517919,
+      "tangent_delta_m": 0.02625,
+      "translation_m": [
+        0.026241,
+        -0.000684
+      ],
+      "nodes": {
+        "p_24": {
+          "before": [
+            1.773143,
+            2.097031
+          ],
+          "after": [
+            1.799384,
+            2.096347
+          ]
+        },
+        "g_24": {
+          "before": [
+            1.770536,
+            1.997065
+          ],
+          "after": [
+            1.796777,
+            1.996381
+          ]
+        }
+      }
+    },
+    {
+      "product_id": "25",
+      "product_name": "Lay’s乐事薯片青柠味",
+      "shelf_face": 1,
+      "side_half": "left",
+      "layer_from_bottom": 3,
+      "prepare_node": "p_25",
+      "grasp_node": "g_25",
+      "old_face_fraction": 0.450000001,
+      "within_side_fraction": 0.900000002,
+      "new_face_fraction": 0.428808752,
+      "tangent_delta_m": 0.03375,
+      "translation_m": [
+        0.033739,
+        -0.00088
+      ],
+      "nodes": {
+        "p_25": {
+          "before": [
+            1.613933,
+            2.101184
+          ],
+          "after": [
+            1.647672,
+            2.100304
+          ]
+        },
+        "g_25": {
+          "before": [
+            1.611326,
+            2.001218
+          ],
+          "after": [
+            1.645065,
+            2.000338
+          ]
+        }
+      }
+    },
+    {
+      "product_id": "26",
+      "product_name": "呀！土豆番茄酱味",
+      "shelf_face": 1,
+      "side_half": "right",
+      "layer_from_bottom": 3,
+      "prepare_node": "p_26",
+      "grasp_node": "g_26",
+      "old_face_fraction": 0.625,
+      "within_side_fraction": 0.25,
+      "new_face_fraction": 0.642659374,
+      "tangent_delta_m": -0.028125,
+      "translation_m": [
+        -0.028115,
+        0.000733
+      ],
+      "nodes": {
+        "p_26": {
+          "before": [
+            1.335316,
+            2.10845
+          ],
+          "after": [
+            1.307201,
+            2.109183
+          ]
+        },
+        "g_26": {
+          "before": [
+            1.332709,
+            2.008484
+          ],
+          "after": [
+            1.304594,
+            2.009217
+          ]
+        }
+      }
+    },
+    {
+      "product_id": "27",
+      "product_name": "好友趣韩国泡菜味",
+      "shelf_face": 1,
+      "side_half": "right",
+      "layer_from_bottom": 3,
+      "prepare_node": "p_27",
+      "grasp_node": "g_27",
+      "old_face_fraction": 0.875,
+      "within_side_fraction": 0.75,
+      "new_face_fraction": 0.880886458,
+      "tangent_delta_m": -0.009375,
+      "translation_m": [
+        -0.009372,
+        0.000244
+      ],
+      "nodes": {
+        "p_27": {
+          "before": [
+            0.937292,
+            2.118831
+          ],
+          "after": [
+            0.92792,
+            2.119075
+          ]
+        },
+        "g_27": {
+          "before": [
+            0.934685,
+            2.018865
+          ],
+          "after": [
+            0.925313,
+            2.019109
+          ]
+        }
+      }
+    },
+    {
+      "product_id": "28",
+      "product_name": "卫龙辣条",
+      "shelf_face": 1,
+      "side_half": "left",
+      "layer_from_bottom": 2,
+      "prepare_node": "p_28",
+      "grasp_node": "g_28",
+      "old_face_fraction": 0.150000001,
+      "within_side_fraction": 0.300000002,
+      "new_face_fraction": 0.142936251,
+      "tangent_delta_m": 0.01125,
+      "translation_m": [
+        0.011246,
+        -0.000293
+      ],
+      "nodes": {
+        "p_28": {
+          "before": [
+            2.091562,
+            2.088726
+          ],
+          "after": [
+            2.102808,
+            2.088433
+          ]
+        },
+        "g_28": {
+          "before": [
+            2.088955,
+            1.98876
+          ],
+          "after": [
+            2.100201,
+            1.988467
+          ]
+        }
+      }
+    },
+    {
+      "product_id": "29",
+      "product_name": "百醇草莓香草味",
+      "shelf_face": 1,
+      "side_half": "left",
+      "layer_from_bottom": 2,
+      "prepare_node": "p_29",
+      "grasp_node": "g_29",
+      "old_face_fraction": 0.350000001,
+      "within_side_fraction": 0.700000002,
+      "new_face_fraction": 0.333517919,
+      "tangent_delta_m": 0.02625,
+      "translation_m": [
+        0.026241,
+        -0.000684
+      ],
+      "nodes": {
+        "p_29": {
+          "before": [
+            1.773143,
+            2.097031
+          ],
+          "after": [
+            1.799384,
+            2.096347
+          ]
+        },
+        "g_29": {
+          "before": [
+            1.770536,
+            1.997065
+          ],
+          "after": [
+            1.796777,
+            1.996381
+          ]
+        }
+      }
+    },
+    {
+      "product_id": "30",
+      "product_name": "百醇巧克力味",
+      "shelf_face": 1,
+      "side_half": "left",
+      "layer_from_bottom": 2,
+      "prepare_node": "p_30",
+      "grasp_node": "g_30",
+      "old_face_fraction": 0.450000001,
+      "within_side_fraction": 0.900000002,
+      "new_face_fraction": 0.428808752,
+      "tangent_delta_m": 0.03375,
+      "translation_m": [
+        0.033739,
+        -0.00088
+      ],
+      "nodes": {
+        "p_30": {
+          "before": [
+            1.613933,
+            2.101184
+          ],
+          "after": [
+            1.647672,
+            2.100304
+          ]
+        },
+        "g_30": {
+          "before": [
+            1.611326,
+            2.001218
+          ],
+          "after": [
+            1.645065,
+            2.000338
+          ]
+        }
+      }
+    },
+    {
+      "product_id": "31",
+      "product_name": "上好佳鲜虾条",
+      "shelf_face": 1,
+      "side_half": "right",
+      "layer_from_bottom": 2,
+      "prepare_node": "p_31",
+      "grasp_node": "g_31",
+      "old_face_fraction": 0.625,
+      "within_side_fraction": 0.25,
+      "new_face_fraction": 0.642659374,
+      "tangent_delta_m": -0.028125,
+      "translation_m": [
+        -0.028115,
+        0.000733
+      ],
+      "nodes": {
+        "p_31": {
+          "before": [
+            1.335316,
+            2.10845
+          ],
+          "after": [
+            1.307201,
+            2.109183
+          ]
+        },
+        "g_31": {
+          "before": [
+            1.332709,
+            2.008484
+          ],
+          "after": [
+            1.304594,
+            2.009217
+          ]
+        }
+      }
+    },
+    {
+      "product_id": "31",
+      "product_name": "上好佳鲜虾条",
+      "shelf_face": 1,
+      "side_half": "right",
+      "layer_from_bottom": 1,
+      "prepare_node": "p_31_1",
+      "grasp_node": "g_31_1",
+      "old_face_fraction": 0.625,
+      "within_side_fraction": 0.25,
+      "new_face_fraction": 0.642659374,
+      "tangent_delta_m": -0.028125,
+      "translation_m": [
+        -0.028115,
+        0.000733
+      ],
+      "nodes": {
+        "p_31_1": {
+          "before": [
+            1.339227,
+            2.258399
+          ],
+          "after": [
+            1.311112,
+            2.259132
+          ]
+        },
+        "g_31_1": {
+          "before": [
+            1.33662,
+            2.158433
+          ],
+          "after": [
+            1.308505,
+            2.159166
+          ]
+        }
+      }
+    },
+    {
+      "product_id": "32",
+      "product_name": "浪味仙",
+      "shelf_face": 1,
+      "side_half": "right",
+      "layer_from_bottom": 2,
+      "prepare_node": "p_32",
+      "grasp_node": "g_32",
+      "old_face_fraction": 0.875,
+      "within_side_fraction": 0.75,
+      "new_face_fraction": 0.880886458,
+      "tangent_delta_m": -0.009375,
+      "translation_m": [
+        -0.009372,
+        0.000244
+      ],
+      "nodes": {
+        "p_32": {
+          "before": [
+            0.937292,
+            2.118831
+          ],
+          "after": [
+            0.92792,
+            2.119075
+          ]
+        },
+        "g_32": {
+          "before": [
+            0.934685,
+            2.018865
+          ],
+          "after": [
+            0.925313,
+            2.019109
+          ]
+        }
+      }
+    },
+    {
+      "product_id": "32",
+      "product_name": "浪味仙",
+      "shelf_face": 1,
+      "side_half": "right",
+      "layer_from_bottom": 1,
+      "prepare_node": "p_32_1",
+      "grasp_node": "g_32_1",
+      "old_face_fraction": 0.875,
+      "within_side_fraction": 0.75,
+      "new_face_fraction": 0.880886458,
+      "tangent_delta_m": -0.009375,
+      "translation_m": [
+        -0.009372,
+        0.000244
+      ],
+      "nodes": {
+        "p_32_1": {
+          "before": [
+            0.941203,
+            2.26878
+          ],
+          "after": [
+            0.931831,
+            2.269024
+          ]
+        },
+        "g_32_1": {
+          "before": [
+            0.938596,
+            2.168814
+          ],
+          "after": [
+            0.929224,
+            2.169058
+          ]
+        }
+      }
+    },
+    {
+      "product_id": "33",
+      "product_name": "好丽友·派",
+      "shelf_face": 1,
+      "side_half": "left",
+      "layer_from_bottom": 1,
+      "prepare_node": "p_33",
+      "grasp_node": "g_33",
+      "old_face_fraction": 0.1,
+      "within_side_fraction": 0.2,
+      "new_face_fraction": 0.095290834,
+      "tangent_delta_m": 0.0075,
+      "translation_m": [
+        0.007497,
+        -0.000196
+      ],
+      "nodes": {
+        "p_33": {
+          "before": [
+            2.175078,
+            2.236599
+          ],
+          "after": [
+            2.182575,
+            2.236403
+          ]
+        },
+        "g_33": {
+          "before": [
+            2.172471,
+            2.136633
+          ],
+          "after": [
+            2.179968,
+            2.136437
+          ]
+        }
+      }
+    },
+    {
+      "product_id": "34",
+      "product_name": "吐司方方原味",
+      "shelf_face": 1,
+      "side_half": "left",
+      "layer_from_bottom": 1,
+      "prepare_node": "p_34",
+      "grasp_node": "g_34",
+      "old_face_fraction": 0.275,
+      "within_side_fraction": 0.55,
+      "new_face_fraction": 0.262049792,
+      "tangent_delta_m": 0.020625,
+      "translation_m": [
+        0.020618,
+        -0.000538
+      ],
+      "nodes": {
+        "p_34": {
+          "before": [
+            1.996461,
+            2.243866
+          ],
+          "after": [
+            2.017079,
+            2.243328
+          ]
+        },
+        "g_34": {
+          "before": [
+            1.993854,
+            2.1439
+          ],
+          "after": [
+            2.014472,
+            2.143362
+          ]
+        }
+      }
+    },
+    {
+      "product_id": "35",
+      "product_name": "好友趣蜂蜜黄油味",
+      "shelf_face": 1,
+      "side_half": "left",
+      "layer_from_bottom": 1,
+      "prepare_node": "p_35",
+      "grasp_node": "g_35",
+      "old_face_fraction": 0.425,
+      "within_side_fraction": 0.85,
+      "new_face_fraction": 0.404986043,
+      "tangent_delta_m": 0.031875,
+      "translation_m": [
+        0.031864,
+        -0.000831
+      ],
+      "nodes": {
+        "p_35": {
+          "before": [
+            1.657649,
+            2.250094
+          ],
+          "after": [
+            1.689513,
+            2.249263
+          ]
+        },
+        "g_35": {
+          "before": [
+            1.655041,
+            2.150128
+          ],
+          "after": [
+            1.686905,
+            2.149297
+          ]
+        }
+      }
+    },
+    {
+      "product_id": "36",
+      "product_name": "可孚棉签",
+      "shelf_face": 2,
+      "side_half": "left",
+      "layer_from_bottom": 5,
+      "prepare_node": "p_36",
+      "grasp_node": "g_36",
+      "old_face_fraction": 0.107142857,
+      "within_side_fraction": 0.214285714,
+      "new_face_fraction": 0.10202985,
+      "tangent_delta_m": -0.008036,
+      "translation_m": [
+        -0.008033,
+        0.00021
+      ],
+      "nodes": {
+        "p_36": {
+          "before": [
+            0.889967,
+            -0.235924
+          ],
+          "after": [
+            0.881934,
+            -0.235714
+          ]
+        },
+        "g_36": {
+          "before": [
+            0.895181,
+            -0.035992
+          ],
+          "after": [
+            0.887148,
+            -0.035782
+          ]
+        }
+      }
+    },
+    {
+      "product_id": "37",
+      "product_name": "小鹿妈妈牙线",
+      "shelf_face": 2,
+      "side_half": "left",
+      "layer_from_bottom": 5,
+      "prepare_node": "p_37",
+      "grasp_node": "g_37",
+      "old_face_fraction": 0.285714286,
+      "within_side_fraction": 0.571428572,
+      "new_face_fraction": 0.272079601,
+      "tangent_delta_m": -0.021429,
+      "translation_m": [
+        -0.021421,
+        0.000559
+      ],
+      "nodes": {
+        "p_37": {
+          "before": [
+            1.170518,
+            -0.243241
+          ],
+          "after": [
+            1.149097,
+            -0.242682
+          ]
+        },
+        "g_37": {
+          "before": [
+            1.175734,
+            -0.043309
+          ],
+          "after": [
+            1.154313,
+            -0.04275
+          ]
+        }
+      }
+    },
+    {
+      "product_id": "38",
+      "product_name": "得宝纸巾",
+      "shelf_face": 2,
+      "side_half": "left",
+      "layer_from_bottom": 5,
+      "prepare_node": "p_38",
+      "grasp_node": "g_38",
+      "old_face_fraction": 0.428571429,
+      "within_side_fraction": 0.857142858,
+      "new_face_fraction": 0.408119401,
+      "tangent_delta_m": -0.032143,
+      "translation_m": [
+        -0.032132,
+        0.000838
+      ],
+      "nodes": {
+        "p_38": {
+          "before": [
+            1.394959,
+            -0.249094
+          ],
+          "after": [
+            1.362827,
+            -0.248256
+          ]
+        },
+        "g_38": {
+          "before": [
+            1.400175,
+            -0.049162
+          ],
+          "after": [
+            1.368043,
+            -0.048324
+          ]
+        }
+      }
+    },
+    {
+      "product_id": "39",
+      "product_name": "草原红太阳烧烤料原味",
+      "shelf_face": 2,
+      "side_half": "right",
+      "layer_from_bottom": 5,
+      "prepare_node": "p_39",
+      "grasp_node": "g_39",
+      "old_face_fraction": 0.538461538,
+      "within_side_fraction": 0.076923076,
+      "new_face_fraction": 0.560486798,
+      "tangent_delta_m": 0.034615,
+      "translation_m": [
+        0.034604,
+        -0.000903
+      ],
+      "nodes": {
+        "p_39": {
+          "before": [
+            1.567606,
+            -0.253597
+          ],
+          "after": [
+            1.60221,
+            -0.2545
+          ]
+        },
+        "g_39": {
+          "before": [
+            1.57282,
+            -0.053665
+          ],
+          "after": [
+            1.607424,
+            -0.054568
+          ]
+        }
+      }
+    },
+    {
+      "product_id": "40",
+      "product_name": "草原红太阳烧烤料香辣味",
+      "shelf_face": 2,
+      "side_half": "right",
+      "layer_from_bottom": 5,
+      "prepare_node": "p_40",
+      "grasp_node": "g_40",
+      "old_face_fraction": 0.615384616,
+      "within_side_fraction": 0.230769232,
+      "new_face_fraction": 0.633739,
+      "tangent_delta_m": 0.028846,
+      "translation_m": [
+        0.028836,
+        -0.000752
+      ],
+      "nodes": {
+        "p_40": {
+          "before": [
+            1.688459,
+            -0.256749
+          ],
+          "after": [
+            1.717295,
+            -0.257501
+          ]
+        },
+        "g_40": {
+          "before": [
+            1.693673,
+            -0.056817
+          ],
+          "after": [
+            1.722509,
+            -0.057569
+          ]
+        }
+      }
+    },
+    {
+      "product_id": "41",
+      "product_name": "草原红太阳烧烤酱香辣",
+      "shelf_face": 2,
+      "side_half": "right",
+      "layer_from_bottom": 5,
+      "prepare_node": "p_41",
+      "grasp_node": "g_41",
+      "old_face_fraction": 0.76923077,
+      "within_side_fraction": 0.53846154,
+      "new_face_fraction": 0.7802434,
+      "tangent_delta_m": 0.017308,
+      "translation_m": [
+        0.017302,
+        -0.000451
+      ],
+      "nodes": {
+        "p_41": {
+          "before": [
+            1.930165,
+            -0.263053
+          ],
+          "after": [
+            1.947467,
+            -0.263504
+          ]
+        },
+        "g_41": {
+          "before": [
+            1.935379,
+            -0.063121
+          ],
+          "after": [
+            1.952681,
+            -0.063572
+          ]
+        }
+      }
+    },
+    {
+      "product_id": "42",
+      "product_name": "草原红太阳烧烤酱原味",
+      "shelf_face": 2,
+      "side_half": "right",
+      "layer_from_bottom": 5,
+      "prepare_node": "p_42",
+      "grasp_node": "g_42",
+      "old_face_fraction": 0.942307693,
+      "within_side_fraction": 0.884615386,
+      "new_face_fraction": 0.945060851,
+      "tangent_delta_m": 0.004327,
+      "translation_m": [
+        0.004325,
+        -0.000113
+      ],
+      "nodes": {
+        "p_42": {
+          "before": [
+            2.202084,
+            -0.270145
+          ],
+          "after": [
+            2.206409,
+            -0.270258
+          ]
+        },
+        "g_42": {
+          "before": [
+            2.207298,
+            -0.070213
+          ],
+          "after": [
+            2.211623,
+            -0.070326
+          ]
+        }
+      }
+    },
+    {
+      "product_id": "43",
+      "product_name": "海氏海诺创口贴",
+      "shelf_face": 2,
+      "side_half": "left",
+      "layer_from_bottom": 4,
+      "prepare_node": "p_43",
+      "grasp_node": "g_43",
+      "old_face_fraction": 0.0625,
+      "within_side_fraction": 0.125,
+      "new_face_fraction": 0.059517413,
+      "tangent_delta_m": -0.004687,
+      "translation_m": [
+        -0.004686,
+        0.000122
+      ],
+      "nodes": {
+        "p_43": {
+          "before": [
+            0.822436,
+            -0.134128
+          ],
+          "after": [
+            0.81775,
+            -0.134006
+          ]
+        },
+        "g_43": {
+          "before": [
+            0.82765,
+            0.065804
+          ],
+          "after": [
+            0.822964,
+            0.065926
+          ]
+        }
+      }
+    },
+    {
+      "product_id": "44",
+      "product_name": "德佑湿巾",
+      "shelf_face": 2,
+      "side_half": "left",
+      "layer_from_bottom": 4,
+      "prepare_node": "p_44",
+      "grasp_node": "g_44",
+      "old_face_fraction": 0.1875,
+      "within_side_fraction": 0.375,
+      "new_face_fraction": 0.178552238,
+      "tangent_delta_m": -0.014063,
+      "translation_m": [
+        -0.014058,
+        0.000367
+      ],
+      "nodes": {
+        "p_44": {
+          "before": [
+            1.018822,
+            -0.13925
+          ],
+          "after": [
+            1.004764,
+            -0.138883
+          ]
+        },
+        "g_44": {
+          "before": [
+            1.024036,
+            0.060682
+          ],
+          "after": [
+            1.009978,
+            0.061049
+          ]
+        }
+      }
+    },
+    {
+      "product_id": "45",
+      "product_name": "心相印纸巾",
+      "shelf_face": 2,
+      "side_half": "left",
+      "layer_from_bottom": 4,
+      "prepare_node": "p_45",
+      "grasp_node": "g_45",
+      "old_face_fraction": 0.375,
+      "within_side_fraction": 0.75,
+      "new_face_fraction": 0.357104476,
+      "tangent_delta_m": -0.028125,
+      "translation_m": [
+        -0.028115,
+        0.000733
+      ],
+      "nodes": {
+        "p_45": {
+          "before": [
+            1.313401,
+            -0.146933
+          ],
+          "after": [
+            1.285286,
+            -0.1462
+          ]
+        },
+        "g_45": {
+          "before": [
+            1.318615,
+            0.052999
+          ],
+          "after": [
+            1.2905,
+            0.053732
+          ]
+        }
+      }
+    },
+    {
+      "product_id": "45",
+      "product_name": "心相印纸巾",
+      "shelf_face": 2,
+      "side_half": "left",
+      "layer_from_bottom": 3,
+      "prepare_node": "p_45_3",
+      "grasp_node": "g_45_3",
+      "old_face_fraction": 0.375,
+      "within_side_fraction": 0.75,
+      "new_face_fraction": 0.357104476,
+      "tangent_delta_m": -0.028125,
+      "translation_m": [
+        -0.028115,
+        0.000733
+      ],
+      "nodes": {
+        "p_45_3": {
+          "before": [
+            1.313401,
+            -0.146933
+          ],
+          "after": [
+            1.285286,
+            -0.1462
+          ]
+        },
+        "g_45_3": {
+          "before": [
+            1.318615,
+            0.052999
+          ],
+          "after": [
+            1.2905,
+            0.053732
+          ]
+        }
+      }
+    },
+    {
+      "product_id": "46",
+      "product_name": "合味道海鲜味",
+      "shelf_face": 2,
+      "side_half": "right",
+      "layer_from_bottom": 4,
+      "prepare_node": "p_46",
+      "grasp_node": "g_46",
+      "old_face_fraction": 0.541666667,
+      "within_side_fraction": 0.083333334,
+      "new_face_fraction": 0.563538974,
+      "tangent_delta_m": 0.034375,
+      "translation_m": [
+        0.034363,
+        -0.000896
+      ],
+      "nodes": {
+        "p_46": {
+          "before": [
+            1.575249,
+            -0.153763
+          ],
+          "after": [
+            1.609612,
+            -0.154659
+          ]
+        },
+        "g_46": {
+          "before": [
+            1.580463,
+            0.046169
+          ],
+          "after": [
+            1.614826,
+            0.045273
+          ]
+        }
+      }
+    },
+    {
+      "product_id": "47",
+      "product_name": "合味道五香牛肉味",
+      "shelf_face": 2,
+      "side_half": "right",
+      "layer_from_bottom": 4,
+      "prepare_node": "p_47",
+      "grasp_node": "g_47",
+      "old_face_fraction": 0.625,
+      "within_side_fraction": 0.25,
+      "new_face_fraction": 0.642895524,
+      "tangent_delta_m": 0.028125,
+      "translation_m": [
+        0.028115,
+        -0.000733
+      ],
+      "nodes": {
+        "p_47": {
+          "before": [
+            1.706173,
+            -0.157177
+          ],
+          "after": [
+            1.734288,
+            -0.15791
+          ]
+        },
+        "g_47": {
+          "before": [
+            1.711387,
+            0.042755
+          ],
+          "after": [
+            1.739502,
+            0.042022
+          ]
+        }
+      }
+    },
+    {
+      "product_id": "48",
+      "product_name": "农心碗面",
+      "shelf_face": 2,
+      "side_half": "right",
+      "layer_from_bottom": 4,
+      "prepare_node": "p_48",
+      "grasp_node": "g_48",
+      "old_face_fraction": 0.708333334,
+      "within_side_fraction": 0.416666668,
+      "new_face_fraction": 0.722252075,
+      "tangent_delta_m": 0.021875,
+      "translation_m": [
+        0.021868,
+        -0.00057
+      ],
+      "nodes": {
+        "p_48": {
+          "before": [
+            1.837097,
+            -0.160592
+          ],
+          "after": [
+            1.858965,
+            -0.161162
+          ]
+        },
+        "g_48": {
+          "before": [
+            1.842311,
+            0.03934
+          ],
+          "after": [
+            1.864179,
+            0.03877
+          ]
+        }
+      }
+    },
+    {
+      "product_id": "49",
+      "product_name": "健食力低脂香肠",
+      "shelf_face": 2,
+      "side_half": "right",
+      "layer_from_bottom": 4,
+      "prepare_node": "p_49",
+      "grasp_node": "g_49",
+      "old_face_fraction": 0.875,
+      "within_side_fraction": 0.75,
+      "new_face_fraction": 0.880965175,
+      "tangent_delta_m": 0.009375,
+      "translation_m": [
+        0.009372,
+        -0.000244
+      ],
+      "nodes": {
+        "p_49": {
+          "before": [
+            2.098944,
+            -0.167421
+          ],
+          "after": [
+            2.108316,
+            -0.167665
+          ]
+        },
+        "g_49": {
+          "before": [
+            2.10416,
+            0.032511
+          ],
+          "after": [
+            2.113532,
+            0.032267
+          ]
+        }
+      }
+    },
+    {
+      "product_id": "50",
+      "product_name": "妙洁海绵百洁布",
+      "shelf_face": 2,
+      "side_half": "left",
+      "layer_from_bottom": 3,
+      "prepare_node": "p_50",
+      "grasp_node": "g_50",
+      "old_face_fraction": 0.125,
+      "within_side_fraction": 0.25,
+      "new_face_fraction": 0.119034825,
+      "tangent_delta_m": -0.009375,
+      "translation_m": [
+        -0.009372,
+        0.000244
+      ],
+      "nodes": {
+        "p_50": {
+          "before": [
+            0.920629,
+            -0.136689
+          ],
+          "after": [
+            0.911257,
+            -0.136445
+          ]
+        },
+        "g_50": {
+          "before": [
+            0.925843,
+            0.063243
+          ],
+          "after": [
+            0.916471,
+            0.063487
+          ]
+        }
+      }
+    },
+    {
+      "product_id": "51",
+      "product_name": "康师傅香辣牛肉面",
+      "shelf_face": 2,
+      "side_half": "right",
+      "layer_from_bottom": 3,
+      "prepare_node": "p_51",
+      "grasp_node": "g_51",
+      "old_face_fraction": 0.5625,
+      "within_side_fraction": 0.125,
+      "new_face_fraction": 0.583378111,
+      "tangent_delta_m": 0.032812,
+      "translation_m": [
+        0.032801,
+        -0.000855
+      ],
+      "nodes": {
+        "p_51": {
+          "before": [
+            1.60798,
+            -0.154616
+          ],
+          "after": [
+            1.640781,
+            -0.155471
+          ]
+        },
+        "g_51": {
+          "before": [
+            1.613194,
+            0.045316
+          ],
+          "after": [
+            1.645995,
+            0.044461
+          ]
+        }
+      }
+    },
+    {
+      "product_id": "52",
+      "product_name": "康师傅鲜虾鱼板面",
+      "shelf_face": 2,
+      "side_half": "right",
+      "layer_from_bottom": 3,
+      "prepare_node": "p_52",
+      "grasp_node": "g_52",
+      "old_face_fraction": 0.6875,
+      "within_side_fraction": 0.375,
+      "new_face_fraction": 0.702412937,
+      "tangent_delta_m": 0.023438,
+      "translation_m": [
+        0.02343,
+        -0.000611
+      ],
+      "nodes": {
+        "p_52": {
+          "before": [
+            1.804366,
+            -0.159738
+          ],
+          "after": [
+            1.827796,
+            -0.160349
+          ]
+        },
+        "g_52": {
+          "before": [
+            1.80958,
+            0.040194
+          ],
+          "after": [
+            1.83301,
+            0.039583
+          ]
+        }
+      }
+    },
+    {
+      "product_id": "53",
+      "product_name": "康师傅老坛酸菜牛肉面",
+      "shelf_face": 2,
+      "side_half": "right",
+      "layer_from_bottom": 3,
+      "prepare_node": "p_53",
+      "grasp_node": "g_53",
+      "old_face_fraction": 0.812500001,
+      "within_side_fraction": 0.625000002,
+      "new_face_fraction": 0.821447763,
+      "tangent_delta_m": 0.014062,
+      "translation_m": [
+        0.014058,
+        -0.000367
+      ],
+      "nodes": {
+        "p_53": {
+          "before": [
+            2.000752,
+            -0.16486
+          ],
+          "after": [
+            2.01481,
+            -0.165227
+          ]
+        },
+        "g_53": {
+          "before": [
+            2.005966,
+            0.035072
+          ],
+          "after": [
+            2.020024,
+            0.034705
+          ]
+        }
+      }
+    },
+    {
+      "product_id": "54",
+      "product_name": "好人家火锅底料",
+      "shelf_face": 2,
+      "side_half": "right",
+      "layer_from_bottom": 3,
+      "prepare_node": "p_54",
+      "grasp_node": "g_54",
+      "old_face_fraction": 0.9375,
+      "within_side_fraction": 0.875,
+      "new_face_fraction": 0.940482587,
+      "tangent_delta_m": 0.004687,
+      "translation_m": [
+        0.004686,
+        -0.000122
+      ],
+      "nodes": {
+        "p_54": {
+          "before": [
+            2.197137,
+            -0.169982
+          ],
+          "after": [
+            2.201823,
+            -0.170104
+          ]
+        },
+        "g_54": {
+          "before": [
+            2.202353,
+            0.02995
+          ],
+          "after": [
+            2.207039,
+            0.029828
+          ]
+        }
+      }
+    },
+    {
+      "product_id": "55",
+      "product_name": "纯棉酒店大毛巾",
+      "shelf_face": 2,
+      "side_half": "left",
+      "layer_from_bottom": 2,
+      "prepare_node": "p_55",
+      "grasp_node": "g_55",
+      "old_face_fraction": 0.125,
+      "within_side_fraction": 0.25,
+      "new_face_fraction": 0.119034825,
+      "tangent_delta_m": -0.009375,
+      "translation_m": [
+        -0.009372,
+        0.000244
+      ],
+      "nodes": {
+        "p_55": {
+          "before": [
+            0.920629,
+            -0.136689
+          ],
+          "after": [
+            0.911257,
+            -0.136445
+          ]
+        },
+        "g_55": {
+          "before": [
+            0.925843,
+            0.063243
+          ],
+          "after": [
+            0.916471,
+            0.063487
+          ]
+        }
+      }
+    },
+    {
+      "product_id": "56",
+      "product_name": "京东京造毛巾",
+      "shelf_face": 2,
+      "side_half": "left",
+      "layer_from_bottom": 2,
+      "prepare_node": "p_56",
+      "grasp_node": "g_56",
+      "old_face_fraction": 0.375,
+      "within_side_fraction": 0.75,
+      "new_face_fraction": 0.357104476,
+      "tangent_delta_m": -0.028125,
+      "translation_m": [
+        -0.028115,
+        0.000733
+      ],
+      "nodes": {
+        "p_56": {
+          "before": [
+            1.313401,
+            -0.146933
+          ],
+          "after": [
+            1.285286,
+            -0.1462
+          ]
+        },
+        "g_56": {
+          "before": [
+            1.318615,
+            0.052999
+          ],
+          "after": [
+            1.2905,
+            0.053732
+          ]
+        }
+      }
+    },
+    {
+      "product_id": "57",
+      "product_name": "三色藜麦",
+      "shelf_face": 2,
+      "side_half": "right",
+      "layer_from_bottom": 2,
+      "prepare_node": "p_57",
+      "grasp_node": "g_57",
+      "old_face_fraction": 0.583333334,
+      "within_side_fraction": 0.166666668,
+      "new_face_fraction": 0.60321725,
+      "tangent_delta_m": 0.03125,
+      "translation_m": [
+        0.031239,
+        -0.000815
+      ],
+      "nodes": {
+        "p_57": {
+          "before": [
+            1.640711,
+            -0.15547
+          ],
+          "after": [
+            1.67195,
+            -0.156285
+          ]
+        },
+        "g_57": {
+          "before": [
+            1.645925,
+            0.044462
+          ],
+          "after": [
+            1.677164,
+            0.043647
+          ]
+        }
+      }
+    },
+    {
+      "product_id": "58",
+      "product_name": "慢碳十色糙米",
+      "shelf_face": 2,
+      "side_half": "right",
+      "layer_from_bottom": 2,
+      "prepare_node": "p_58",
+      "grasp_node": "g_58",
+      "old_face_fraction": 0.708333334,
+      "within_side_fraction": 0.416666668,
+      "new_face_fraction": 0.722252075,
+      "tangent_delta_m": 0.021875,
+      "translation_m": [
+        0.021868,
+        -0.00057
+      ],
+      "nodes": {
+        "p_58": {
+          "before": [
+            1.837097,
+            -0.160592
+          ],
+          "after": [
+            1.858965,
+            -0.161162
+          ]
+        },
+        "g_58": {
+          "before": [
+            1.842311,
+            0.03934
+          ],
+          "after": [
+            1.864179,
+            0.03877
+          ]
+        }
+      }
+    },
+    {
+      "product_id": "59",
+      "product_name": "高纤七色糙米",
+      "shelf_face": 2,
+      "side_half": "right",
+      "layer_from_bottom": 2,
+      "prepare_node": "p_59",
+      "grasp_node": "g_59",
+      "old_face_fraction": 0.791666667,
+      "within_side_fraction": 0.583333334,
+      "new_face_fraction": 0.801608625,
+      "tangent_delta_m": 0.015625,
+      "translation_m": [
+        0.01562,
+        -0.000407
+      ],
+      "nodes": {
+        "p_59": {
+          "before": [
+            1.968021,
+            -0.164007
+          ],
+          "after": [
+            1.983641,
+            -0.164414
+          ]
+        },
+        "g_59": {
+          "before": [
+            1.973235,
+            0.035925
+          ],
+          "after": [
+            1.988855,
+            0.035518
+          ]
+        }
+      }
+    },
+    {
+      "product_id": "60",
+      "product_name": "山西黄小米",
+      "shelf_face": 2,
+      "side_half": "right",
+      "layer_from_bottom": 2,
+      "prepare_node": "p_60",
+      "grasp_node": "g_60",
+      "old_face_fraction": 0.916666667,
+      "within_side_fraction": 0.833333334,
+      "new_face_fraction": 0.92064345,
+      "tangent_delta_m": 0.00625,
+      "translation_m": [
+        0.006248,
+        -0.000163
+      ],
+      "nodes": {
+        "p_60": {
+          "before": [
+            2.164406,
+            -0.169128
+          ],
+          "after": [
+            2.170654,
+            -0.169291
+          ]
+        },
+        "g_60": {
+          "before": [
+            2.169622,
+            0.030804
+          ],
+          "after": [
+            2.17587,
+            0.030641
+          ]
+        }
+      }
+    },
+    {
+      "product_id": "61",
+      "product_name": "界面医疗医用外科口罩",
+      "shelf_face": 2,
+      "side_half": "left",
+      "layer_from_bottom": 1,
+      "prepare_node": "p_61",
+      "grasp_node": "g_61",
+      "old_face_fraction": 0.25,
+      "within_side_fraction": 0.5,
+      "new_face_fraction": 0.238069651,
+      "tangent_delta_m": -0.01875,
+      "translation_m": [
+        -0.018744,
+        0.000489
+      ],
+      "nodes": {
+        "p_61": {
+          "before": [
+            1.113104,
+            -0.29176
+          ],
+          "after": [
+            1.09436,
+            -0.291271
+          ]
+        },
+        "g_61": {
+          "before": [
+            1.118318,
+            -0.091828
+          ],
+          "after": [
+            1.099574,
+            -0.091339
+          ]
+        }
+      }
+    },
+    {
+      "product_id": "62",
+      "product_name": "中盐精制盐",
+      "shelf_face": 2,
+      "side_half": "right",
+      "layer_from_bottom": 1,
+      "prepare_node": "p_62",
+      "grasp_node": "g_62",
+      "old_face_fraction": 0.5625,
+      "within_side_fraction": 0.125,
+      "new_face_fraction": 0.583378111,
+      "tangent_delta_m": 0.032812,
+      "translation_m": [
+        0.032801,
+        -0.000855
+      ],
+      "nodes": {
+        "p_62": {
+          "before": [
+            1.604069,
+            -0.304565
+          ],
+          "after": [
+            1.63687,
+            -0.30542
+          ]
+        },
+        "g_62": {
+          "before": [
+            1.609283,
+            -0.104633
+          ],
+          "after": [
+            1.642084,
+            -0.105488
+          ]
+        }
+      }
+    },
+    {
+      "product_id": "63",
+      "product_name": "小苏打",
+      "shelf_face": 2,
+      "side_half": "right",
+      "layer_from_bottom": 1,
+      "prepare_node": "p_63",
+      "grasp_node": "g_63",
+      "old_face_fraction": 0.6875,
+      "within_side_fraction": 0.375,
+      "new_face_fraction": 0.702412937,
+      "tangent_delta_m": 0.023438,
+      "translation_m": [
+        0.02343,
+        -0.000611
+      ],
+      "nodes": {
+        "p_63": {
+          "before": [
+            1.800455,
+            -0.309687
+          ],
+          "after": [
+            1.823885,
+            -0.310298
+          ]
+        },
+        "g_63": {
+          "before": [
+            1.805669,
+            -0.109755
+          ],
+          "after": [
+            1.829099,
+            -0.110366
+          ]
+        }
+      }
+    },
+    {
+      "product_id": "64",
+      "product_name": "镇江香醋",
+      "shelf_face": 2,
+      "side_half": "right",
+      "layer_from_bottom": 1,
+      "prepare_node": "p_64",
+      "grasp_node": "g_64",
+      "old_face_fraction": 0.791666667,
+      "within_side_fraction": 0.583333334,
+      "new_face_fraction": 0.801608625,
+      "tangent_delta_m": 0.015625,
+      "translation_m": [
+        0.01562,
+        -0.000407
+      ],
+      "nodes": {
+        "p_64": {
+          "before": [
+            1.96411,
+            -0.313956
+          ],
+          "after": [
+            1.97973,
+            -0.314363
+          ]
+        },
+        "g_64": {
+          "before": [
+            1.969324,
+            -0.114024
+          ],
+          "after": [
+            1.984944,
+            -0.114431
+          ]
+        }
+      }
+    },
+    {
+      "product_id": "65",
+      "product_name": "蒸鱼豉油",
+      "shelf_face": 2,
+      "side_half": "right",
+      "layer_from_bottom": 1,
+      "prepare_node": "p_65",
+      "grasp_node": "g_65",
+      "old_face_fraction": 0.875000001,
+      "within_side_fraction": 0.750000002,
+      "new_face_fraction": 0.880965176,
+      "tangent_delta_m": 0.009375,
+      "translation_m": [
+        0.009372,
+        -0.000244
+      ],
+      "nodes": {
+        "p_65": {
+          "before": [
+            2.095032,
+            -0.31737
+          ],
+          "after": [
+            2.104404,
+            -0.317614
+          ]
+        },
+        "g_65": {
+          "before": [
+            2.100248,
+            -0.117438
+          ],
+          "after": [
+            2.10962,
+            -0.117682
+          ]
+        }
+      }
+    },
+    {
+      "product_id": "66",
+      "product_name": "薄盐生抽",
+      "shelf_face": 2,
+      "side_half": "right",
+      "layer_from_bottom": 1,
+      "prepare_node": "p_66",
+      "grasp_node": "g_66",
+      "old_face_fraction": 0.958333334,
+      "within_side_fraction": 0.916666668,
+      "new_face_fraction": 0.960321726,
+      "tangent_delta_m": 0.003125,
+      "translation_m": [
+        0.003124,
+        -8.1e-05
+      ],
+      "nodes": {
+        "p_66": {
+          "before": [
+            2.225956,
+            -0.320785
+          ],
+          "after": [
+            2.22908,
+            -0.320866
+          ]
+        },
+        "g_66": {
+          "before": [
+            2.231172,
+            -0.120853
+          ],
+          "after": [
+            2.234296,
+            -0.120934
+          ]
+        }
+      }
+    },
+    {
+      "product_id": "67",
+      "product_name": "可口可乐罐装",
+      "shelf_face": 3,
+      "side_half": "left",
+      "layer_from_bottom": 5,
+      "prepare_node": "p_67",
+      "grasp_node": "g_67",
+      "old_face_fraction": 0.125,
+      "within_side_fraction": 0.25,
+      "new_face_fraction": 0.119212003,
+      "tangent_delta_m": 0.009375,
+      "translation_m": [
+        0.009372,
+        -0.000244
+      ],
+      "nodes": {
+        "p_67": {
+          "before": [
+            2.139639,
+            0.231653
+          ],
+          "after": [
+            2.149011,
+            0.231409
+          ]
+        },
+        "g_67": {
+          "before": [
+            2.137032,
+            0.131687
+          ],
+          "after": [
+            2.146404,
+            0.131443
+          ]
+        }
+      }
+    },
+    {
+      "product_id": "68",
+      "product_name": "雪碧罐装",
+      "shelf_face": 3,
+      "side_half": "left",
+      "layer_from_bottom": 5,
+      "prepare_node": "p_68",
+      "grasp_node": "g_68",
+      "old_face_fraction": 0.333333334,
+      "within_side_fraction": 0.666666668,
+      "new_face_fraction": 0.317898676,
+      "tangent_delta_m": 0.025,
+      "translation_m": [
+        0.024992,
+        -0.000652
+      ],
+      "nodes": {
+        "p_68": {
+          "before": [
+            1.80231,
+            0.240451
+          ],
+          "after": [
+            1.827302,
+            0.239799
+          ]
+        },
+        "g_68": {
+          "before": [
+            1.799703,
+            0.140485
+          ],
+          "after": [
+            1.824695,
+            0.139833
+          ]
+        }
+      }
+    },
+    {
+      "product_id": "69",
+      "product_name": "芬达罐装",
+      "shelf_face": 3,
+      "side_half": "left",
+      "layer_from_bottom": 5,
+      "prepare_node": "p_69",
+      "grasp_node": "g_69",
+      "old_face_fraction": 0.458333334,
+      "within_side_fraction": 0.916666668,
+      "new_face_fraction": 0.437110679,
+      "tangent_delta_m": 0.034375,
+      "translation_m": [
+        0.034363,
+        -0.000896
+      ],
+      "nodes": {
+        "p_69": {
+          "before": [
+            1.599912,
+            0.24573
+          ],
+          "after": [
+            1.634275,
+            0.244834
+          ]
+        },
+        "g_69": {
+          "before": [
+            1.597305,
+            0.145764
+          ],
+          "after": [
+            1.631668,
+            0.144868
+          ]
+        }
+      }
+    },
+    {
+      "product_id": "70",
+      "product_name": "百事可乐瓶装",
+      "shelf_face": 3,
+      "side_half": "right",
+      "layer_from_bottom": 5,
+      "prepare_node": "p_70",
+      "grasp_node": "g_70",
+      "old_face_fraction": 0.583333334,
+      "within_side_fraction": 0.166666668,
+      "new_face_fraction": 0.602626657,
+      "tangent_delta_m": -0.03125,
+      "translation_m": [
+        -0.031239,
+        0.000815
+      ],
+      "nodes": {
+        "p_70": {
+          "before": [
+            1.397515,
+            0.251009
+          ],
+          "after": [
+            1.366276,
+            0.251824
+          ]
+        },
+        "g_70": {
+          "before": [
+            1.394908,
+            0.151043
+          ],
+          "after": [
+            1.363669,
+            0.151858
+          ]
+        }
+      }
+    },
+    {
+      "product_id": "71",
+      "product_name": "7喜瓶装",
+      "shelf_face": 3,
+      "side_half": "right",
+      "layer_from_bottom": 5,
+      "prepare_node": "p_71",
+      "grasp_node": "g_71",
+      "old_face_fraction": 0.750000001,
+      "within_side_fraction": 0.500000002,
+      "new_face_fraction": 0.761575995,
+      "tangent_delta_m": -0.01875,
+      "translation_m": [
+        -0.018744,
+        0.000489
+      ],
+      "nodes": {
+        "p_71": {
+          "before": [
+            1.127651,
+            0.258047
+          ],
+          "after": [
+            1.108907,
+            0.258536
+          ]
+        },
+        "g_71": {
+          "before": [
+            1.125044,
+            0.158081
+          ],
+          "after": [
+            1.1063,
+            0.15857
+          ]
+        }
+      }
+    },
+    {
+      "product_id": "72",
+      "product_name": "水溶C100瓶装",
+      "shelf_face": 3,
+      "side_half": "right",
+      "layer_from_bottom": 5,
+      "prepare_node": "p_72",
+      "grasp_node": "g_72",
+      "old_face_fraction": 0.916666667,
+      "within_side_fraction": 0.833333334,
+      "new_face_fraction": 0.920525332,
+      "tangent_delta_m": -0.00625,
+      "translation_m": [
+        -0.006248,
+        0.000163
+      ],
+      "nodes": {
+        "p_72": {
+          "before": [
+            0.857788,
+            0.265086
+          ],
+          "after": [
+            0.85154,
+            0.265249
+          ]
+        },
+        "g_72": {
+          "before": [
+            0.855181,
+            0.16512
+          ],
+          "after": [
+            0.848933,
+            0.165283
+          ]
+        }
+      }
+    },
+    {
+      "product_id": "73",
+      "product_name": "小青柠汁饮料",
+      "shelf_face": 3,
+      "side_half": "left",
+      "layer_from_bottom": 4,
+      "prepare_node": "p_73",
+      "grasp_node": "g_73",
+      "old_face_fraction": 0.125,
+      "within_side_fraction": 0.25,
+      "new_face_fraction": 0.119212003,
+      "tangent_delta_m": 0.009375,
+      "translation_m": [
+        0.009372,
+        -0.000244
+      ],
+      "nodes": {
+        "p_73": {
+          "before": [
+            2.137032,
+            0.131687
+          ],
+          "after": [
+            2.146404,
+            0.131443
+          ]
+        },
+        "g_73": {
+          "before": [
+            2.134425,
+            0.031721
+          ],
+          "after": [
+            2.143797,
+            0.031477
+          ]
+        }
+      }
+    },
+    {
+      "product_id": "74",
+      "product_name": "美年达瓶装",
+      "shelf_face": 3,
+      "side_half": "left",
+      "layer_from_bottom": 4,
+      "prepare_node": "p_74",
+      "grasp_node": "g_74",
+      "old_face_fraction": 0.333333334,
+      "within_side_fraction": 0.666666668,
+      "new_face_fraction": 0.317898676,
+      "tangent_delta_m": 0.025,
+      "translation_m": [
+        0.024992,
+        -0.000652
+      ],
+      "nodes": {
+        "p_74": {
+          "before": [
+            1.799703,
+            0.140485
+          ],
+          "after": [
+            1.824695,
+            0.139833
+          ]
+        },
+        "g_74": {
+          "before": [
+            1.797096,
+            0.040519
+          ],
+          "after": [
+            1.822088,
+            0.039867
+          ]
+        }
+      }
+    },
+    {
+      "product_id": "75",
+      "product_name": "名仁苏打水饮料",
+      "shelf_face": 3,
+      "side_half": "left",
+      "layer_from_bottom": 4,
+      "prepare_node": "p_75",
+      "grasp_node": "g_75",
+      "old_face_fraction": 0.458333334,
+      "within_side_fraction": 0.916666668,
+      "new_face_fraction": 0.437110679,
+      "tangent_delta_m": 0.034375,
+      "translation_m": [
+        0.034363,
+        -0.000896
+      ],
+      "nodes": {
+        "p_75": {
+          "before": [
+            1.597305,
+            0.145764
+          ],
+          "after": [
+            1.631668,
+            0.144868
+          ]
+        },
+        "g_75": {
+          "before": [
+            1.594698,
+            0.045798
+          ],
+          "after": [
+            1.629061,
+            0.044902
+          ]
+        }
+      }
+    },
+    {
+      "product_id": "75",
+      "product_name": "名仁苏打水饮料",
+      "shelf_face": 3,
+      "side_half": "right",
+      "layer_from_bottom": 4,
+      "prepare_node": "p_75_4",
+      "grasp_node": "g_75_4",
+      "old_face_fraction": 0.583333334,
+      "within_side_fraction": 0.166666668,
+      "new_face_fraction": 0.602626657,
+      "tangent_delta_m": -0.03125,
+      "translation_m": [
+        -0.031239,
+        0.000815
+      ],
+      "nodes": {
+        "p_75_4": {
+          "before": [
+            1.394908,
+            0.151043
+          ],
+          "after": [
+            1.363669,
+            0.151858
+          ]
+        },
+        "g_75_4": {
+          "before": [
+            1.392301,
+            0.051077
+          ],
+          "after": [
+            1.361062,
+            0.051892
+          ]
+        }
+      }
+    },
+    {
+      "product_id": "76",
+      "product_name": "东方树叶茉莉花茶",
+      "shelf_face": 3,
+      "side_half": "right",
+      "layer_from_bottom": 4,
+      "prepare_node": "p_76",
+      "grasp_node": "g_76",
+      "old_face_fraction": 0.750000001,
+      "within_side_fraction": 0.500000002,
+      "new_face_fraction": 0.761575995,
+      "tangent_delta_m": -0.01875,
+      "translation_m": [
+        -0.018744,
+        0.000489
+      ],
+      "nodes": {
+        "p_76": {
+          "before": [
+            1.125044,
+            0.158081
+          ],
+          "after": [
+            1.1063,
+            0.15857
+          ]
+        },
+        "g_76": {
+          "before": [
+            1.122437,
+            0.058115
+          ],
+          "after": [
+            1.103693,
+            0.058604
+          ]
+        }
+      }
+    },
+    {
+      "product_id": "77",
+      "product_name": "绿豆冰沙",
+      "shelf_face": 3,
+      "side_half": "right",
+      "layer_from_bottom": 4,
+      "prepare_node": "p_77",
+      "grasp_node": "g_77",
+      "old_face_fraction": 0.916666667,
+      "within_side_fraction": 0.833333334,
+      "new_face_fraction": 0.920525332,
+      "tangent_delta_m": -0.00625,
+      "translation_m": [
+        -0.006248,
+        0.000163
+      ],
+      "nodes": {
+        "p_77": {
+          "before": [
+            0.855181,
+            0.16512
+          ],
+          "after": [
+            0.848933,
+            0.165283
+          ]
+        },
+        "g_77": {
+          "before": [
+            0.852574,
+            0.065154
+          ],
+          "after": [
+            0.846326,
+            0.065317
+          ]
+        }
+      }
+    },
+    {
+      "product_id": "78",
+      "product_name": "外星人电解质水椰子口味",
+      "shelf_face": 3,
+      "side_half": "left",
+      "layer_from_bottom": 3,
+      "prepare_node": "p_78",
+      "grasp_node": "g_78",
+      "old_face_fraction": 0.05,
+      "within_side_fraction": 0.1,
+      "new_face_fraction": 0.047684801,
+      "tangent_delta_m": 0.00375,
+      "translation_m": [
+        0.003749,
+        -9.8e-05
+      ],
+      "nodes": {
+        "p_78": {
+          "before": [
+            2.258471,
+            0.12852
+          ],
+          "after": [
+            2.26222,
+            0.128422
+          ]
+        },
+        "g_78": {
+          "before": [
+            2.255864,
+            0.028554
+          ],
+          "after": [
+            2.259613,
+            0.028456
+          ]
+        }
+      }
+    },
+    {
+      "product_id": "79",
+      "product_name": "外星人电解质水青柠口味",
+      "shelf_face": 3,
+      "side_half": "left",
+      "layer_from_bottom": 3,
+      "prepare_node": "p_79",
+      "grasp_node": "g_79",
+      "old_face_fraction": 0.15,
+      "within_side_fraction": 0.3,
+      "new_face_fraction": 0.143054404,
+      "tangent_delta_m": 0.01125,
+      "translation_m": [
+        0.011246,
+        -0.000293
+      ],
+      "nodes": {
+        "p_79": {
+          "before": [
+            2.096553,
+            0.132743
+          ],
+          "after": [
+            2.107799,
+            0.13245
+          ]
+        },
+        "g_79": {
+          "before": [
+            2.093946,
+            0.032777
+          ],
+          "after": [
+            2.105192,
+            0.032484
+          ]
+        }
+      }
+    },
+    {
+      "product_id": "79",
+      "product_name": "外星人电解质水青柠口味",
+      "shelf_face": 3,
+      "side_half": "left",
+      "layer_from_bottom": 2,
+      "prepare_node": "p_79_2",
+      "grasp_node": "g_79_2",
+      "old_face_fraction": 0.458333334,
+      "within_side_fraction": 0.916666668,
+      "new_face_fraction": 0.437110679,
+      "tangent_delta_m": 0.034375,
+      "translation_m": [
+        0.034363,
+        -0.000896
+      ],
+      "nodes": {
+        "p_79_2": {
+          "before": [
+            1.597305,
+            0.145764
+          ],
+          "after": [
+            1.631668,
+            0.144868
+          ]
+        },
+        "g_79_2": {
+          "before": [
+            1.594698,
+            0.045798
+          ],
+          "after": [
+            1.629061,
+            0.044902
+          ]
+        }
+      }
+    },
+    {
+      "product_id": "80",
+      "product_name": "外星人电解质水白桃口味0糖",
+      "shelf_face": 3,
+      "side_half": "left",
+      "layer_from_bottom": 3,
+      "prepare_node": "p_80",
+      "grasp_node": "g_80",
+      "old_face_fraction": 0.250000001,
+      "within_side_fraction": 0.500000002,
+      "new_face_fraction": 0.238424007,
+      "tangent_delta_m": 0.01875,
+      "translation_m": [
+        0.018744,
+        -0.000489
+      ],
+      "nodes": {
+        "p_80": {
+          "before": [
+            1.934635,
+            0.136966
+          ],
+          "after": [
+            1.953379,
+            0.136477
+          ]
+        },
+        "g_80": {
+          "before": [
+            1.932028,
+            0.037
+          ],
+          "after": [
+            1.950772,
+            0.036511
+          ]
+        }
+      }
+    },
+    {
+      "product_id": "80",
+      "product_name": "外星人电解质水白桃口味0糖",
+      "shelf_face": 3,
+      "side_half": "left",
+      "layer_from_bottom": 1,
+      "prepare_node": "p_80_1",
+      "grasp_node": "g_80_1",
+      "old_face_fraction": 0.416666667,
+      "within_side_fraction": 0.833333334,
+      "new_face_fraction": 0.397373344,
+      "tangent_delta_m": 0.03125,
+      "translation_m": [
+        0.031239,
+        -0.000815
+      ],
+      "nodes": {
+        "p_80_1": {
+          "before": [
+            1.668682,
+            0.293954
+          ],
+          "after": [
+            1.699921,
+            0.293139
+          ]
+        },
+        "g_80_1": {
+          "before": [
+            1.666075,
+            0.193988
+          ],
+          "after": [
+            1.697314,
+            0.193173
+          ]
+        }
+      }
+    },
+    {
+      "product_id": "81",
+      "product_name": "外星人电解质水西柚口味",
+      "shelf_face": 3,
+      "side_half": "left",
+      "layer_from_bottom": 3,
+      "prepare_node": "p_81",
+      "grasp_node": "g_81",
+      "old_face_fraction": 0.400000001,
+      "within_side_fraction": 0.800000002,
+      "new_face_fraction": 0.381478411,
+      "tangent_delta_m": 0.03,
+      "translation_m": [
+        0.02999,
+        -0.000782
+      ],
+      "nodes": {
+        "p_81": {
+          "before": [
+            1.691759,
+            0.143301
+          ],
+          "after": [
+            1.721749,
+            0.142519
+          ]
+        },
+        "g_81": {
+          "before": [
+            1.689151,
+            0.043335
+          ],
+          "after": [
+            1.719141,
+            0.042553
+          ]
+        }
+      }
+    },
+    {
+      "product_id": "82",
+      "product_name": "尖叫",
+      "shelf_face": 3,
+      "side_half": "right",
+      "layer_from_bottom": 3,
+      "prepare_node": "p_82",
+      "grasp_node": "g_82",
+      "old_face_fraction": 0.625,
+      "within_side_fraction": 0.25,
+      "new_face_fraction": 0.64236399,
+      "tangent_delta_m": -0.028125,
+      "translation_m": [
+        -0.028115,
+        0.000733
+      ],
+      "nodes": {
+        "p_82": {
+          "before": [
+            1.327442,
+            0.152803
+          ],
+          "after": [
+            1.299327,
+            0.153536
+          ]
+        },
+        "g_82": {
+          "before": [
+            1.324835,
+            0.052837
+          ],
+          "after": [
+            1.29672,
+            0.05357
+          ]
+        }
+      }
+    },
+    {
+      "product_id": "83",
+      "product_name": "百岁山矿泉水",
+      "shelf_face": 3,
+      "side_half": "right",
+      "layer_from_bottom": 3,
+      "prepare_node": "p_83",
+      "grasp_node": "g_83",
+      "old_face_fraction": 0.875,
+      "within_side_fraction": 0.75,
+      "new_face_fraction": 0.880787997,
+      "tangent_delta_m": -0.009375,
+      "translation_m": [
+        -0.009372,
+        0.000244
+      ],
+      "nodes": {
+        "p_83": {
+          "before": [
+            0.922647,
+            0.16336
+          ],
+          "after": [
+            0.913275,
+            0.163604
+          ]
+        },
+        "g_83": {
+          "before": [
+            0.92004,
+            0.063394
+          ],
+          "after": [
+            0.910668,
+            0.063638
+          ]
+        }
+      }
+    },
+    {
+      "product_id": "83",
+      "product_name": "百岁山矿泉水",
+      "shelf_face": 3,
+      "side_half": "right",
+      "layer_from_bottom": 2,
+      "prepare_node": "p_83_2",
+      "grasp_node": "g_83_2",
+      "old_face_fraction": 0.892857144,
+      "within_side_fraction": 0.785714288,
+      "new_face_fraction": 0.897818284,
+      "tangent_delta_m": -0.008036,
+      "translation_m": [
+        -0.008033,
+        0.00021
+      ],
+      "nodes": {
+        "p_83_2": {
+          "before": [
+            0.893733,
+            0.164114
+          ],
+          "after": [
+            0.8857,
+            0.164324
+          ]
+        },
+        "g_83_2": {
+          "before": [
+            0.891126,
+            0.064148
+          ],
+          "after": [
+            0.883093,
+            0.064358
+          ]
+        }
+      }
+    },
+    {
+      "product_id": "83",
+      "product_name": "百岁山矿泉水",
+      "shelf_face": 3,
+      "side_half": "right",
+      "layer_from_bottom": 1,
+      "prepare_node": "p_83_1",
+      "grasp_node": "g_83_1",
+      "old_face_fraction": 0.895833334,
+      "within_side_fraction": 0.791666668,
+      "new_face_fraction": 0.900656665,
+      "tangent_delta_m": -0.007812,
+      "translation_m": [
+        -0.00781,
+        0.000204
+      ],
+      "nodes": {
+        "p_83_1": {
+          "before": [
+            0.892825,
+            0.314189
+          ],
+          "after": [
+            0.885015,
+            0.314393
+          ]
+        },
+        "g_83_1": {
+          "before": [
+            0.890218,
+            0.214223
+          ],
+          "after": [
+            0.882408,
+            0.214427
+          ]
+        }
+      }
+    },
+    {
+      "product_id": "84",
+      "product_name": "脉动观梅止渴饮",
+      "shelf_face": 3,
+      "side_half": "left",
+      "layer_from_bottom": 2,
+      "prepare_node": "p_84",
+      "grasp_node": "g_84",
+      "old_face_fraction": 0.041666667,
+      "within_side_fraction": 0.083333334,
+      "new_face_fraction": 0.039737335,
+      "tangent_delta_m": 0.003125,
+      "translation_m": [
+        0.003124,
+        -8.1e-05
+      ],
+      "nodes": {
+        "p_84": {
+          "before": [
+            2.271964,
+            0.128168
+          ],
+          "after": [
+            2.275088,
+            0.128087
+          ]
+        },
+        "g_84": {
+          "before": [
+            2.269357,
+            0.028202
+          ],
+          "after": [
+            2.272481,
+            0.028121
+          ]
+        }
+      }
+    },
+    {
+      "product_id": "84",
+      "product_name": "脉动观梅止渴饮",
+      "shelf_face": 3,
+      "side_half": "left",
+      "layer_from_bottom": 1,
+      "prepare_node": "p_84_1",
+      "grasp_node": "g_84_1",
+      "old_face_fraction": 0.041666667,
+      "within_side_fraction": 0.083333334,
+      "new_face_fraction": 0.039737335,
+      "tangent_delta_m": 0.003125,
+      "translation_m": [
+        0.003124,
+        -8.1e-05
+      ],
+      "nodes": {
+        "p_84_1": {
+          "before": [
+            2.275875,
+            0.278117
+          ],
+          "after": [
+            2.278999,
+            0.278036
+          ]
+        },
+        "g_84_1": {
+          "before": [
+            2.273268,
+            0.178151
+          ],
+          "after": [
+            2.276392,
+            0.17807
+          ]
+        }
+      }
+    },
+    {
+      "product_id": "85",
+      "product_name": "脉动芒果口味",
+      "shelf_face": 3,
+      "side_half": "left",
+      "layer_from_bottom": 2,
+      "prepare_node": "p_85",
+      "grasp_node": "g_85",
+      "old_face_fraction": 0.125,
+      "within_side_fraction": 0.25,
+      "new_face_fraction": 0.119212003,
+      "tangent_delta_m": 0.009375,
+      "translation_m": [
+        0.009372,
+        -0.000244
+      ],
+      "nodes": {
+        "p_85": {
+          "before": [
+            2.137032,
+            0.131687
+          ],
+          "after": [
+            2.146404,
+            0.131443
+          ]
+        },
+        "g_85": {
+          "before": [
+            2.134425,
+            0.031721
+          ],
+          "after": [
+            2.143797,
+            0.031477
+          ]
+        }
+      }
+    },
+    {
+      "product_id": "85",
+      "product_name": "脉动芒果口味",
+      "shelf_face": 3,
+      "side_half": "left",
+      "layer_from_bottom": 1,
+      "prepare_node": "p_85_1",
+      "grasp_node": "g_85_1",
+      "old_face_fraction": 0.125,
+      "within_side_fraction": 0.25,
+      "new_face_fraction": 0.119212003,
+      "tangent_delta_m": 0.009375,
+      "translation_m": [
+        0.009372,
+        -0.000244
+      ],
+      "nodes": {
+        "p_85_1": {
+          "before": [
+            2.140943,
+            0.281636
+          ],
+          "after": [
+            2.150315,
+            0.281392
+          ]
+        },
+        "g_85_1": {
+          "before": [
+            2.138336,
+            0.18167
+          ],
+          "after": [
+            2.147708,
+            0.181426
+          ]
+        }
+      }
+    },
+    {
+      "product_id": "86",
+      "product_name": "脉动菠萝口味",
+      "shelf_face": 3,
+      "side_half": "left",
+      "layer_from_bottom": 2,
+      "prepare_node": "p_86",
+      "grasp_node": "g_86",
+      "old_face_fraction": 0.208333334,
+      "within_side_fraction": 0.416666668,
+      "new_face_fraction": 0.198686673,
+      "tangent_delta_m": 0.015625,
+      "translation_m": [
+        0.01562,
+        -0.000407
+      ],
+      "nodes": {
+        "p_86": {
+          "before": [
+            2.002102,
+            0.135207
+          ],
+          "after": [
+            2.017722,
+            0.1348
+          ]
+        },
+        "g_86": {
+          "before": [
+            1.999494,
+            0.035241
+          ],
+          "after": [
+            2.015114,
+            0.034834
+          ]
+        }
+      }
+    },
+    {
+      "product_id": "86",
+      "product_name": "脉动菠萝口味",
+      "shelf_face": 3,
+      "side_half": "left",
+      "layer_from_bottom": 1,
+      "prepare_node": "p_86_1",
+      "grasp_node": "g_86_1",
+      "old_face_fraction": 0.208333334,
+      "within_side_fraction": 0.416666668,
+      "new_face_fraction": 0.198686673,
+      "tangent_delta_m": 0.015625,
+      "translation_m": [
+        0.01562,
+        -0.000407
+      ],
+      "nodes": {
+        "p_86_1": {
+          "before": [
+            2.006014,
+            0.285156
+          ],
+          "after": [
+            2.021634,
+            0.284749
+          ]
+        },
+        "g_86_1": {
+          "before": [
+            2.003406,
+            0.18519
+          ],
+          "after": [
+            2.019026,
+            0.184783
+          ]
+        }
+      }
+    },
+    {
+      "product_id": "87",
+      "product_name": "脉动猫薄荷瓶",
+      "shelf_face": 3,
+      "side_half": "left",
+      "layer_from_bottom": 2,
+      "prepare_node": "p_87",
+      "grasp_node": "g_87",
+      "old_face_fraction": 0.291666667,
+      "within_side_fraction": 0.583333334,
+      "new_face_fraction": 0.278161341,
+      "tangent_delta_m": 0.021875,
+      "translation_m": [
+        0.021868,
+        -0.00057
+      ],
+      "nodes": {
+        "p_87": {
+          "before": [
+            1.867169,
+            0.138726
+          ],
+          "after": [
+            1.889037,
+            0.138156
+          ]
+        },
+        "g_87": {
+          "before": [
+            1.864562,
+            0.03876
+          ],
+          "after": [
+            1.88643,
+            0.03819
+          ]
+        }
+      }
+    },
+    {
+      "product_id": "87",
+      "product_name": "脉动猫薄荷瓶",
+      "shelf_face": 3,
+      "side_half": "left",
+      "layer_from_bottom": 1,
+      "prepare_node": "p_87_1",
+      "grasp_node": "g_87_1",
+      "old_face_fraction": 0.291666667,
+      "within_side_fraction": 0.583333334,
+      "new_face_fraction": 0.278161341,
+      "tangent_delta_m": 0.021875,
+      "translation_m": [
+        0.021868,
+        -0.00057
+      ],
+      "nodes": {
+        "p_87_1": {
+          "before": [
+            1.87108,
+            0.288675
+          ],
+          "after": [
+            1.892948,
+            0.288105
+          ]
+        },
+        "g_87_1": {
+          "before": [
+            1.868473,
+            0.188709
+          ],
+          "after": [
+            1.890341,
+            0.188139
+          ]
+        }
+      }
+    },
+    {
+      "product_id": "88",
+      "product_name": "外星人电解质水青柠口味0糖",
+      "shelf_face": 3,
+      "side_half": "left",
+      "layer_from_bottom": 2,
+      "prepare_node": "p_88",
+      "grasp_node": "g_88",
+      "old_face_fraction": 0.375000001,
+      "within_side_fraction": 0.750000002,
+      "new_face_fraction": 0.357636011,
+      "tangent_delta_m": 0.028125,
+      "translation_m": [
+        0.028115,
+        -0.000733
+      ],
+      "nodes": {
+        "p_88": {
+          "before": [
+            1.732237,
+            0.142245
+          ],
+          "after": [
+            1.760352,
+            0.141512
+          ]
+        },
+        "g_88": {
+          "before": [
+            1.72963,
+            0.042279
+          ],
+          "after": [
+            1.757745,
+            0.041546
+          ]
+        }
+      }
+    },
+    {
+      "product_id": "89",
+      "product_name": "宝矿力水特",
+      "shelf_face": 3,
+      "side_half": "right",
+      "layer_from_bottom": 2,
+      "prepare_node": "p_89",
+      "grasp_node": "g_89",
+      "old_face_fraction": 0.642857144,
+      "within_side_fraction": 0.285714288,
+      "new_face_fraction": 0.659394278,
+      "tangent_delta_m": -0.026786,
+      "translation_m": [
+        -0.026777,
+        0.000698
+      ],
+      "nodes": {
+        "p_89": {
+          "before": [
+            1.298528,
+            0.153557
+          ],
+          "after": [
+            1.271751,
+            0.154255
+          ]
+        },
+        "g_89": {
+          "before": [
+            1.295921,
+            0.053591
+          ],
+          "after": [
+            1.269144,
+            0.054289
+          ]
+        }
+      }
+    },
+    {
+      "product_id": "89",
+      "product_name": "宝矿力水特",
+      "shelf_face": 3,
+      "side_half": "right",
+      "layer_from_bottom": 1,
+      "prepare_node": "p_89_1",
+      "grasp_node": "g_89_1",
+      "old_face_fraction": 0.645833334,
+      "within_side_fraction": 0.291666668,
+      "new_face_fraction": 0.662232658,
+      "tangent_delta_m": -0.026562,
+      "translation_m": [
+        -0.026553,
+        0.000693
+      ],
+      "nodes": {
+        "p_89_1": {
+          "before": [
+            1.29762,
+            0.303631
+          ],
+          "after": [
+            1.271067,
+            0.304324
+          ]
+        },
+        "g_89_1": {
+          "before": [
+            1.295013,
+            0.203665
+          ],
+          "after": [
+            1.26846,
+            0.204358
+          ]
+        }
+      }
+    },
+    {
+      "product_id": "90",
+      "product_name": "舒肤佳香皂纯白清香型",
+      "shelf_face": 4,
+      "side_half": "left",
+      "layer_from_bottom": 5,
+      "prepare_node": "p_90",
+      "grasp_node": "g_90",
+      "old_face_fraction": 0.066666666,
+      "within_side_fraction": 0.099999999,
+      "new_face_fraction": 0.06213862,
+      "tangent_delta_m": -0.005,
+      "translation_m": [
+        -0.004998,
+        0.00013
+      ],
+      "nodes": {
+        "p_90": {
+          "before": [
+            0.746685,
+            -2.340788
+          ],
+          "after": [
+            0.741687,
+            -2.340658
+          ]
+        },
+        "g_90": {
+          "before": [
+            0.751901,
+            -2.140856
+          ],
+          "after": [
+            0.746903,
+            -2.140726
+          ]
+        }
+      }
+    },
+    {
+      "product_id": "91",
+      "product_name": "舒肤佳香皂芦荟呵护香型",
+      "shelf_face": 4,
+      "side_half": "left",
+      "layer_from_bottom": 5,
+      "prepare_node": "p_91",
+      "grasp_node": "g_91",
+      "old_face_fraction": 0.2,
+      "within_side_fraction": 0.3,
+      "new_face_fraction": 0.186415861,
+      "tangent_delta_m": -0.015,
+      "translation_m": [
+        -0.014995,
+        0.000391
+      ],
+      "nodes": {
+        "p_91": {
+          "before": [
+            0.893866,
+            -2.344627
+          ],
+          "after": [
+            0.878871,
+            -2.344236
+          ]
+        },
+        "g_91": {
+          "before": [
+            0.89908,
+            -2.144695
+          ],
+          "after": [
+            0.884085,
+            -2.144304
+          ]
+        }
+      }
+    },
+    {
+      "product_id": "92",
+      "product_name": "舒肤佳香皂柠檬清新香型",
+      "shelf_face": 4,
+      "side_half": "left",
+      "layer_from_bottom": 5,
+      "prepare_node": "p_92",
+      "grasp_node": "g_92",
+      "old_face_fraction": 0.333333334,
+      "within_side_fraction": 0.500000001,
+      "new_face_fraction": 0.310693103,
+      "tangent_delta_m": -0.025,
+      "translation_m": [
+        -0.024992,
+        0.000652
+      ],
+      "nodes": {
+        "p_92": {
+          "before": [
+            1.041046,
+            -2.348466
+          ],
+          "after": [
+            1.016054,
+            -2.347814
+          ]
+        },
+        "g_92": {
+          "before": [
+            1.046262,
+            -2.148534
+          ],
+          "after": [
+            1.02127,
+            -2.147882
+          ]
+        }
+      }
+    },
+    {
+      "product_id": "93",
+      "product_name": "汰渍肥皂",
+      "shelf_face": 4,
+      "side_half": "left",
+      "layer_from_bottom": 5,
+      "prepare_node": "p_93",
+      "grasp_node": "g_93",
+      "old_face_fraction": 0.533333334,
+      "within_side_fraction": 0.800000001,
+      "new_face_fraction": 0.497108964,
+      "tangent_delta_m": -0.04,
+      "translation_m": [
+        -0.039986,
+        0.001043
+      ],
+      "nodes": {
+        "p_93": {
+          "before": [
+            1.261817,
+            -2.354224
+          ],
+          "after": [
+            1.221831,
+            -2.353181
+          ]
+        },
+        "g_93": {
+          "before": [
+            1.267031,
+            -2.154292
+          ],
+          "after": [
+            1.227045,
+            -2.153249
+          ]
+        }
+      }
+    },
+    {
+      "product_id": "94",
+      "product_name": "杯子",
+      "shelf_face": 4,
+      "side_half": "right",
+      "layer_from_bottom": 5,
+      "prepare_node": "p_94",
+      "grasp_node": "g_94",
+      "old_face_fraction": 0.833333333,
+      "within_side_fraction": 0.499999999,
+      "new_face_fraction": 0.844653449,
+      "tangent_delta_m": 0.0125,
+      "translation_m": [
+        0.012496,
+        -0.000326
+      ],
+      "nodes": {
+        "p_94": {
+          "before": [
+            1.592973,
+            -2.362861
+          ],
+          "after": [
+            1.605469,
+            -2.363187
+          ]
+        },
+        "g_94": {
+          "before": [
+            1.598187,
+            -2.162929
+          ],
+          "after": [
+            1.610683,
+            -2.163255
+          ]
+        }
+      }
+    },
+    {
+      "product_id": "94",
+      "product_name": "杯子",
+      "shelf_face": 4,
+      "side_half": "right",
+      "layer_from_bottom": 4,
+      "prepare_node": "p_94_4",
+      "grasp_node": "g_94_4",
+      "old_face_fraction": 0.833333333,
+      "within_side_fraction": 0.499999999,
+      "new_face_fraction": 0.844653449,
+      "tangent_delta_m": 0.0125,
+      "translation_m": [
+        0.012496,
+        -0.000326
+      ],
+      "nodes": {
+        "p_94_4": {
+          "before": [
+            1.59558,
+            -2.262895
+          ],
+          "after": [
+            1.608076,
+            -2.263221
+          ]
+        },
+        "g_94_4": {
+          "before": [
+            1.600794,
+            -2.062963
+          ],
+          "after": [
+            1.61329,
+            -2.063289
+          ]
+        }
+      }
+    },
+    {
+      "product_id": "95",
+      "product_name": "舒克牙膏竹炭薄荷",
+      "shelf_face": 4,
+      "side_half": "left",
+      "layer_from_bottom": 4,
+      "prepare_node": "p_95",
+      "grasp_node": "g_95",
+      "old_face_fraction": 0.055555555,
+      "within_side_fraction": 0.083333332,
+      "new_face_fraction": 0.051782183,
+      "tangent_delta_m": -0.004167,
+      "translation_m": [
+        -0.004165,
+        0.000109
+      ],
+      "nodes": {
+        "p_95": {
+          "before": [
+            0.737027,
+            -2.240502
+          ],
+          "after": [
+            0.732862,
+            -2.240393
+          ]
+        },
+        "g_95": {
+          "before": [
+            0.742243,
+            -2.04057
+          ],
+          "after": [
+            0.738078,
+            -2.040461
+          ]
+        }
+      }
+    },
+    {
+      "product_id": "96",
+      "product_name": "舒克牙膏柠檬百香果",
+      "shelf_face": 4,
+      "side_half": "left",
+      "layer_from_bottom": 4,
+      "prepare_node": "p_96",
+      "grasp_node": "g_96",
+      "old_face_fraction": 0.166666667,
+      "within_side_fraction": 0.25,
+      "new_face_fraction": 0.155346551,
+      "tangent_delta_m": -0.0125,
+      "translation_m": [
+        -0.012496,
+        0.000326
+      ],
+      "nodes": {
+        "p_96": {
+          "before": [
+            0.859678,
+            -2.243701
+          ],
+          "after": [
+            0.847182,
+            -2.243375
+          ]
+        },
+        "g_96": {
+          "before": [
+            0.864892,
+            -2.043769
+          ],
+          "after": [
+            0.852396,
+            -2.043443
+          ]
+        }
+      }
+    },
+    {
+      "product_id": "97",
+      "product_name": "舒克牙膏海盐薄荷",
+      "shelf_face": 4,
+      "side_half": "left",
+      "layer_from_bottom": 4,
+      "prepare_node": "p_97",
+      "grasp_node": "g_97",
+      "old_face_fraction": 0.277777779,
+      "within_side_fraction": 0.416666669,
+      "new_face_fraction": 0.25891092,
+      "tangent_delta_m": -0.020833,
+      "translation_m": [
+        -0.020826,
+        0.000543
+      ],
+      "nodes": {
+        "p_97": {
+          "before": [
+            0.982328,
+            -2.2469
+          ],
+          "after": [
+            0.961502,
+            -2.246357
+          ]
+        },
+        "g_97": {
+          "before": [
+            0.987542,
+            -2.046968
+          ],
+          "after": [
+            0.966716,
+            -2.046425
+          ]
+        }
+      }
+    },
+    {
+      "product_id": "98",
+      "product_name": "冷酸灵云感觉牙刷",
+      "shelf_face": 4,
+      "side_half": "left",
+      "layer_from_bottom": 4,
+      "prepare_node": "p_98",
+      "grasp_node": "g_98",
+      "old_face_fraction": 0.500000001,
+      "within_side_fraction": 0.750000001,
+      "new_face_fraction": 0.466039654,
+      "tangent_delta_m": -0.0375,
+      "translation_m": [
+        -0.037487,
+        0.000978
+      ],
+      "nodes": {
+        "p_98": {
+          "before": [
+            1.227629,
+            -2.253298
+          ],
+          "after": [
+            1.190142,
+            -2.25232
+          ]
+        },
+        "g_98": {
+          "before": [
+            1.232843,
+            -2.053366
+          ],
+          "after": [
+            1.195356,
+            -2.052388
+          ]
+        }
+      }
+    },
+    {
+      "product_id": "99",
+      "product_name": "Dove沐浴泡泡樱花甜香",
+      "shelf_face": 4,
+      "side_half": "left",
+      "layer_from_bottom": 3,
+      "prepare_node": "p_99",
+      "grasp_node": "g_99",
+      "old_face_fraction": 0.055555555,
+      "within_side_fraction": 0.083333332,
+      "new_face_fraction": 0.051782183,
+      "tangent_delta_m": -0.004167,
+      "translation_m": [
+        -0.004165,
+        0.000109
+      ],
+      "nodes": {
+        "p_99": {
+          "before": [
+            0.737027,
+            -2.240502
+          ],
+          "after": [
+            0.732862,
+            -2.240393
+          ]
+        },
+        "g_99": {
+          "before": [
+            0.742243,
+            -2.04057
+          ],
+          "after": [
+            0.738078,
+            -2.040461
+          ]
+        }
+      }
+    },
+    {
+      "product_id": "100",
+      "product_name": "Dove沐浴泡泡白桃果香",
+      "shelf_face": 4,
+      "side_half": "left",
+      "layer_from_bottom": 3,
+      "prepare_node": "p_100",
+      "grasp_node": "g_100",
+      "old_face_fraction": 0.166666667,
+      "within_side_fraction": 0.25,
+      "new_face_fraction": 0.155346551,
+      "tangent_delta_m": -0.0125,
+      "translation_m": [
+        -0.012496,
+        0.000326
+      ],
+      "nodes": {
+        "p_100": {
+          "before": [
+            0.859678,
+            -2.243701
+          ],
+          "after": [
+            0.847182,
+            -2.243375
+          ]
+        },
+        "g_100": {
+          "before": [
+            0.864892,
+            -2.043769
+          ],
+          "after": [
+            0.852396,
+            -2.043443
+          ]
+        }
+      }
+    },
+    {
+      "product_id": "101",
+      "product_name": "Dove沐浴泡泡清甜奶香",
+      "shelf_face": 4,
+      "side_half": "left",
+      "layer_from_bottom": 3,
+      "prepare_node": "p_101",
+      "grasp_node": "g_101",
+      "old_face_fraction": 0.277777779,
+      "within_side_fraction": 0.416666669,
+      "new_face_fraction": 0.25891092,
+      "tangent_delta_m": -0.020833,
+      "translation_m": [
+        -0.020826,
+        0.000543
+      ],
+      "nodes": {
+        "p_101": {
+          "before": [
+            0.982328,
+            -2.2469
+          ],
+          "after": [
+            0.961502,
+            -2.246357
+          ]
+        },
+        "g_101": {
+          "before": [
+            0.987542,
+            -2.046968
+          ],
+          "after": [
+            0.966716,
+            -2.046425
+          ]
+        }
+      }
+    },
+    {
+      "product_id": "102",
+      "product_name": "威露士",
+      "shelf_face": 4,
+      "side_half": "left",
+      "layer_from_bottom": 3,
+      "prepare_node": "p_102",
+      "grasp_node": "g_102",
+      "old_face_fraction": 0.38888889,
+      "within_side_fraction": 0.583333335,
+      "new_face_fraction": 0.362475287,
+      "tangent_delta_m": -0.029167,
+      "translation_m": [
+        -0.029157,
+        0.00076
+      ],
+      "nodes": {
+        "p_102": {
+          "before": [
+            1.104979,
+            -2.250099
+          ],
+          "after": [
+            1.075822,
+            -2.249339
+          ]
+        },
+        "g_102": {
+          "before": [
+            1.110193,
+            -2.050167
+          ],
+          "after": [
+            1.081036,
+            -2.049407
+          ]
+        }
+      }
+    },
+    {
+      "product_id": "103",
+      "product_name": "Dove沐浴乳",
+      "shelf_face": 4,
+      "side_half": "left",
+      "layer_from_bottom": 3,
+      "prepare_node": "p_103",
+      "grasp_node": "g_103",
+      "old_face_fraction": 0.555555556,
+      "within_side_fraction": 0.833333334,
+      "new_face_fraction": 0.517821837,
+      "tangent_delta_m": -0.041667,
+      "translation_m": [
+        -0.041653,
+        0.001086
+      ],
+      "nodes": {
+        "p_103": {
+          "before": [
+            1.288954,
+            -2.254897
+          ],
+          "after": [
+            1.247301,
+            -2.253811
+          ]
+        },
+        "g_103": {
+          "before": [
+            1.294168,
+            -2.054965
+          ],
+          "after": [
+            1.252515,
+            -2.053879
+          ]
+        }
+      }
+    },
+    {
+      "product_id": "104",
+      "product_name": "拖鞋",
+      "shelf_face": 4,
+      "side_half": "right",
+      "layer_from_bottom": 3,
+      "prepare_node": "p_104",
+      "grasp_node": "g_104",
+      "old_face_fraction": 0.833333333,
+      "within_side_fraction": 0.499999999,
+      "new_face_fraction": 0.844653449,
+      "tangent_delta_m": 0.0125,
+      "translation_m": [
+        0.012496,
+        -0.000326
+      ],
+      "nodes": {
+        "p_104": {
+          "before": [
+            1.59558,
+            -2.262895
+          ],
+          "after": [
+            1.608076,
+            -2.263221
+          ]
+        },
+        "g_104": {
+          "before": [
+            1.600794,
+            -2.062963
+          ],
+          "after": [
+            1.61329,
+            -2.063289
+          ]
+        }
+      }
+    },
+    {
+      "product_id": "104",
+      "product_name": "拖鞋",
+      "shelf_face": 4,
+      "side_half": "left",
+      "layer_from_bottom": 1,
+      "prepare_node": "p_104_1",
+      "grasp_node": "g_104_1",
+      "old_face_fraction": 0.333333333,
+      "within_side_fraction": 0.5,
+      "new_face_fraction": 0.310693102,
+      "tangent_delta_m": -0.025,
+      "translation_m": [
+        -0.024992,
+        0.000652
+      ],
+      "nodes": {
+        "p_104_1": {
+          "before": [
+            1.039741,
+            -2.398449
+          ],
+          "after": [
+            1.014749,
+            -2.397797
+          ]
+        },
+        "g_104_1": {
+          "before": [
+            1.044957,
+            -2.198517
+          ],
+          "after": [
+            1.019965,
+            -2.197865
+          ]
+        }
+      }
+    },
+    {
+      "product_id": "105",
+      "product_name": "Dove沐浴泡泡樱花甜香袋装",
+      "shelf_face": 4,
+      "side_half": "left",
+      "layer_from_bottom": 2,
+      "prepare_node": "p_105",
+      "grasp_node": "g_105",
+      "old_face_fraction": 0.083333333,
+      "within_side_fraction": 0.124999999,
+      "new_face_fraction": 0.077673275,
+      "tangent_delta_m": -0.00625,
+      "translation_m": [
+        -0.006248,
+        0.000163
+      ],
+      "nodes": {
+        "p_105": {
+          "before": [
+            0.76769,
+            -2.241302
+          ],
+          "after": [
+            0.761442,
+            -2.241139
+          ]
+        },
+        "g_105": {
+          "before": [
+            0.772904,
+            -2.04137
+          ],
+          "after": [
+            0.766656,
+            -2.041207
+          ]
+        }
+      }
+    },
+    {
+      "product_id": "106",
+      "product_name": "半亩花田洗发水",
+      "shelf_face": 4,
+      "side_half": "left",
+      "layer_from_bottom": 2,
+      "prepare_node": "p_106",
+      "grasp_node": "g_106",
+      "old_face_fraction": 0.416666667,
+      "within_side_fraction": 0.625000001,
+      "new_face_fraction": 0.388366378,
+      "tangent_delta_m": -0.03125,
+      "translation_m": [
+        -0.031239,
+        0.000815
+      ],
+      "nodes": {
+        "p_106": {
+          "before": [
+            1.135641,
+            -2.250899
+          ],
+          "after": [
+            1.104402,
+            -2.250084
+          ]
+        },
+        "g_106": {
+          "before": [
+            1.140855,
+            -2.050967
+          ],
+          "after": [
+            1.109616,
+            -2.050152
+          ]
+        }
+      }
+    },
+    {
+      "product_id": "107",
+      "product_name": "心相印厨房纸巾",
+      "shelf_face": 4,
+      "side_half": "right",
+      "layer_from_bottom": 2,
+      "prepare_node": "p_107",
+      "grasp_node": "g_107",
+      "old_face_fraction": 0.833333333,
+      "within_side_fraction": 0.499999999,
+      "new_face_fraction": 0.844653449,
+      "tangent_delta_m": 0.0125,
+      "translation_m": [
+        0.012496,
+        -0.000326
+      ],
+      "nodes": {
+        "p_107": {
+          "before": [
+            1.59558,
+            -2.262895
+          ],
+          "after": [
+            1.608076,
+            -2.263221
+          ]
+        },
+        "g_107": {
+          "before": [
+            1.600794,
+            -2.062963
+          ],
+          "after": [
+            1.61329,
+            -2.063289
+          ]
+        }
+      }
+    },
+    {
+      "product_id": "107",
+      "product_name": "心相印厨房纸巾",
+      "shelf_face": 4,
+      "side_half": "right",
+      "layer_from_bottom": 1,
+      "prepare_node": "p_107_1",
+      "grasp_node": "g_107_1",
+      "old_face_fraction": 0.833333333,
+      "within_side_fraction": 0.499999999,
+      "new_face_fraction": 0.844653449,
+      "tangent_delta_m": 0.0125,
+      "translation_m": [
+        0.012496,
+        -0.000326
+      ],
+      "nodes": {
+        "p_107_1": {
+          "before": [
+            1.591669,
+            -2.412844
+          ],
+          "after": [
+            1.604165,
+            -2.41317
+          ]
+        },
+        "g_107_1": {
+          "before": [
+            1.596883,
+            -2.212912
+          ],
+          "after": [
+            1.609379,
+            -2.213238
+          ]
+        }
+      }
+    }
+  ]
+}

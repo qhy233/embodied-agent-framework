@@ -1,0 +1,14 @@
+{
+  "goal": "抓取目标饮料",
+  "plan_id": "public-pick-example",
+  "subtasks": [
+    {
+      "id": "pick-drink",
+      "type": "pick",
+      "params": {"target": "目标饮料"},
+      "timeout_s": 60,
+      "retry_policy": {"max_retries": 0, "backoff_s": 0},
+      "depends_on": []
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "get_current_cartesian_pose": "(self, names: Optional[List[str]] = None, frame: str = 'chassis') -> List[List[float]]",
+  "set_cartesian_pose": "(self, names: List[str], cartesian_pose: List[List[float]], control_way: str = 'filter', use_wbc: bool = False, add_default_torso: bool = True, cartesian_twist: Optional[List[List[float]]] = None, dt: Optional[float] = None) -> None",
+  "set_joints_position": "(self, names: List[str], position: List[List[float]], control_way: str = 'filter', use_wbc: bool = False, add_default_torso: bool = True, dt: Optional[float] = None, velocity: Optional[List[List[float]]] = None) -> None",
+  "sdk_instantiated": false,
+  "motion_sent": false,
+  "simulation_identity_check": "rejected: 右手驱动不在当前开发电脑"
+}

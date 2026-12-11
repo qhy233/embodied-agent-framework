@@ -1,0 +1,85 @@
+{
+  "schema_version": 4,
+  "kind": "xrocs.move_by_route",
+  "created_at": "2026-08-10T14:33:26.861+00:00",
+  "updated_at": "2026-08-10T14:33:26.861+00:00",
+  "coordinate_systems": {
+    "logical": {
+      "frame": "gui_scene",
+      "x_axis": "forward",
+      "y_axis": "left",
+      "theta": "degrees_counterclockwise_0_to_359",
+      "initial_pose": {
+        "x_m": 0.0,
+        "y_m": 0.0,
+        "theta_deg": 0.0
+      }
+    },
+    "observed": {
+      "frame": "chassis_map",
+      "source": "GET /api/core/navigation/v1/pose",
+      "yaw": "radians_counterclockwise"
+    }
+  },
+  "motion_order": "translate_then_rotate",
+  "points": [
+    {
+      "sequence": 0,
+      "name": "start_point",
+      "logical_pose": {
+        "x_m": 0.0,
+        "y_m": 0.0,
+        "theta_deg": 0.0
+      },
+      "before_action": 0,
+      "source_id": 1
+    },
+    {
+      "sequence": 1,
+      "name": "prepare",
+      "logical_pose": {
+        "x_m": 1.393492,
+        "y_m": 0.033249,
+        "theta_deg": 0.018291
+      },
+      "before_action": 0,
+      "source_id": 2
+    },
+    {
+      "sequence": 2,
+      "name": "tou",
+      "logical_pose": {
+        "x_m": 1.464278,
+        "y_m": -1.251817,
+        "theta_deg": 0.196436
+      },
+      "before_action": 0,
+      "source_id": 3
+    }
+  ],
+  "actions": [],
+  "scene_editor": {
+    "source_file": "/home/robot/eai/Touhu_tienyi2pro/config/touhu.json",
+    "scene_width_m": 10,
+    "scene_height_m": 10,
+    "origin_x_offset": 0,
+    "obstacles": [],
+    "preserves_connection_actions": false,
+    "coordinate_note": "robots.x/y are imported directly as logical metres; originXOffset is editor display metadata and is not added to coordinates"
+  },
+  "map_context": {
+    "current_map_response": {
+      "request_id": "req-1786371150863-72",
+      "success": true,
+      "error_code": 0,
+      "map_name": "/opt/config/custom/bslam/map/scan_map/touhu.pcd"
+    },
+    "initial_map_pose": {
+      "x_m": 0.026202430948615074,
+      "y_m": -0.04524150863289833,
+      "yaw_rad": 3.0907604694366455
+    },
+    "anchor_node": "start_point",
+    "captured_at": "2026-08-10T14:33:26.861+00:00"
+  }
+}

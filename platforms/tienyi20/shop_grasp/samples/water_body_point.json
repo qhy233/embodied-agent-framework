@@ -1,0 +1,6 @@
+{
+  "status": "ok",
+  "base_frame": "base_footprint",
+  "wall_base_xyz_m": [0.60, 0.25, 0.95],
+  "point_kind": "object_surface"
+}

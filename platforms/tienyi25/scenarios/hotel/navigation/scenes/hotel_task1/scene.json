@@ -1,0 +1,398 @@
+  {
+    "sceneW": 10,
+    "sceneH": 10,
+    "obstacles": [],
+    "robots": [
+      {
+        "id": 1,
+        "name": "start_point",
+        "x": 0,
+        "y": 0,
+        "angle": 0
+      },
+      {
+        "id": 31,
+        "name": "test",
+        "x": 0,
+        "y": 1.4,
+        "angle": 0
+      },
+      {
+        "id": 2,
+        "name": "prepare_1",
+        "x": 0,
+        "y": 2.75,
+        "angle": 0
+      },
+      {
+        "id": 3,
+        "name": "prepare_2",
+        "x": -0.46,
+        "y": 2.75,
+        "angle": 0
+      },
+      {
+        "id": 4,
+        "name": "catch_bigbox_1",
+        "x": -0.2,
+        "y": 4.97,
+        "angle": 0
+      },
+      {
+        "id": 5,
+        "name": "catch_bigbox_2",
+        "x": -1.26,
+        "y": 4.97,
+        "angle": 0
+      },
+      {
+        "id": 6,
+        "name": "catch_bigbox_3",
+        "x": -1.26,
+        "y": 4.14,
+        "angle": 0
+      },
+      {
+        "id": 7,
+        "name": "catch_bigbox_4",
+        "x": -0.38,
+        "y": 4.14,
+        "angle": 0
+      },
+      {
+        "id": 8,
+        "name": "catch_smallbox_1",
+        "x": -0.21,
+        "y": 5.27,
+        "angle": 0
+      },
+      {
+        "id": 9,
+        "name": "catch_smallbox_2",
+        "x": -1.26,
+        "y": 5.27,
+        "angle": 0
+      },
+      {
+        "id": 10,
+        "name": "catch_smallbox_3",
+        "x": -1.26,
+        "y": 4.37,
+        "angle": 0
+      },
+      {
+        "id": 11,
+        "name": "catch_smallbox_4",
+        "x": -0.38,
+        "y": 4.37,
+        "angle": 0
+      },
+      {
+        "id": 12,
+        "name": "catch_oringe_1",
+        "x": -0.45,
+        "y": 5.78,
+        "angle": 0
+      },
+      {
+        "id": 13,
+        "name": "catch_oringe_2",
+        "x": -1.26,
+        "y": 5.71,
+        "angle": 0
+      },
+      {
+        "id": 14,
+        "name": "catch_oringe_3",
+        "x": -1.26,
+        "y": 3.9,
+        "angle": 0
+      },
+      {
+        "id": 15,
+        "name": "catch_oringe_4",
+        "x": -0.46,
+        "y": 3.9,
+        "angle": 0
+      },
+      {
+        "id": 16,
+        "name": "catch_oringe_5",
+        "x": -0.45,
+        "y": 3.9,
+        "angle": 0
+      },
+      {
+        "id": 17,
+        "name": "catch_car_1",
+        "x": -1.26,
+        "y": 5.71,
+        "angle": 270
+      },
+      {
+        "id": 33,
+        "name": "catch_car_2",
+        "x": 0.3,
+        "y": 5.71,
+        "angle": 270
+      },
+      {
+        "id": 18,
+        "name": "catch_car_3",
+        "x": 0.3,
+        "y": 4.9,
+        "angle": 270
+      },
+      {
+        "id": 23,
+        "name": "catch_car_4",
+        "x": 0.3,
+        "y": 4.2,
+        "angle": 270
+      },
+      {
+        "id": 34,
+        "name": "catch_car_5",
+        "x": 0.3,
+        "y": 4.4,
+        "angle": 270
+      },
+      {
+        "id": 35,
+        "name": "catch_car_6",
+        "x": -1.26,
+        "y": 4.4,
+        "angle": 0
+      },
+      {
+        "id": 19,
+        "name": "get_oringe_1",
+        "x": -0.44,
+        "y": 3,
+        "angle": 0
+      },
+      {
+        "id": 20,
+        "name": "get_big_1",
+        "x": -0.44,
+        "y": 3.18,
+        "angle": 0
+      },
+      {
+        "id": 21,
+        "name": "get_small_1",
+        "x": -0.44,
+        "y": 3.4,
+        "angle": 0
+      },
+      {
+        "id": 22,
+        "name": "get_oringe_2",
+        "x": -1.26,
+        "y": 3,
+        "angle": 0
+      },
+      {
+        "id": 24,
+        "name": "get_together_1",
+        "x": -1.26,
+        "y": 3.8,
+        "angle": 270
+      },
+      {
+        "id": 25,
+        "name": "get_big_2",
+        "x": -1.26,
+        "y": 3.18,
+        "angle": 0
+      },
+      {
+        "id": 26,
+        "name": "get_small_2",
+        "x": -1.26,
+        "y": 3.4,
+        "angle": 0
+      },
+      {
+        "id": 27,
+        "name": "get_together_2",
+        "x": -0.65,
+        "y": 3.8,
+        "angle": 270
+      },
+      {
+        "id": 30,
+        "name": "get_together_4",
+        "x": -0.65,
+        "y": 2.1,
+        "angle": 270
+      },
+      {
+        "id": 28,
+        "name": "get_together_3",
+        "x": -0.65,
+        "y": 0.4,
+        "angle": 270
+      },
+      {
+        "id": 29,
+        "name": "prepare_3",
+        "x": -0.4,
+        "y": 2.4,
+        "angle": 90
+      }
+    ],
+    "connections": [
+      {
+        "fromId": 1,
+        "toId": 31
+      },
+      {
+        "fromId": 31,
+        "toId": 2
+      },
+      {
+        "fromId": 2,
+        "toId": 3
+      },
+      {
+        "fromId": 3,
+        "toId": 15
+      },
+      {
+        "fromId": 15,
+        "toId": 16
+      },
+      {
+        "fromId": 15,
+        "toId": 14
+      },
+      {
+        "fromId": 14,
+        "toId": 6
+      },
+      {
+        "fromId": 6,
+        "toId": 10
+      },
+      {
+        "fromId": 10,
+        "toId": 5
+      },
+      {
+        "fromId": 5,
+        "toId": 9
+      },
+      {
+        "fromId": 9,
+        "toId": 13
+      },
+      {
+        "fromId": 13,
+        "toId": 12
+      },
+      {
+        "fromId": 9,
+        "toId": 8
+      },
+      {
+        "fromId": 5,
+        "toId": 4
+      },
+      {
+        "fromId": 10,
+        "toId": 11
+      },
+      {
+        "fromId": 6,
+        "toId": 7
+      },
+
+      {
+        "fromId": 29,
+        "toId": 3
+      },
+      {
+        "fromId": 18,
+        "toId": 23
+      },
+      {
+        "fromId": 21,
+        "toId": 26
+      },
+      {
+        "fromId": 26,
+        "toId": 25
+      },
+      {
+        "fromId": 25,
+        "toId": 22
+      },
+      {
+        "fromId": 25,
+        "toId": 20
+      },
+      {
+        "fromId": 19,
+        "toId": 22
+      },
+      {
+        "fromId": 22,
+        "toId": 14
+      },
+      {
+        "fromId": 24,
+        "toId": 14
+      },
+      {
+        "fromId": 22,
+        "toId": 24
+      },
+      {
+        "fromId": 27,
+        "toId": 24
+      },
+      {
+        "fromId": 27,
+        "toId": 30
+      },
+      {
+        "fromId": 30,
+        "toId": 28
+      },
+      {
+        "fromId": 14,
+        "toId": 17
+      },
+      {
+        "fromId": 17,
+        "toId": 33
+      },
+      {
+        "fromId": 33,
+        "toId": 18
+      },
+      {
+        "fromId": 23,
+        "toId": 34
+      },
+      {
+        "fromId": 34,
+        "toId": 35
+      },
+      {
+        "fromId": 35,
+        "toId": 22
+      },
+      {
+        "fromId": 5,
+        "toId": 14
+      },
+      {
+        "fromId": 9,
+        "toId": 14
+      }
+
+    ],
+    "nextRobotId": 36
+  }

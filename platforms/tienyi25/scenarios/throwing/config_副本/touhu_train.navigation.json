@@ -1,0 +1,81 @@
+{
+  "schema_version": 4,
+  "kind": "xrocs.move_by_route",
+  "created_at": "2026-08-12T09:00:55.631+00:00",
+  "updated_at": "2026-08-12T09:00:55.631+00:00",
+  "coordinate_systems": {
+    "logical": {
+      "frame": "gui_scene",
+      "x_axis": "forward",
+      "y_axis": "left",
+      "theta": "degrees_counterclockwise_0_to_359",
+      "initial_pose": {
+        "x_m": 0.0,
+        "y_m": 0.0,
+        "theta_deg": 0.0
+      }
+    },
+    "observed": {
+      "frame": "chassis_map",
+      "source": "GET /api/core/navigation/v1/pose",
+      "yaw": "radians_counterclockwise"
+    }
+  },
+  "motion_order": "translate_then_rotate",
+  "points": [
+    {
+      "sequence": 0,
+      "name": "start_point",
+      "logical_pose": {
+        "x_m": 0.0,
+        "y_m": 0.0,
+        "theta_deg": 0.0
+      },
+      "before_action": 0,
+      "source_id": 1
+    },
+    {
+      "sequence": 1,
+      "name": "pre1",
+      "logical_pose": {
+        "x_m": 0.893864,
+        "y_m": -0.012596,
+        "theta_deg": 359.230765
+      },
+      "before_action": 0,
+      "source_id": 2
+    },
+    {
+      "sequence": 2,
+      "name": "pre2",
+      "logical_pose": {
+        "x_m": 1.492358,
+        "y_m": -0.017203,
+        "theta_deg": 359.329017
+      },
+      "before_action": 0,
+      "source_id": 3
+    },
+    {
+      "sequence": 3,
+      "name": "tou",
+      "logical_pose": {
+        "x_m": 1.353202,
+        "y_m": -1.368427,
+        "theta_deg": 357.134685
+      },
+      "before_action": 0,
+      "source_id": 4
+    }
+  ],
+  "actions": [],
+  "scene_editor": {
+    "source_file": "/home/robot/agent-zyz/navigation/scenes/touhu_train/touhu_train.json",
+    "scene_width_m": 10,
+    "scene_height_m": 10,
+    "origin_x_offset": 0,
+    "obstacles": [],
+    "preserves_connection_actions": false,
+    "coordinate_note": "robots.x/y are imported directly as logical metres; originXOffset is editor display metadata and is not added to coordinates"
+  }
+}

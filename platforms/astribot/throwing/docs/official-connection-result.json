@@ -1,0 +1,35 @@
+{
+  "mode": "sdk_simulation",
+  "phase": "failed",
+  "message": "仿真校验失败：右手驱动不在当前开发电脑",
+  "sdk_connection": {
+    "readable": false,
+    "motion_verified": false
+  },
+  "official_blockers": [
+    "缺少有效相机内参 K",
+    "缺少有效右末端到相机手眼矩阵 T_ee_camera",
+    "未登记当前腕部相机标定版本",
+    "尚未确认深度已对齐彩色图",
+    "尚未配置标定图像尺寸",
+    "当前配置未开启 SDK 运动",
+    "尚未确认 WBC 指令坐标系为 chassis",
+    "待设置 grasp_quaternion_xyzw",
+    "待设置 ee_to_grasp_point_m",
+    "待设置 approach_offset_m",
+    "待设置 prepare_pose",
+    "待设置 workspace_min_m",
+    "待设置 workspace_max_m",
+    "待标定 gripper_open_q",
+    "待标定 gripper_closed_q",
+    "待标定 gripper_contact_q_min",
+    "待标定 gripper_contact_q_max",
+    "待标定 gripper_min_abs_torque",
+    "尚未登记空夹/夹箭反馈标定",
+    "官方投掷轨迹尚未标定：simulation_calibrated",
+    "缺少官方投掷标定编号",
+    "待标定 ready_orientation_xyzw",
+    "待标定 start_min_m",
+    "待标定 start_max_m"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "root_cause": "The kinematic chassis qpos moved while root qvel was zero; contacts saw stationary pads.",
+  "friction_changed": false,
+  "grip_force_changed": false,
+  "arrow_attached": false,
+  "before": {
+    "base_pose": [
+      -0.003330000000000002,
+      0.0,
+      0.0
+    ],
+    "slip_mm": 4.4373606396341545,
+    "phase": "failed"
+  },
+  "loaded_drive_passed": true,
+  "loaded_drive_max_slip_mm": 1.8159516354950884,
+  "combined_manual_control": {
+    "phase": "throw_done",
+    "holding": false,
+    "offset": 0.014322035490095688,
+    "release": 0.2222835140000825
+  },
+  "combined_max_slip_mm": 1.8091008707521263,
+  "unit_tests": {
+    "throw": 81,
+    "pick": 159,
+    "keyboard_routing": "passed"
+  },
+  "frontend_types_and_build": "passed",
+  "live_shared_manual_action": "HTTP success; empty-hand reverse to -0.06135m, then automatic stop",
+  "limitation": "Local kinematic root + MuJoCo contacts and IK; not physical wheel dynamics, official WBC or real hardware."
+}

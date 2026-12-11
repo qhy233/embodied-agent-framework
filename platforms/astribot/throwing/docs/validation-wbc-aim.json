@@ -1,0 +1,12 @@
+{
+  "python_tests_passed": 68,
+  "typescript_passed": true,
+  "platform_checks_passed": 11,
+  "browser_keyboard_up_observed_offset_m": 0.0019991799600029836,
+  "browser_escape_result": "aborted/operator_stop",
+  "browser_mode": "mock",
+  "sdk_methods_verified_without_instantiation": true,
+  "sdk_simulation_motion_verified": false,
+  "simulation_blocker": "右手驱动不在当前开发电脑",
+  "hardware_motion_sent": false
+}

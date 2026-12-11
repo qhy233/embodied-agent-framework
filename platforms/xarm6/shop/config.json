@@ -1,0 +1,203 @@
+{
+  "motion_enabled": true,
+  "robot": {
+    "ip": "127.0.0.1",
+    "tcp_offset": [
+      0,
+      0,
+      174,
+      0,
+      0,
+      0
+    ],
+    "tcp_speed_mm_s": 20,
+    "tcp_acc_mm_s2": 100,
+    "joint_speed_deg_s": 15,
+    "joint_acc_deg_s2": 20
+  },
+  "camera": {
+    "serial": "CAMERA_SERIAL_CHANGE_ME",
+    "width": 640,
+    "height": 480,
+    "fps": 30,
+    "timeout_s": 10,
+    "expected_model": "Gemini 336",
+    "warmup_frames": 15
+  },
+  "receipt": {
+    "observation": {
+      "type": "joint",
+      "values": [
+        0.0,
+        0.9,
+        -57.3,
+        -178,
+        -36.4,
+        -9.7
+      ]
+    },
+    "api_key_env": "ZHIPUAI_API_KEY",
+    "url": "https://open.bigmodel.cn/api/paas/v4/layout_parsing",
+    "model": "glm-ocr",
+    "timeout_s": 120,
+    "jpeg_quality": 95
+  },
+  "calibration": {
+    "validated": true,
+    "camera_serial": "CAMERA_SERIAL_CHANGE_ME",
+    "T_flange_camera": [
+      [
+        0.045059115988788506,
+        0.9648303313283225,
+        0.258982833051129,
+        -67.28263219943295
+      ],
+      [
+        -0.9989510178354923,
+        0.045634026461991814,
+        0.0037946797361850942,
+        7.691465018414394
+      ],
+      [
+        -0.008157207349508866,
+        -0.25888214959271894,
+        0.9658744704103691,
+        87.68188524263103
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  "workspace_mm":  [
+  [209.1, 690.7],
+  [-716.7, 717.9],
+  [96.1, 584.6]
+  ],
+  "confidence": 0.6,
+  "depth": {
+    "radius": 3,
+    "min_mm": 100,
+    "max_mm": 2000,
+    "max_spread_mm": 20
+  },
+  "products": {
+    "雪碧罐装": {
+      "aliases": [
+        "雪碧",
+        "sprite"
+      ],
+      "model": "models/products.pt",
+      "class_id": 1,
+      "open_position": 0,
+      "close_position": 85,
+      "grasp_depth_offset_mm": 42
+    },
+    "芬达罐装": {
+      "aliases": [
+        "芬达",
+        "fanta"
+      ],
+      "model": "models/products.pt",
+      "class_id": 2,
+      "open_position": 0,
+      "close_position": 85,
+      "grasp_depth_offset_mm": 42
+    },
+    "可口可乐罐装": {
+      "aliases": [
+        "可口可乐",
+        "可乐",
+        "coke"
+      ],
+      "model": "models/products.pt",
+      "class_id": 0,
+      "open_position": 0,
+      "close_position": 85,
+      "grasp_depth_offset_mm": 42
+    },
+    "东方树叶茉莉花茶": {
+      "aliases": [
+        "东方树叶",
+        "茉莉花茶"
+      ],
+      "model": "models/products.pt",
+      "class_id": 9,
+      "open_position": 0,
+      "close_position": 81,
+      "grasp_depth_offset_mm": 45
+    },
+    "名仁苏打水饮料": {
+      "aliases": [
+        "苏打水"
+      ],
+      "model": "models/products.pt",
+      "class_id": 8,
+      "open_position": 0,
+      "close_position": 89,
+      "grasp_depth_offset_mm": 40
+    },
+    "水溶C100瓶装": {
+      "aliases": [
+        "水溶C100",
+        "C100"
+      ],
+      "model": "models/products.pt",
+      "class_id": 5,
+      "open_position": 0,
+      "close_position": 95,
+      "grasp_depth_offset_mm": 40
+    }
+  },
+  "tool_motion": {
+    "lift_mm": 20,
+    "axis_deadband_mm": 1,
+    "max_alignment_mm": 300,
+    "min_approach_mm": 20,
+    "max_approach_mm": 600,
+    "vertical_axis_min_up_component": 0.7,
+    "position_tolerance_mm": 2,
+    "orientation_tolerance_deg": 0.5,
+    "lateral_axis": "y",
+    "vertical_axis": "x",
+    "depth_axis": "z",
+    "approach_axis_sign": 1,
+    "lift_axis_sign": -1
+  },
+  "grasp_observation_fallback": {
+    "type": "joint",
+    "values": [
+      12.9,
+      38.8,
+      -72.4,
+      -80.1,
+      103.1,
+      -35.5
+    ]
+  },
+  "grasp_observation": {
+    "type": "joint",
+    "values": [
+      13.1,
+      20.9,
+      -69.2,
+      -83.5,
+      105,
+      -50.5
+    ]
+  },
+  "initial_pose": {
+    "type": "joint",
+    "values": [
+      1.4,
+      -32.3,
+      -39.4,
+      -176.5,
+      21.6,
+      -6.4
+    ]
+  }
+}

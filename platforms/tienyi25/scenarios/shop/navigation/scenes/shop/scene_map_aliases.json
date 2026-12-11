@@ -1,0 +1,34 @@
+{
+  "aliases": {
+    "before": "scene_shop_training_segmented_12col_v1_before_p_line_10cm.json",
+    "v1": "scene_shop_training_segmented_12col_v1_before_p_line_10cm.json",
+    "after": "scene_shop_training_segmented_12col_v2_after_p_line_10cm.json",
+    "v2": "scene_shop_training_segmented_12col_v2_after_p_line_10cm.json",
+    "game-v3": "scene_shop_game_geometry_v3.json",
+    "rebuilt": "scene_shop_game_geometry_v3.json",
+    "game-v4": "scene_shop_game_geometry_v4.json",
+    "v4": "scene_shop_game_geometry_v4.json",
+    "game-v15": "scene_shop_game_geometry_v15.json",
+    "v15": "scene_shop_game_geometry_v15.json",
+    "v15-g24": "scene_shop_game_geometry_v15_shelf24_g_near15.json",
+    "task3-current": "scene_shop_game_geometry_v15_shelf24_g_near15.json",
+    "task4-current": "scene_shop_game_geometry_v15_shelf24_g_near10_shelf13_pg_away10.json",
+    "v15-g24-10-g13-away10": "scene_shop_game_geometry_v15_shelf24_g_near10_shelf13_pg_away10.json",
+    "task5-current": "scene_shop_game_812_gap75.json",
+    "game-812-gap75": "scene_shop_game_812_gap75.json",
+    "current": "scene_shop_training_segmented_12col.json"
+  },
+  "notes": {
+    "before": "修改前：商品点尚未统一到各货架prepare平行线，p到g尚未统一固定为10cm",
+    "after": "修改后快照：p点沿prepare平行线，g点朝货架固定10cm",
+    "game-v3": "以比赛场原始点重建：公共货架角、层间端点合并、货架2/3以centre各偏10cm",
+    "game-v4": "基于V3：全部第五层p/g沿各自货架法向向外平移10cm，其他点不动",
+    "game-v15": "基于V4：全部第一层p/g沿各自实际p到g平行线反方向向外平移15cm",
+    "v15-g24": "基于V15：货架2和4全部g点沿实际p到g方向向货架推进15cm，p和prepare不动",
+    "task4-current": "基于V15：货架2/4的g额外贴近10cm；货架1/3的p和g整体远离10cm；prepare不动",
+    "v15-g24-10-g13-away10": "与task4-current相同的固定版本别名",
+    "task5-current": "以最新scene_shop_game_812为坐标基线，只沿货架方向加入7.5cm内部间隔，总跨度不变",
+    "game-812-gap75": "与task5-current相同的固定版本别名",
+    "current": "当前工作地图，后续重新生成时可能变化"
+  }
+}

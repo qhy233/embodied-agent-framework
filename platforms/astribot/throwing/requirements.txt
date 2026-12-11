@@ -1,0 +1,40 @@
+# 所有非标准库的依赖都写在这里（不写版本）：
+#
+#   numpy
+#   scipy
+#   ast_logger_v2
+#
+# 然后运行 astribot deps pin 自动判定版本策略：
+#
+#   astribot deps pin requirements.txt --dry-run
+#   astribot deps pin requirements.txt
+#
+# 默认同时考虑 main 和 sub 两台机器的池：
+#   - 两台都有的包 → 保持裸包（无版本约束），跟随各自池版本
+#   - 只一台有的包 → 锚定版本，统一两台环境
+#   - 两台都没有的包 → pin 成兼容版本（扫描 PyPI）
+#
+# 写成池里没有的版本，该包（及其 ABI 依赖）会被隔离到 app 私有 deps/ 目录：
+# numpy 一份 73 MB，若波及 astribot-sdk 的 ABI 依赖则直接起不来。
+#
+# 平台包（astribot-*、ast_logger_v2）只写包名，版本由设备 BOM 决定。
+# 详见 doc/app_guide/backend_guide.md 的「依赖版本：不要自己猜，用命令算」。
+#
+# 下面四个是骨架自带的框架依赖，两台池里都有 —— 按上面的规则留裸包，别加版本。
+# （实测 uvicorn 主副两台就不同：main 0.52.0 / sub 0.52.1，钉死任一个都会让另一台
+# 判成冲突、白建 venv。）
+fastapi
+uvicorn
+sse-starlette
+pyyaml
+ast_logger_v2
+
+pydantic
+starlette
+
+astribot-sdk
+
+# Complete on-device vision and motion runtime
+numpy
+opencv-python
+astribot-link

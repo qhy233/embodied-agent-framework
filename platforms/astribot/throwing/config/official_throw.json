@@ -1,0 +1,20 @@
+{
+  "hardware_calibrated": false,
+  "simulation_calibrated": false,
+  "calibration_id": "",
+  "frame": "chassis",
+  "ready_orientation_xyzw": null,
+  "radius_m": 0.395,
+  "start_angle_deg": -45.0,
+  "arc_deg": 75.0,
+  "windup_s": 2.0,
+  "settle_s": 0.5,
+  "swing_s": 0.3,
+  "release_delay_s": 0.22,
+  "final_hold_s": 0.3,
+  "rate_hz": 100.0,
+  "max_tracking_error_m": 0.015,
+  "max_plane_error_m": 0.008,
+  "start_min_m": null,
+  "start_max_m": null
+}

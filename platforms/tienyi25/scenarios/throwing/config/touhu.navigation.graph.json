@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "kind": "xrocs.navigation_graph",
+  "created_from": "/home/robot/agent-zyz/navigation/scenes/touhu/touhu.navigation.json",
+  "source_route_sha256": "e793fbd04ba2253cb97bd424a295f316579ed54cb19ac295f5e749bb8801bdee",
+  "updated_at": "2026-08-10T14:33:26.863+00:00",
+  "map": {
+    "class": "MapSLAM",
+    "name": "/opt/config/custom/bslam/map/scan_map/touhu.pcd",
+    "alignment": {
+      "logical_initial_pose": {
+        "x_m": 0.0,
+        "y_m": 0.0,
+        "theta_deg": 0.0
+      },
+      "initial_map_pose": {
+        "x_m": 0.026202430948615074,
+        "y_m": -0.04524150863289833,
+        "yaw_rad": 3.0907604694366455
+      },
+      "anchor_node": "start_point"
+    }
+  },
+  "nodes": [
+    {
+      "name": "start_point",
+      "pose": {
+        "x_m": 0.0,
+        "y_m": 0.0,
+        "theta_deg": 0.0
+      },
+      "source_id": 1
+    },
+    {
+      "name": "prepare",
+      "pose": {
+        "x_m": 1.393492,
+        "y_m": 0.033249,
+        "theta_deg": 0.018291
+      },
+      "source_id": 2
+    },
+    {
+      "name": "tou",
+      "pose": {
+        "x_m": 1.464278,
+        "y_m": -1.251817,
+        "theta_deg": 0.196436
+      },
+      "source_id": 3
+    }
+  ],
+  "edges": [
+    {
+      "from": "start_point",
+      "to": "prepare",
+      "actions": [
+        {
+          "direction_deg_relative": 1.3668295045257692,
+          "distance_m": 1.3938886074808847,
+          "rotation_deg_ccw": 0.018291000000004942
+        }
+      ]
+    },
+    {
+      "from": "prepare",
+      "to": "start_point",
+      "actions": [
+        {
+          "direction_deg_relative": 181.34853850452575,
+          "distance_m": 1.3938886074808847,
+          "rotation_deg_ccw": -0.018291000000004942
+        }
+      ]
+    },
+    {
+      "from": "prepare",
+      "to": "tou",
+      "actions": [
+        {
+          "direction_deg_relative": 273.13457782447824,
+          "distance_m": 1.2870140955529585,
+          "rotation_deg_ccw": 0.17814500000000066
+        }
+      ]
+    },
+    {
+      "from": "tou",
+      "to": "prepare",
+      "actions": [
+        {
+          "direction_deg_relative": 92.95643282447827,
+          "distance_m": 1.2870140955529585,
+          "rotation_deg_ccw": -0.17814500000000066
+        }
+      ]
+    }
+  ],
+  "scene_editor": {
+    "source_file": "/home/robot/eai/Touhu_tienyi2pro/config/touhu.json",
+    "scene_width_m": 10,
+    "scene_height_m": 10,
+    "origin_x_offset": 0,
+    "obstacles": [],
+    "preserves_connection_actions": false,
+    "coordinate_note": "robots.x/y are imported directly as logical metres; originXOffset is editor display metadata and is not added to coordinates"
+  }
+}

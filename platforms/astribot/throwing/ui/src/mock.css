@@ -1,0 +1,4 @@
+/* mock 预览入口的样式：直接复用 app.css（含 Tailwind base/components/utilities +
+   主题变量）。合成到单文件，避免 utilities 层只挂在 App.tsx 的单行 import 上——
+   一旦那行丢失就整层工具类消失、页面裸奔。 */
+@import './app.css';

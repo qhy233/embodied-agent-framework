@@ -1,0 +1,10 @@
+{
+  "packages": {
+    "@astribot/ui": {
+      "archive": "astribot-ui-0.10.3.tgz",
+      "sha256": "4704743384c8e772f63acd9416041ed5aca31cc04bbe75b67add23b63c4c27eb",
+      "version": "0.10.3"
+    }
+  },
+  "schema_version": 1
+}

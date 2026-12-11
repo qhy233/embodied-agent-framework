@@ -1,0 +1,202 @@
+{
+  "schema_version": 4,
+  "kind": "xrocs.move_by_route",
+  "created_at": "2026-08-15T08:29:08.729+00:00",
+  "updated_at": "2026-08-15T08:29:08.729+00:00",
+  "coordinate_systems": {
+    "logical": {
+      "frame": "gui_scene",
+      "x_axis": "forward",
+      "y_axis": "left",
+      "theta": "degrees_counterclockwise_0_to_359",
+      "initial_pose": {
+        "x_m": 0.0,
+        "y_m": 0.0,
+        "theta_deg": 0.0
+      }
+    },
+    "observed": {
+      "frame": "chassis_map",
+      "source": "GET /api/core/navigation/v1/pose",
+      "yaw": "radians_counterclockwise"
+    }
+  },
+  "motion_order": "translate_then_rotate",
+  "points": [
+    {
+      "sequence": 0,
+      "name": "start_point",
+      "logical_pose": {
+        "x_m": 0.0,
+        "y_m": 0.0,
+        "theta_deg": 0.0
+      },
+      "before_action": 0,
+      "source_id": 1
+    },
+    {
+      "sequence": 1,
+      "name": "left_water_1",
+      "logical_pose": {
+        "x_m": -0.581615,
+        "y_m": 2.135255,
+        "theta_deg": 180.0
+      },
+      "before_action": 0,
+      "source_id": 3
+    },
+    {
+      "sequence": 2,
+      "name": "center_1",
+      "logical_pose": {
+        "x_m": 0.0,
+        "y_m": 2.135255,
+        "theta_deg": 180.0
+      },
+      "before_action": 0,
+      "source_id": 4
+    },
+    {
+      "sequence": 3,
+      "name": "left_tuoxie",
+      "logical_pose": {
+        "x_m": -0.573474,
+        "y_m": 2.029336,
+        "theta_deg": 180.0
+      },
+      "before_action": 0,
+      "source_id": 5
+    },
+    {
+      "sequence": 4,
+      "name": "center_3",
+      "logical_pose": {
+        "x_m": 0.0,
+        "y_m": 2.029336,
+        "theta_deg": 180.0
+      },
+      "before_action": 0,
+      "source_id": 8
+    },
+    {
+      "sequence": 5,
+      "name": "center_4",
+      "logical_pose": {
+        "x_m": 0.0,
+        "y_m": 2.236786,
+        "theta_deg": 180.0
+      },
+      "before_action": 0,
+      "source_id": 6
+    },
+    {
+      "sequence": 6,
+      "name": "left_maojin_1",
+      "logical_pose": {
+        "x_m": -0.633914,
+        "y_m": 2.236786,
+        "theta_deg": 180.0
+      },
+      "before_action": 0,
+      "source_id": 7
+    },
+    {
+      "sequence": 7,
+      "name": "put_maojin_1",
+      "logical_pose": {
+        "x_m": 1.737,
+        "y_m": 0.0,
+        "theta_deg": 0.0
+      },
+      "before_action": 0,
+      "source_id": 9
+    },
+    {
+      "sequence": 8,
+      "name": "put_maojin_2",
+      "logical_pose": {
+        "x_m": 1.737,
+        "y_m": -1.05,
+        "theta_deg": 270.0
+      },
+      "before_action": 0,
+      "source_id": 10
+    },
+    {
+      "sequence": 9,
+      "name": "put_water_1",
+      "logical_pose": {
+        "x_m": 3.555,
+        "y_m": 0.0,
+        "theta_deg": 90.0
+      },
+      "before_action": 0,
+      "source_id": 11
+    },
+    {
+      "sequence": 10,
+      "name": "put_water_2",
+      "logical_pose": {
+        "x_m": 3.555,
+        "y_m": 0.1,
+        "theta_deg": 90.0
+      },
+      "before_action": 0,
+      "source_id": 12
+    },
+    {
+      "sequence": 11,
+      "name": "put_tuoxie_1",
+      "logical_pose": {
+        "x_m": 5.78,
+        "y_m": 0.0,
+        "theta_deg": 270.0
+      },
+      "before_action": 0,
+      "source_id": 13
+    },
+    {
+      "sequence": 12,
+      "name": "put_tuoxie_2",
+      "logical_pose": {
+        "x_m": 5.78,
+        "y_m": -1.0,
+        "theta_deg": 270.0
+      },
+      "before_action": 0,
+      "source_id": 14
+    },
+    {
+      "sequence": 13,
+      "name": "dou_maojin",
+      "logical_pose": {
+        "x_m": 7.505,
+        "y_m": 0.0,
+        "theta_deg": 90.0
+      },
+      "before_action": 0,
+      "source_id": 15
+    },
+    {
+      "sequence": 14,
+      "name": "prepare_2",
+      "logical_pose": {
+        "x_m": 3.555,
+        "y_m": 0.0,
+        "theta_deg": 0.0
+      },
+      "before_action": 0,
+      "source_id": 16
+    }
+  ],
+  "actions": [],
+  "scene_editor": {
+    "source_file": "/home/robot/agent-zyz/navigation/scenes/hotel0/map.json",
+    "scene_width_m": 10,
+    "scene_height_m": 10,
+    "origin_x_offset": null,
+    "obstacles": [],
+    "preserves_connection_actions": false,
+    "coordinate_note": "robots.x/y are imported directly as logical metres; originXOffset is editor display metadata and is not added to coordinates"
+  }
+}
